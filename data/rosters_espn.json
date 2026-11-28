@@ -433,7 +433,7 @@
     "name": "Ryan Kalkbrenner",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5061575",
@@ -547,7 +547,7 @@
     "name": "Josh Giddey",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4683750",
@@ -2716,7 +2716,7 @@
     "name": "Colin Castleton",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4702382",
@@ -3435,7 +3435,7 @@
     "name": "Nate Bittle",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4432737",

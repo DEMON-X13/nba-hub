@@ -1989,20 +1989,20 @@
    "spread": -6.8
   },
   "2027_20261128_IND_CHI": {
-   "pHome": 0.6313,
-   "spread": -4.2
+   "pHome": 0.6349,
+   "spread": -4.3
   },
   "2027_20261128_OKC_MIL": {
-   "pHome": 0.2045,
-   "spread": 10.5
+   "pHome": 0.1726,
+   "spread": 12.1
   },
   "2027_20261128_ORL_WAS": {
-   "pHome": 0.5267,
-   "spread": -0.8
+   "pHome": 0.5362,
+   "spread": -1.1
   },
   "2027_20261128_PHI_HOU": {
-   "pHome": 0.8298,
-   "spread": -12.3
+   "pHome": 0.8364,
+   "spread": -12.6
   },
   "2027_20261129_ATL_NYK": {
    "pHome": 0.7673,
@@ -2772,5 +2772,5 @@
  "status": {
   "ok": true
  },
- "generated": "2026-11-28T16:13Z"
+ "generated": "2026-11-28T20:55Z"
 }

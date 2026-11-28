@@ -347,13 +347,13 @@
   ],
   "IND": [
    {
-    "id": "4396993",
-    "name": "Tyrese Haliburton",
+    "id": "4592829",
+    "name": "Quenton Jackson",
     "pos": "G",
     "status": "Out",
-    "detail": "Hamstring Strain",
+    "detail": "Personal",
     "date": "2026-11-28",
-    "returns": "2026-12-13"
+    "returns": "2026-12-01"
    },
    {
     "id": "2530530",
@@ -361,8 +361,17 @@
     "pos": "G",
     "status": "Out",
     "detail": "Hamstring",
-    "date": "2026-11-27",
+    "date": "2026-11-28",
     "returns": "2026-11-28"
+   },
+   {
+    "id": "4396993",
+    "name": "Tyrese Haliburton",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Hamstring Strain",
+    "date": "2026-11-28",
+    "returns": "2026-12-13"
    },
    {
     "id": "4433076",
@@ -464,10 +473,37 @@
     "id": "5214640",
     "name": "Kasparas Jakucionis",
     "pos": "G",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Ankle",
     "date": "2026-11-28",
-    "returns": "2026-11-28"
+    "returns": "2026-11-30"
+   },
+   {
+    "id": "4432848",
+    "name": "Jaime Jaquez Jr.",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Ankle",
+    "date": "2026-11-28",
+    "returns": "2026-11-30"
+   },
+   {
+    "id": "4395725",
+    "name": "Tyler Herro",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Foot Soreness",
+    "date": "2026-11-28",
+    "returns": "2026-11-30"
+   },
+   {
+    "id": "3134907",
+    "name": "Kyle Kuzma",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Foot Soreness",
+    "date": "2026-11-28",
+    "returns": "2026-11-30"
    }
   ],
   "MIN": [
@@ -642,6 +678,15 @@
   ],
   "ORL": [
    {
+    "id": "4712849",
+    "name": "Anthony Black",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Back",
+    "date": "2026-11-28",
+    "returns": "2026-11-29"
+   },
+   {
     "id": "4397140",
     "name": "Kevin Porter Jr.",
     "pos": "G",
@@ -649,15 +694,6 @@
     "detail": "Not Injury Related",
     "date": "2026-11-27",
     "returns": "2026-11-29"
-   },
-   {
-    "id": "4712849",
-    "name": "Anthony Black",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Back",
-    "date": "2026-11-27",
-    "returns": "2026-11-28"
    },
    {
     "id": "4065654",
@@ -698,6 +734,33 @@
   ],
   "PHI": [
    {
+    "id": "3912848",
+    "name": "Dean Wade",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Hamstring",
+    "date": "2026-11-28",
+    "returns": "2026-12-01"
+   },
+   {
+    "id": "2581018",
+    "name": "Kentavious Caldwell-Pope",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Hand Sprain",
+    "date": "2026-11-28",
+    "returns": "2026-11-28"
+   },
+   {
+    "id": "4870562",
+    "name": "Dominick Barlow",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Back",
+    "date": "2026-11-28",
+    "returns": "2026-12-01"
+   },
+   {
     "id": "3059318",
     "name": "Joel Embiid",
     "pos": "C",
@@ -705,15 +768,6 @@
     "detail": "Foot Plantar Fasciitis",
     "date": "2026-11-28",
     "returns": "2026-12-01"
-   },
-   {
-    "id": "3912848",
-    "name": "Dean Wade",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Hamstring",
-    "date": "2026-11-28",
-    "returns": "2026-11-28"
    },
    {
     "id": "1966",
@@ -909,6 +963,15 @@
    }
   ],
   "WAS": [
+   {
+    "id": "6583",
+    "name": "Anthony Davis",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Illness",
+    "date": "2026-11-28",
+    "returns": "2026-11-28"
+   },
    {
     "id": "4997537",
     "name": "Tristan Vukcevic",

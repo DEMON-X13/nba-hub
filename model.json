@@ -20,30 +20,30 @@
   "mae": 9.82
  },
  "holdout": {
-  "games": 5552,
-  "logloss": 0.61615,
-  "acc": 0.6599,
-  "mae": 10.97
+  "games": 5563,
+  "logloss": 0.61628,
+  "acc": 0.6597,
+  "mae": 10.96
  },
- "homeEdge": 43,
- "asOf": "2026-11-25",
+ "homeEdge": 42.1,
+ "asOf": "2026-11-27",
  "season": 2027,
- "games": 28652,
+ "games": 28663,
  "teams": {
   "ATL": {
-   "elo": 1551.5,
-   "n": 17,
-   "last": "2026-11-22"
+   "elo": 1557.5,
+   "n": 18,
+   "last": "2026-11-27"
   },
   "BOS": {
-   "elo": 1629.2,
-   "n": 18,
-   "last": "2026-11-24"
+   "elo": 1623.2,
+   "n": 19,
+   "last": "2026-11-27"
   },
   "BKN": {
-   "elo": 1320.1,
-   "n": 17,
-   "last": "2026-11-25"
+   "elo": 1312.8,
+   "n": 18,
+   "last": "2026-11-27"
   },
   "CHA": {
    "elo": 1438.3,
@@ -61,24 +61,24 @@
    "last": "2026-11-25"
   },
   "DAL": {
-   "elo": 1493.1,
-   "n": 18,
-   "last": "2026-11-24"
+   "elo": 1501.3,
+   "n": 19,
+   "last": "2026-11-27"
   },
   "DEN": {
-   "elo": 1525.7,
-   "n": 16,
-   "last": "2026-11-24"
+   "elo": 1533.7,
+   "n": 17,
+   "last": "2026-11-27"
   },
   "DET": {
-   "elo": 1621.1,
-   "n": 17,
-   "last": "2026-11-24"
+   "elo": 1623.6,
+   "n": 18,
+   "last": "2026-11-27"
   },
   "GSW": {
-   "elo": 1474.5,
-   "n": 18,
-   "last": "2026-11-25"
+   "elo": 1465.9,
+   "n": 19,
+   "last": "2026-11-27"
   },
   "HOU": {
    "elo": 1622.9,
@@ -86,49 +86,49 @@
    "last": "2026-11-25"
   },
   "IND": {
-   "elo": 1373.5,
-   "n": 18,
-   "last": "2026-11-23"
+   "elo": 1363.4,
+   "n": 19,
+   "last": "2026-11-27"
   },
   "LAC": {
-   "elo": 1412.5,
-   "n": 17,
-   "last": "2026-11-25"
+   "elo": 1407.2,
+   "n": 18,
+   "last": "2026-11-27"
   },
   "LAL": {
-   "elo": 1607,
-   "n": 18,
-   "last": "2026-11-23"
+   "elo": 1603.8,
+   "n": 19,
+   "last": "2026-11-27"
   },
   "MEM": {
-   "elo": 1507.3,
-   "n": 19,
-   "last": "2026-11-25"
+   "elo": 1518.8,
+   "n": 20,
+   "last": "2026-11-27"
   },
   "MIA": {
-   "elo": 1548.5,
-   "n": 17,
-   "last": "2026-11-25"
+   "elo": 1558.2,
+   "n": 18,
+   "last": "2026-11-27"
   },
   "MIL": {
-   "elo": 1316.4,
-   "n": 19,
-   "last": "2026-11-25"
+   "elo": 1313.9,
+   "n": 20,
+   "last": "2026-11-27"
   },
   "MIN": {
-   "elo": 1623.3,
-   "n": 19,
-   "last": "2026-11-25"
+   "elo": 1611.8,
+   "n": 20,
+   "last": "2026-11-27"
   },
   "NOP": {
-   "elo": 1368.4,
-   "n": 19,
-   "last": "2026-11-23"
+   "elo": 1373.7,
+   "n": 20,
+   "last": "2026-11-27"
   },
   "NYK": {
-   "elo": 1685.8,
-   "n": 18,
-   "last": "2026-11-25"
+   "elo": 1676.2,
+   "n": 19,
+   "last": "2026-11-27"
   },
   "OKC": {
    "elo": 1589.2,
@@ -141,19 +141,19 @@
    "last": "2026-11-24"
   },
   "PHI": {
-   "elo": 1566.1,
-   "n": 19,
-   "last": "2026-11-25"
+   "elo": 1576.2,
+   "n": 20,
+   "last": "2026-11-27"
   },
   "PHX": {
-   "elo": 1534.2,
-   "n": 17,
-   "last": "2026-11-25"
+   "elo": 1526,
+   "n": 18,
+   "last": "2026-11-27"
   },
   "POR": {
-   "elo": 1598.6,
-   "n": 18,
-   "last": "2026-11-25"
+   "elo": 1607.1,
+   "n": 19,
+   "last": "2026-11-27"
   },
   "SAC": {
    "elo": 1309.7,
@@ -161,19 +161,19 @@
    "last": "2026-11-25"
   },
   "SAS": {
-   "elo": 1699.6,
-   "n": 19,
-   "last": "2026-11-25"
+   "elo": 1702.8,
+   "n": 20,
+   "last": "2026-11-27"
   },
   "TOR": {
-   "elo": 1483.5,
-   "n": 17,
-   "last": "2026-11-23"
+   "elo": 1490.8,
+   "n": 18,
+   "last": "2026-11-27"
   },
   "UTA": {
-   "elo": 1318.6,
-   "n": 19,
-   "last": "2026-11-23"
+   "elo": 1310.6,
+   "n": 20,
+   "last": "2026-11-27"
   },
   "WAS": {
    "elo": 1352,
@@ -182,1068 +182,1182 @@
   }
  },
  "upcoming": {
-  "2027_20261127_ATL_BOS": {
-   "pHome": 0.667,
-   "spread": -4.5,
-   "eloHome": 1629.2,
-   "eloAway": 1551.5
-  },
-  "2027_20261127_BKN_TOR": {
-   "pHome": 0.7716,
-   "spread": -7.9,
-   "eloHome": 1483.5,
-   "eloAway": 1320.1
-  },
-  "2027_20261127_DAL_PHX": {
-   "pHome": 0.6121,
-   "spread": -3,
-   "eloHome": 1534.2,
-   "eloAway": 1493.1
-  },
-  "2027_20261127_DEN_UTA": {
-   "pHome": 0.3546,
-   "spread": 3.9,
-   "eloHome": 1318.6,
-   "eloAway": 1525.7
-  },
-  "2027_20261127_GSW_POR": {
-   "pHome": 0.7236,
-   "spread": -6.3,
-   "eloHome": 1598.6,
-   "eloAway": 1474.5
-  },
-  "2027_20261127_LAL_SAS": {
-   "pHome": 0.6796,
-   "spread": -4.9,
-   "eloHome": 1699.6,
-   "eloAway": 1607
-  },
-  "2027_20261127_MEM_MIN": {
-   "pHome": 0.7142,
-   "spread": -6,
-   "eloHome": 1623.3,
-   "eloAway": 1507.3
-  },
-  "2027_20261127_MIA_NYK": {
-   "pHome": 0.7385,
-   "spread": -6.7,
-   "eloHome": 1685.8,
-   "eloAway": 1548.5
-  },
-  "2027_20261127_MIL_DET": {
-   "pHome": 0.884,
-   "spread": -13.2,
-   "eloHome": 1621.1,
-   "eloAway": 1316.4
-  },
-  "2027_20261127_NOP_LAC": {
-   "pHome": 0.6162,
-   "spread": -3.1,
-   "eloHome": 1412.5,
-   "eloAway": 1368.4
-  },
-  "2027_20261127_PHI_IND": {
-   "pHome": 0.3031,
-   "spread": 5.4,
-   "eloHome": 1373.5,
-   "eloAway": 1566.1
-  },
   "2027_20261128_BKN_CHA": {
-   "pHome": 0.7714,
-   "spread": -7.9,
+   "pHome": 0.7778,
+   "spread": -8.1,
    "eloHome": 1438.3,
-   "eloAway": 1320.1
+   "eloAway": 1312.8
   },
   "2027_20261128_IND_CHI": {
-   "pHome": 0.687,
-   "spread": -5.1,
+   "pHome": 0.6983,
+   "spread": -5.5,
    "eloHome": 1422,
-   "eloAway": 1373.5
+   "eloAway": 1363.4
   },
   "2027_20261128_OKC_MIL": {
-   "pHome": 0.1665,
-   "spread": 10.5,
-   "eloHome": 1316.4,
+   "pHome": 0.1639,
+   "spread": 10.6,
+   "eloHome": 1313.9,
    "eloAway": 1589.2
   },
   "2027_20261128_ORL_WAS": {
-   "pHome": 0.3885,
-   "spread": 2.9,
+   "pHome": 0.3873,
+   "spread": 3,
    "eloHome": 1352,
    "eloAway": 1473.8
   },
   "2027_20261128_PHI_HOU": {
-   "pHome": 0.7032,
-   "spread": -5.6,
+   "pHome": 0.6898,
+   "spread": -5.2,
    "eloHome": 1622.9,
-   "eloAway": 1566.1
+   "eloAway": 1576.2
   },
   "2027_20261129_ATL_NYK": {
-   "pHome": 0.7351,
-   "spread": -6.6,
-   "eloHome": 1685.8,
-   "eloAway": 1551.5
+   "pHome": 0.7162,
+   "spread": -6,
+   "eloHome": 1676.2,
+   "eloAway": 1557.5
   },
   "2027_20261129_BOS_SAS": {
-   "pHome": 0.6577,
-   "spread": -4.2,
-   "eloHome": 1699.6,
-   "eloAway": 1629.2
+   "pHome": 0.6684,
+   "spread": -4.6,
+   "eloHome": 1702.8,
+   "eloAway": 1623.2
   },
   "2027_20261129_DEN_TOR": {
-   "pHome": 0.5012,
+   "pHome": 0.4989,
    "spread": 0,
-   "eloHome": 1483.5,
-   "eloAway": 1525.7
+   "eloHome": 1490.8,
+   "eloAway": 1533.7
   },
   "2027_20261129_LAC_GSW": {
-   "pHome": 0.6466,
-   "spread": -3.9,
-   "eloHome": 1474.5,
-   "eloAway": 1412.5
+   "pHome": 0.6412,
+   "spread": -3.8,
+   "eloHome": 1465.9,
+   "eloAway": 1407.2
   },
   "2027_20261129_LAL_MEM": {
-   "pHome": 0.4191,
-   "spread": 2.1,
-   "eloHome": 1507.3,
-   "eloAway": 1607
+   "pHome": 0.4387,
+   "spread": 1.6,
+   "eloHome": 1518.8,
+   "eloAway": 1603.8
   },
   "2027_20261129_MIA_CLE": {
-   "pHome": 0.5475,
-   "spread": -1.2,
+   "pHome": 0.5324,
+   "spread": -0.8,
    "eloHome": 1533.6,
-   "eloAway": 1548.5
+   "eloAway": 1558.2
   },
   "2027_20261129_MIN_SAC": {
-   "pHome": 0.1782,
-   "spread": 9.9,
+   "pHome": 0.1873,
+   "spread": 9.5,
    "eloHome": 1309.7,
-   "eloAway": 1623.3
+   "eloAway": 1611.8
   },
   "2027_20261129_NOP_POR": {
-   "pHome": 0.8282,
-   "spread": -10.2,
-   "eloHome": 1598.6,
-   "eloAway": 1368.4
+   "pHome": 0.8301,
+   "spread": -10.3,
+   "eloHome": 1607.1,
+   "eloAway": 1373.7
   },
   "2027_20261129_ORL_DET": {
-   "pHome": 0.7902,
-   "spread": -8.6,
-   "eloHome": 1621.1,
+   "pHome": 0.7917,
+   "spread": -8.7,
+   "eloHome": 1623.6,
    "eloAway": 1473.8
   },
   "2027_20261129_PHX_UTA": {
-   "pHome": 0.3434,
+   "pHome": 0.3426,
    "spread": 4.2,
-   "eloHome": 1318.6,
-   "eloAway": 1534.2
+   "eloHome": 1310.6,
+   "eloAway": 1526
   },
   "2027_20261130_BOS_DAL": {
-   "pHome": 0.4383,
-   "spread": 1.6,
-   "eloHome": 1493.1,
-   "eloAway": 1629.2
+   "pHome": 0.4573,
+   "spread": 1.1,
+   "eloHome": 1501.3,
+   "eloAway": 1623.2
   },
   "2027_20261130_DEN_DET": {
-   "pHome": 0.6893,
-   "spread": -5.2,
-   "eloHome": 1621.1,
-   "eloAway": 1525.7
+   "pHome": 0.6813,
+   "spread": -4.9,
+   "eloHome": 1623.6,
+   "eloAway": 1533.7
   },
   "2027_20261130_LAL_HOU": {
-   "pHome": 0.6452,
-   "spread": -3.9,
+   "pHome": 0.6483,
+   "spread": -4,
    "eloHome": 1622.9,
-   "eloAway": 1607
+   "eloAway": 1603.8
   },
   "2027_20261130_NOP_SAC": {
-   "pHome": 0.4847,
-   "spread": 0.4,
+   "pHome": 0.4758,
+   "spread": 0.6,
    "eloHome": 1309.7,
-   "eloAway": 1368.4
+   "eloAway": 1373.7
   },
   "2027_20261130_OKC_BKN": {
-   "pHome": 0.2091,
-   "spread": 8.6,
-   "eloHome": 1320.1,
+   "pHome": 0.2015,
+   "spread": 8.9,
+   "eloHome": 1312.8,
    "eloAway": 1589.2
   },
   "2027_20261130_SAS_MIL": {
-   "pHome": 0.1509,
-   "spread": 11.2,
-   "eloHome": 1316.4,
-   "eloAway": 1699.6
+   "pHome": 0.1461,
+   "spread": 11.5,
+   "eloHome": 1313.9,
+   "eloAway": 1702.8
   },
   "2027_20261130_WAS_CHA": {
-   "pHome": 0.678,
+   "pHome": 0.6769,
    "spread": -4.8,
    "eloHome": 1438.3,
    "eloAway": 1352
   },
   "2027_20261201_ATL_MIA": {
-   "pHome": 0.5574,
-   "spread": -1.5,
-   "eloHome": 1548.5,
-   "eloAway": 1551.5
+   "pHome": 0.5613,
+   "spread": -1.6,
+   "eloHome": 1558.2,
+   "eloAway": 1557.5
   },
   "2027_20261201_IND_CLE": {
-   "pHome": 0.7578,
-   "spread": -7.4,
+   "pHome": 0.7674,
+   "spread": -7.8,
    "eloHome": 1533.6,
-   "eloAway": 1373.5
+   "eloAway": 1363.4
   },
   "2027_20261201_LAC_PHX": {
-   "pHome": 0.7208,
-   "spread": -6.2,
-   "eloHome": 1534.2,
-   "eloAway": 1412.5
+   "pHome": 0.7163,
+   "spread": -6,
+   "eloHome": 1526,
+   "eloAway": 1407.2
   },
   "2027_20261201_MEM_PHI": {
-   "pHome": 0.6491,
-   "spread": -4,
-   "eloHome": 1566.1,
-   "eloAway": 1507.3
+   "pHome": 0.6461,
+   "spread": -3.9,
+   "eloHome": 1576.2,
+   "eloAway": 1518.8
   },
   "2027_20261201_MIN_POR": {
-   "pHome": 0.5263,
-   "spread": -0.7,
-   "eloHome": 1598.6,
-   "eloAway": 1623.3
+   "pHome": 0.5537,
+   "spread": -1.4,
+   "eloHome": 1607.1,
+   "eloAway": 1611.8
   },
   "2027_20261201_NYK_CHI": {
-   "pHome": 0.2241,
-   "spread": 8.1,
+   "pHome": 0.233,
+   "spread": 7.7,
    "eloHome": 1422,
-   "eloAway": 1685.8
+   "eloAway": 1676.2
   },
   "2027_20261201_TOR_HOU": {
-   "pHome": 0.6881,
-   "spread": -5.1,
+   "pHome": 0.6779,
+   "spread": -4.8,
    "eloHome": 1622.9,
-   "eloAway": 1483.5
+   "eloAway": 1490.8
   },
   "2027_20261201_UTA_GSW": {
-   "pHome": 0.7586,
+   "pHome": 0.7571,
    "spread": -7.4,
-   "eloHome": 1474.5,
-   "eloAway": 1318.6
+   "eloHome": 1465.9,
+   "eloAway": 1310.6
   },
   "2027_20261202_BKN_OKC": {
-   "pHome": 0.8578,
-   "spread": -11.7,
+   "pHome": 0.8622,
+   "spread": -11.9,
    "eloHome": 1589.2,
-   "eloAway": 1320.1
+   "eloAway": 1312.8
   },
   "2027_20261202_CHA_BOS": {
-   "pHome": 0.7888,
-   "spread": -8.6,
-   "eloHome": 1629.2,
+   "pHome": 0.7822,
+   "spread": -8.3,
+   "eloHome": 1623.2,
    "eloAway": 1438.3
   },
   "2027_20261202_DEN_PHI": {
-   "pHome": 0.5693,
-   "spread": -1.8,
-   "eloHome": 1566.1,
-   "eloAway": 1525.7
+   "pHome": 0.571,
+   "spread": -1.9,
+   "eloHome": 1576.2,
+   "eloAway": 1533.7
+  },
+  "2027_20261202_IND_ATL": {
+   "pHome": 0.7911,
+   "spread": -8.7,
+   "eloHome": 1557.5,
+   "eloAway": 1363.4
   },
   "2027_20261202_LAL_NOP": {
-   "pHome": 0.2449,
-   "spread": 7.3,
-   "eloHome": 1368.4,
-   "eloAway": 1607
+   "pHome": 0.2531,
+   "spread": 7,
+   "eloHome": 1373.7,
+   "eloAway": 1603.8
   },
   "2027_20261202_MEM_DET": {
-   "pHome": 0.7564,
-   "spread": -7.4,
-   "eloHome": 1621.1,
-   "eloAway": 1507.3
+   "pHome": 0.7457,
+   "spread": -7,
+   "eloHome": 1623.6,
+   "eloAway": 1518.8
   },
   "2027_20261202_MIN_LAC": {
-   "pHome": 0.2757,
-   "spread": 6.3,
-   "eloHome": 1412.5,
-   "eloAway": 1623.3
+   "pHome": 0.2819,
+   "spread": 6.1,
+   "eloHome": 1407.2,
+   "eloAway": 1611.8
   },
   "2027_20261202_NYK_MIL": {
-   "pHome": 0.1652,
-   "spread": 10.5,
-   "eloHome": 1316.4,
-   "eloAway": 1685.8
+   "pHome": 0.1703,
+   "spread": 10.3,
+   "eloHome": 1313.9,
+   "eloAway": 1676.2
   },
   "2027_20261202_ORL_DAL": {
-   "pHome": 0.5818,
-   "spread": -2.1,
-   "eloHome": 1493.1,
+   "pHome": 0.5921,
+   "spread": -2.4,
+   "eloHome": 1501.3,
    "eloAway": 1473.8
   },
   "2027_20261202_SAC_PHX": {
-   "pHome": 0.7875,
-   "spread": -8.5,
-   "eloHome": 1534.2,
+   "pHome": 0.7786,
+   "spread": -8.2,
+   "eloHome": 1526,
    "eloAway": 1309.7
   },
+  "2027_20261202_TOR_SAS": {
+   "pHome": 0.8447,
+   "spread": -11,
+   "eloHome": 1702.8,
+   "eloAway": 1490.8
+  },
   "2027_20261203_CLE_CHI": {
-   "pHome": 0.4026,
+   "pHome": 0.4014,
    "spread": 2.6,
    "eloHome": 1422,
    "eloAway": 1533.6
   },
-  "2027_20261203_IND_ATL": {
-   "pHome": 0.7812,
-   "spread": -8.3,
-   "eloHome": 1551.5,
-   "eloAway": 1373.5
-  },
-  "2027_20261203_TOR_SAS": {
-   "pHome": 0.8206,
-   "spread": -9.9,
-   "eloHome": 1699.6,
-   "eloAway": 1483.5
-  },
   "2027_20261203_UTA_POR": {
-   "pHome": 0.8652,
-   "spread": -12.1,
-   "eloHome": 1598.6,
-   "eloAway": 1318.6
+   "pHome": 0.8754,
+   "spread": -12.7,
+   "eloHome": 1607.1,
+   "eloAway": 1310.6
   },
   "2027_20261203_WAS_MIA": {
-   "pHome": 0.7942,
-   "spread": -8.8,
-   "eloHome": 1548.5,
+   "pHome": 0.8023,
+   "spread": -9.1,
+   "eloHome": 1558.2,
    "eloAway": 1352
   },
+  "2027_20261204_PHI_ATL": {
+   "pHome": 0.5336,
+   "spread": -0.9,
+   "eloHome": 1557.5,
+   "eloAway": 1576.2
+  },
+  "2027_20261204_SAS_DAL": {
+   "pHome": 0.2855,
+   "spread": 6,
+   "eloHome": 1501.3,
+   "eloAway": 1702.8
+  },
+  "2027_20261205_BOS_DET": {
+   "pHome": 0.5609,
+   "spread": -1.6,
+   "eloHome": 1623.6,
+   "eloAway": 1623.2
+  },
+  "2027_20261205_MEM_POR": {
+   "pHome": 0.6731,
+   "spread": -4.7,
+   "eloHome": 1607.1,
+   "eloAway": 1518.8
+  },
+  "2027_20261206_LAC_MIN": {
+   "pHome": 0.8054,
+   "spread": -9.2,
+   "eloHome": 1611.8,
+   "eloAway": 1407.2
+  },
+  "2027_20261206_LAL_OKC": {
+   "pHome": 0.5395,
+   "spread": -1,
+   "eloHome": 1589.2,
+   "eloAway": 1603.8
+  },
+  "2027_20261206_MIL_UTA": {
+   "pHome": 0.6385,
+   "spread": -3.7,
+   "eloHome": 1310.6,
+   "eloAway": 1313.9
+  },
+  "2027_20261206_ORL_CLE": {
+   "pHome": 0.6427,
+   "spread": -3.8,
+   "eloHome": 1533.6,
+   "eloAway": 1473.8
+  },
+  "2027_20261206_PHX_HOU": {
+   "pHome": 0.6901,
+   "spread": -5.2,
+   "eloHome": 1622.9,
+   "eloAway": 1526
+  },
+  "2027_20261206_SAC_DEN": {
+   "pHome": 0.8673,
+   "spread": -12.2,
+   "eloHome": 1533.7,
+   "eloAway": 1309.7
+  },
+  "2027_20261206_WAS_NYK": {
+   "pHome": 0.8918,
+   "spread": -13.7,
+   "eloHome": 1676.2,
+   "eloAway": 1352
+  },
+  "2027_20261207_BKN_CHI": {
+   "pHome": 0.705,
+   "spread": -5.7,
+   "eloHome": 1422,
+   "eloAway": 1312.8
+  },
+  "2027_20261207_CHA_TOR": {
+   "pHome": 0.6329,
+   "spread": -3.5,
+   "eloHome": 1490.8,
+   "eloAway": 1438.3
+  },
+  "2027_20261207_GSW_NOP": {
+   "pHome": 0.4284,
+   "spread": 1.9,
+   "eloHome": 1373.7,
+   "eloAway": 1465.9
+  },
+  "2027_20261207_MIA_IND": {
+   "pHome": 0.2934,
+   "spread": 5.7,
+   "eloHome": 1363.4,
+   "eloAway": 1558.2
+  },
+  "2027_20261210_CHI_ORL": {
+   "pHome": 0.6319,
+   "spread": -3.5,
+   "eloHome": 1473.8,
+   "eloAway": 1422
+  },
+  "2027_20261210_CLE_MIA": {
+   "pHome": 0.5949,
+   "spread": -2.5,
+   "eloHome": 1558.2,
+   "eloAway": 1533.6
+  },
+  "2027_20261210_DEN_GSW": {
+   "pHome": 0.4632,
+   "spread": 1,
+   "eloHome": 1465.9,
+   "eloAway": 1533.7
+  },
+  "2027_20261210_HOU_LAC": {
+   "pHome": 0.2691,
+   "spread": 6.5,
+   "eloHome": 1407.2,
+   "eloAway": 1622.9
+  },
+  "2027_20261210_IND_WAS": {
+   "pHome": 0.5441,
+   "spread": -1.1,
+   "eloHome": 1352,
+   "eloAway": 1363.4
+  },
+  "2027_20261210_MIN_SAC": {
+   "pHome": 0.183,
+   "spread": 9.7,
+   "eloHome": 1309.7,
+   "eloAway": 1611.8
+  },
+  "2027_20261210_NOP_BKN": {
+   "pHome": 0.4731,
+   "spread": 0.7,
+   "eloHome": 1312.8,
+   "eloAway": 1373.7
+  },
+  "2027_20261210_NYK_CHA": {
+   "pHome": 0.2448,
+   "spread": 7.3,
+   "eloHome": 1438.3,
+   "eloAway": 1676.2
+  },
+  "2027_20261210_OKC_PHX": {
+   "pHome": 0.4697,
+   "spread": 0.8,
+   "eloHome": 1526,
+   "eloAway": 1589.2
+  },
+  "2027_20261210_TOR_MIL": {
+   "pHome": 0.3153,
+   "spread": 5,
+   "eloHome": 1313.9,
+   "eloAway": 1490.8
+  },
+  "2027_20261210_UTA_LAL": {
+   "pHome": 0.8733,
+   "spread": -12.5,
+   "eloHome": 1603.8,
+   "eloAway": 1310.6
+  },
   "2027_20261212_ATL_POR": {
-   "pHome": 0.6268,
+   "pHome": 0.6291,
    "spread": -3.4,
-   "eloHome": 1598.6,
-   "eloAway": 1551.5
+   "eloHome": 1607.1,
+   "eloAway": 1557.5
   },
   "2027_20261212_CHA_WAS": {
-   "pHome": 0.438,
-   "spread": 1.6,
+   "pHome": 0.4367,
+   "spread": 1.7,
    "eloHome": 1352,
    "eloAway": 1438.3
   },
   "2027_20261212_DEN_UTA": {
-   "pHome": 0.3546,
-   "spread": 3.9,
-   "eloHome": 1318.6,
-   "eloAway": 1525.7
+   "pHome": 0.3326,
+   "spread": 4.5,
+   "eloHome": 1310.6,
+   "eloAway": 1533.7
   },
   "2027_20261212_GSW_CLE": {
-   "pHome": 0.6495,
-   "spread": -4,
+   "pHome": 0.653,
+   "spread": -4.1,
    "eloHome": 1533.6,
-   "eloAway": 1474.5
+   "eloAway": 1465.9
   },
   "2027_20261212_MIL_MEM": {
-   "pHome": 0.7936,
-   "spread": -8.8,
-   "eloHome": 1507.3,
-   "eloAway": 1316.4
+   "pHome": 0.8101,
+   "spread": -9.4,
+   "eloHome": 1518.8,
+   "eloAway": 1313.9
   },
   "2027_20261212_MIN_PHX": {
-   "pHome": 0.4341,
-   "spread": 1.7,
-   "eloHome": 1534.2,
-   "eloAway": 1623.3
+   "pHome": 0.4375,
+   "spread": 1.6,
+   "eloHome": 1526,
+   "eloAway": 1611.8
   },
   "2027_20261212_NYK_MIA": {
-   "pHome": 0.3676,
-   "spread": 3.5,
-   "eloHome": 1548.5,
-   "eloAway": 1685.8
+   "pHome": 0.3926,
+   "spread": 2.8,
+   "eloHome": 1558.2,
+   "eloAway": 1676.2
   },
   "2027_20261212_ORL_PHI": {
-   "pHome": 0.6856,
-   "spread": -5.1,
-   "eloHome": 1566.1,
+   "pHome": 0.7029,
+   "spread": -5.6,
+   "eloHome": 1576.2,
    "eloAway": 1473.8
   },
   "2027_20261213_BOS_BKN": {
-   "pHome": 0.1778,
+   "pHome": 0.1759,
    "spread": 10,
-   "eloHome": 1320.1,
-   "eloAway": 1629.2
+   "eloHome": 1312.8,
+   "eloAway": 1623.2
   },
   "2027_20261213_DET_IND": {
-   "pHome": 0.2407,
-   "spread": 7.5,
-   "eloHome": 1373.5,
-   "eloAway": 1621.1
+   "pHome": 0.2218,
+   "spread": 8.2,
+   "eloHome": 1363.4,
+   "eloAway": 1623.6
   },
   "2027_20261213_HOU_CHI": {
-   "pHome": 0.2932,
-   "spread": 5.7,
+   "pHome": 0.2862,
+   "spread": 5.9,
    "eloHome": 1422,
    "eloAway": 1622.9
   },
   "2027_20261213_LAC_SAS": {
-   "pHome": 0.8731,
-   "spread": -12.5,
-   "eloHome": 1699.6,
-   "eloAway": 1412.5
+   "pHome": 0.8748,
+   "spread": -12.6,
+   "eloHome": 1702.8,
+   "eloAway": 1407.2
   },
   "2027_20261213_NOP_SAC": {
-   "pHome": 0.4776,
-   "spread": 0.6,
+   "pHome": 0.4686,
+   "spread": 0.8,
    "eloHome": 1309.7,
-   "eloAway": 1368.4
+   "eloAway": 1373.7
   },
   "2027_20261213_TOR_OKC": {
-   "pHome": 0.6958,
-   "spread": -5.4,
+   "pHome": 0.6919,
+   "spread": -5.3,
    "eloHome": 1589.2,
-   "eloAway": 1483.5
+   "eloAway": 1490.8
   },
   "2027_20261214_ATL_PHX": {
-   "pHome": 0.537,
-   "spread": -1,
-   "eloHome": 1534.2,
-   "eloAway": 1551.5
+   "pHome": 0.5153,
+   "spread": -0.4,
+   "eloHome": 1526,
+   "eloAway": 1557.5
   },
   "2027_20261214_BKN_DET": {
-   "pHome": 0.8788,
-   "spread": -12.9,
-   "eloHome": 1621.1,
-   "eloAway": 1320.1
+   "pHome": 0.8841,
+   "spread": -13.2,
+   "eloHome": 1623.6,
+   "eloAway": 1312.8
   },
   "2027_20261214_GSW_MEM": {
-   "pHome": 0.6074,
-   "spread": -2.8,
-   "eloHome": 1507.3,
-   "eloAway": 1474.5
+   "pHome": 0.6334,
+   "spread": -3.6,
+   "eloHome": 1518.8,
+   "eloAway": 1465.9
   },
   "2027_20261214_MIA_CHI": {
-   "pHome": 0.3294,
-   "spread": 4.6,
+   "pHome": 0.3161,
+   "spread": 5,
    "eloHome": 1422,
-   "eloAway": 1548.5
+   "eloAway": 1558.2
   },
   "2027_20261214_MIL_DAL": {
-   "pHome": 0.7799,
-   "spread": -8.2,
-   "eloHome": 1493.1,
-   "eloAway": 1316.4
+   "pHome": 0.7942,
+   "spread": -8.8,
+   "eloHome": 1501.3,
+   "eloAway": 1313.9
   },
   "2027_20261214_MIN_UTA": {
-   "pHome": 0.2385,
-   "spread": 7.5,
-   "eloHome": 1318.6,
-   "eloAway": 1623.3
+   "pHome": 0.2412,
+   "spread": 7.4,
+   "eloHome": 1310.6,
+   "eloAway": 1611.8
   },
   "2027_20261214_NOP_LAL": {
-   "pHome": 0.8643,
-   "spread": -12,
-   "eloHome": 1607,
-   "eloAway": 1368.4
+   "pHome": 0.8613,
+   "spread": -11.9,
+   "eloHome": 1603.8,
+   "eloAway": 1373.7
   },
   "2027_20261214_NYK_HOU": {
-   "pHome": 0.4147,
-   "spread": 2.2,
+   "pHome": 0.427,
+   "spread": 1.9,
    "eloHome": 1622.9,
-   "eloAway": 1685.8
+   "eloAway": 1676.2
   },
   "2027_20261214_PHI_ORL": {
-   "pHome": 0.4295,
-   "spread": 1.8,
+   "pHome": 0.4141,
+   "spread": 2.3,
    "eloHome": 1473.8,
-   "eloAway": 1566.1
+   "eloAway": 1576.2
   },
   "2027_20261214_TOR_CHA": {
-   "pHome": 0.5542,
-   "spread": -1.4,
+   "pHome": 0.5426,
+   "spread": -1.1,
    "eloHome": 1438.3,
-   "eloAway": 1483.5
+   "eloAway": 1490.8
   },
   "2027_20261214_WAS_BOS": {
-   "pHome": 0.8339,
-   "spread": -10.5,
-   "eloHome": 1629.2,
+   "pHome": 0.8283,
+   "spread": -10.2,
+   "eloHome": 1623.2,
    "eloAway": 1352
   },
   "2027_20261215_DEN_POR": {
-   "pHome": 0.6609,
+   "pHome": 0.6604,
    "spread": -4.3,
-   "eloHome": 1598.6,
-   "eloAway": 1525.7
+   "eloHome": 1607.1,
+   "eloAway": 1533.7
   },
   "2027_20261215_SAS_CLE": {
-   "pHome": 0.3365,
-   "spread": 4.4,
+   "pHome": 0.3312,
+   "spread": 4.6,
    "eloHome": 1533.6,
-   "eloAway": 1699.6
+   "eloAway": 1702.8
   },
   "2027_20261216_CLE_ORL": {
-   "pHome": 0.5333,
-   "spread": -0.9,
+   "pHome": 0.5321,
+   "spread": -0.8,
    "eloHome": 1473.8,
    "eloAway": 1533.6
   },
   "2027_20261216_DAL_BKN": {
-   "pHome": 0.315,
-   "spread": 5,
-   "eloHome": 1320.1,
-   "eloAway": 1493.1
+   "pHome": 0.2949,
+   "spread": 5.7,
+   "eloHome": 1312.8,
+   "eloAway": 1501.3
   },
   "2027_20261216_GSW_IND": {
-   "pHome": 0.4244,
-   "spread": 2,
-   "eloHome": 1373.5,
-   "eloAway": 1474.5
+   "pHome": 0.4209,
+   "spread": 2.1,
+   "eloHome": 1363.4,
+   "eloAway": 1465.9
   },
   "2027_20261216_LAC_CHA": {
-   "pHome": 0.5908,
-   "spread": -2.4,
+   "pHome": 0.597,
+   "spread": -2.6,
    "eloHome": 1438.3,
-   "eloAway": 1412.5
+   "eloAway": 1407.2
   },
   "2027_20261216_LAL_MIN": {
-   "pHome": 0.5846,
-   "spread": -2.2,
-   "eloHome": 1623.3,
-   "eloAway": 1607
+   "pHome": 0.5717,
+   "spread": -1.9,
+   "eloHome": 1611.8,
+   "eloAway": 1603.8
   },
   "2027_20261216_MIA_MEM": {
-   "pHome": 0.5026,
+   "pHome": 0.504,
    "spread": -0.1,
-   "eloHome": 1507.3,
-   "eloAway": 1548.5
+   "eloHome": 1518.8,
+   "eloAway": 1558.2
   },
   "2027_20261216_MIL_HOU": {
-   "pHome": 0.8791,
+   "pHome": 0.88,
    "spread": -12.9,
    "eloHome": 1622.9,
-   "eloAway": 1316.4
+   "eloAway": 1313.9
   },
   "2027_20261216_NYK_NOP": {
-   "pHome": 0.1668,
-   "spread": 10.5,
-   "eloHome": 1368.4,
-   "eloAway": 1685.8
+   "pHome": 0.1784,
+   "spread": 9.9,
+   "eloHome": 1373.7,
+   "eloAway": 1676.2
   },
   "2027_20261216_PHX_DET": {
-   "pHome": 0.6724,
-   "spread": -4.7,
-   "eloHome": 1621.1,
-   "eloAway": 1534.2
+   "pHome": 0.6847,
+   "spread": -5,
+   "eloHome": 1623.6,
+   "eloAway": 1526
   },
   "2027_20261216_SAC_OKC": {
-   "pHome": 0.8649,
-   "spread": -12.1,
+   "pHome": 0.8643,
+   "spread": -12,
    "eloHome": 1589.2,
    "eloAway": 1309.7
   },
   "2027_20261216_SAS_TOR": {
-   "pHome": 0.3174,
-   "spread": 5,
-   "eloHome": 1483.5,
-   "eloAway": 1699.6
+   "pHome": 0.3213,
+   "spread": 4.9,
+   "eloHome": 1490.8,
+   "eloAway": 1702.8
   },
   "2027_20261216_UTA_CHI": {
-   "pHome": 0.693,
-   "spread": -5.3,
+   "pHome": 0.7017,
+   "spread": -5.6,
    "eloHome": 1422,
-   "eloAway": 1318.6
+   "eloAway": 1310.6
   },
   "2027_20261216_WAS_BOS": {
-   "pHome": 0.8599,
-   "spread": -11.8,
-   "eloHome": 1629.2,
+   "pHome": 0.8551,
+   "spread": -11.5,
+   "eloHome": 1623.2,
    "eloAway": 1352
   },
   "2027_20261217_ATL_DEN": {
-   "pHome": 0.6024,
+   "pHome": 0.6041,
    "spread": -2.7,
-   "eloHome": 1525.7,
-   "eloAway": 1551.5
+   "eloHome": 1533.7,
+   "eloAway": 1557.5
   },
   "2027_20261217_DAL_PHI": {
-   "pHome": 0.7224,
+   "pHome": 0.7234,
    "spread": -6.2,
-   "eloHome": 1566.1,
-   "eloAway": 1493.1
+   "eloHome": 1576.2,
+   "eloAway": 1501.3
   },
   "2027_20261217_POR_IND": {
-   "pHome": 0.2178,
-   "spread": 8.3,
-   "eloHome": 1373.5,
-   "eloAway": 1598.6
+   "pHome": 0.1993,
+   "spread": 9,
+   "eloHome": 1363.4,
+   "eloAway": 1607.1
   },
   "2027_20261218_CHI_SAS": {
-   "pHome": 0.8602,
-   "spread": -11.8,
-   "eloHome": 1699.6,
+   "pHome": 0.8618,
+   "spread": -11.9,
+   "eloHome": 1702.8,
    "eloAway": 1422
   },
   "2027_20261218_CLE_DET": {
-   "pHome": 0.6857,
+   "pHome": 0.6877,
    "spread": -5.1,
-   "eloHome": 1621.1,
+   "eloHome": 1623.6,
    "eloAway": 1533.6
   },
   "2027_20261218_GSW_TOR": {
-   "pHome": 0.5744,
-   "spread": -1.9,
-   "eloHome": 1483.5,
-   "eloAway": 1474.5
+   "pHome": 0.5952,
+   "spread": -2.5,
+   "eloHome": 1490.8,
+   "eloAway": 1465.9
   },
   "2027_20261218_HOU_MEM": {
-   "pHome": 0.397,
-   "spread": 2.7,
-   "eloHome": 1507.3,
+   "pHome": 0.4118,
+   "spread": 2.3,
+   "eloHome": 1518.8,
    "eloAway": 1622.9
   },
   "2027_20261218_LAC_MIA": {
-   "pHome": 0.737,
-   "spread": -6.7,
-   "eloHome": 1548.5,
-   "eloAway": 1412.5
+   "pHome": 0.7524,
+   "spread": -7.2,
+   "eloHome": 1558.2,
+   "eloAway": 1407.2
   },
   "2027_20261218_LAL_MIN": {
-   "pHome": 0.5846,
-   "spread": -2.2,
-   "eloHome": 1623.3,
-   "eloAway": 1607
+   "pHome": 0.5717,
+   "spread": -1.9,
+   "eloHome": 1611.8,
+   "eloAway": 1603.8
   },
   "2027_20261218_NYK_WAS": {
-   "pHome": 0.1579,
-   "spread": 10.9,
+   "pHome": 0.1647,
+   "spread": 10.6,
    "eloHome": 1352,
-   "eloAway": 1685.8
+   "eloAway": 1676.2
   },
   "2027_20261218_OKC_CHA": {
-   "pHome": 0.3496,
-   "spread": 4,
+   "pHome": 0.3484,
+   "spread": 4.1,
    "eloHome": 1438.3,
    "eloAway": 1589.2
   },
   "2027_20261218_ORL_BKN": {
-   "pHome": 0.3459,
-   "spread": 4.1,
-   "eloHome": 1320.1,
+   "pHome": 0.3354,
+   "spread": 4.4,
+   "eloHome": 1312.8,
    "eloAway": 1473.8
   },
   "2027_20261218_PHX_MIL": {
-   "pHome": 0.2677,
-   "spread": 6.5,
-   "eloHome": 1316.4,
-   "eloAway": 1534.2
+   "pHome": 0.2733,
+   "spread": 6.4,
+   "eloHome": 1313.9,
+   "eloAway": 1526
   },
   "2027_20261218_SAC_NOP": {
-   "pHome": 0.6423,
-   "spread": -3.8,
-   "eloHome": 1368.4,
+   "pHome": 0.6481,
+   "spread": -4,
+   "eloHome": 1373.7,
    "eloAway": 1309.7
   },
   "2027_20261218_UTA_BOS": {
-   "pHome": 0.8845,
-   "spread": -13.2,
-   "eloHome": 1629.2,
-   "eloAway": 1318.6
+   "pHome": 0.8852,
+   "spread": -13.3,
+   "eloHome": 1623.2,
+   "eloAway": 1310.6
   },
   "2027_20261219_CHI_DAL": {
-   "pHome": 0.7083,
-   "spread": -5.8,
-   "eloHome": 1493.1,
+   "pHome": 0.717,
+   "spread": -6,
+   "eloHome": 1501.3,
    "eloAway": 1422
   },
   "2027_20261219_LAL_DEN": {
-   "pHome": 0.5948,
-   "spread": -2.5,
-   "eloHome": 1525.7,
-   "eloAway": 1607
+   "pHome": 0.6091,
+   "spread": -2.9,
+   "eloHome": 1533.7,
+   "eloAway": 1603.8
   },
   "2027_20261219_ORL_ATL": {
-   "pHome": 0.722,
-   "spread": -6.2,
-   "eloHome": 1551.5,
+   "pHome": 0.7278,
+   "spread": -6.4,
+   "eloHome": 1557.5,
    "eloAway": 1473.8
   },
   "2027_20261219_POR_CHA": {
-   "pHome": 0.2821,
-   "spread": 6.1,
+   "pHome": 0.2712,
+   "spread": 6.4,
    "eloHome": 1438.3,
-   "eloAway": 1598.6
+   "eloAway": 1607.1
   },
   "2027_20261220_DET_BOS": {
-   "pHome": 0.573,
-   "spread": -1.9,
-   "eloHome": 1629.2,
-   "eloAway": 1621.1
+   "pHome": 0.5599,
+   "spread": -1.6,
+   "eloHome": 1623.2,
+   "eloAway": 1623.6
   },
   "2027_20261220_GSW_MIL": {
-   "pHome": 0.3402,
-   "spread": 4.3,
-   "eloHome": 1316.4,
-   "eloAway": 1474.5
+   "pHome": 0.347,
+   "spread": 4.1,
+   "eloHome": 1313.9,
+   "eloAway": 1465.9
   },
   "2027_20261220_HOU_TOR": {
-   "pHome": 0.3648,
-   "spread": 3.6,
-   "eloHome": 1483.5,
+   "pHome": 0.3733,
+   "spread": 3.4,
+   "eloHome": 1490.8,
    "eloAway": 1622.9
   },
   "2027_20261220_IND_LAC": {
-   "pHome": 0.6092,
-   "spread": -2.9,
-   "eloHome": 1412.5,
-   "eloAway": 1373.5
+   "pHome": 0.6145,
+   "spread": -3,
+   "eloHome": 1407.2,
+   "eloAway": 1363.4
   },
   "2027_20261220_OKC_ATL": {
-   "pHome": 0.4432,
-   "spread": 1.5,
-   "eloHome": 1551.5,
+   "pHome": 0.4505,
+   "spread": 1.3,
+   "eloHome": 1557.5,
    "eloAway": 1589.2
   },
   "2027_20261220_PHX_MEM": {
-   "pHome": 0.5231,
-   "spread": -0.6,
-   "eloHome": 1507.3,
-   "eloAway": 1534.2
+   "pHome": 0.5502,
+   "spread": -1.3,
+   "eloHome": 1518.8,
+   "eloAway": 1526
   },
   "2027_20261220_SAC_MIA": {
-   "pHome": 0.8351,
-   "spread": -10.5,
-   "eloHome": 1548.5,
+   "pHome": 0.842,
+   "spread": -10.9,
+   "eloHome": 1558.2,
    "eloAway": 1309.7
   },
   "2027_20261220_SAS_NOP": {
-   "pHome": 0.1599,
-   "spread": 10.8,
-   "eloHome": 1368.4,
-   "eloAway": 1699.6
+   "pHome": 0.1608,
+   "spread": 10.7,
+   "eloHome": 1373.7,
+   "eloAway": 1702.8
   },
   "2027_20261220_UTA_CLE": {
-   "pHome": 0.8154,
-   "spread": -9.7,
+   "pHome": 0.8215,
+   "spread": -9.9,
    "eloHome": 1533.6,
-   "eloAway": 1318.6
+   "eloAway": 1310.6
   },
   "2027_20261220_WAS_BKN": {
-   "pHome": 0.5161,
-   "spread": -0.4,
-   "eloHome": 1320.1,
+   "pHome": 0.5043,
+   "spread": -0.1,
+   "eloHome": 1312.8,
    "eloAway": 1352
   },
   "2027_20261221_CHI_MIA": {
-   "pHome": 0.6783,
-   "spread": -4.8,
-   "eloHome": 1548.5,
+   "pHome": 0.6892,
+   "spread": -5.2,
+   "eloHome": 1558.2,
    "eloAway": 1422
   },
   "2027_20261221_DEN_LAC": {
-   "pHome": 0.3401,
-   "spread": 4.3,
-   "eloHome": 1412.5,
-   "eloAway": 1525.7
+   "pHome": 0.322,
+   "spread": 4.8,
+   "eloHome": 1407.2,
+   "eloAway": 1533.7
   },
   "2027_20261221_IND_LAL": {
-   "pHome": 0.8574,
-   "spread": -11.7,
-   "eloHome": 1607,
-   "eloAway": 1373.5
+   "pHome": 0.8615,
+   "spread": -11.9,
+   "eloHome": 1603.8,
+   "eloAway": 1363.4
   },
   "2027_20261221_MEM_NOP": {
-   "pHome": 0.3654,
-   "spread": 3.6,
-   "eloHome": 1368.4,
-   "eloAway": 1507.3
+   "pHome": 0.356,
+   "spread": 3.9,
+   "eloHome": 1373.7,
+   "eloAway": 1518.8
   },
   "2027_20261221_MIL_SAS": {
-   "pHome": 0.9208,
-   "spread": -15.9,
-   "eloHome": 1699.6,
-   "eloAway": 1316.4
+   "pHome": 0.9228,
+   "spread": -16.1,
+   "eloHome": 1702.8,
+   "eloAway": 1313.9
   },
   "2027_20261221_NYK_CLE": {
-   "pHome": 0.2857,
-   "spread": 6,
+   "pHome": 0.2961,
+   "spread": 5.6,
    "eloHome": 1533.6,
-   "eloAway": 1685.8
+   "eloAway": 1676.2
   },
   "2027_20261221_PHI_CHA": {
-   "pHome": 0.3669,
-   "spread": 3.5,
+   "pHome": 0.3523,
+   "spread": 4,
    "eloHome": 1438.3,
-   "eloAway": 1566.1
+   "eloAway": 1576.2
   },
   "2027_20261221_PHX_MIN": {
-   "pHome": 0.7405,
-   "spread": -6.8,
-   "eloHome": 1623.3,
-   "eloAway": 1534.2
+   "pHome": 0.7359,
+   "spread": -6.7,
+   "eloHome": 1611.8,
+   "eloAway": 1526
   },
   "2027_20261221_POR_BKN": {
-   "pHome": 0.1659,
-   "spread": 10.5,
-   "eloHome": 1320.1,
-   "eloAway": 1598.6
+   "pHome": 0.1531,
+   "spread": 11.1,
+   "eloHome": 1312.8,
+   "eloAway": 1607.1
   },
   "2027_20261221_SAC_ORL": {
-   "pHome": 0.8057,
+   "pHome": 0.8049,
    "spread": -9.2,
    "eloHome": 1473.8,
    "eloAway": 1309.7
   },
   "2027_20261222_DAL_GSW": {
-   "pHome": 0.528,
-   "spread": -0.7,
-   "eloHome": 1474.5,
-   "eloAway": 1493.1
+   "pHome": 0.5025,
+   "spread": -0.1,
+   "eloHome": 1465.9,
+   "eloAway": 1501.3
   },
   "2027_20261222_DET_OKC": {
-   "pHome": 0.516,
-   "spread": -0.4,
+   "pHome": 0.5112,
+   "spread": -0.3,
    "eloHome": 1589.2,
-   "eloAway": 1621.1
+   "eloAway": 1623.6
   },
   "2027_20261222_TOR_WAS": {
-   "pHome": 0.3753,
-   "spread": 3.3,
+   "pHome": 0.3644,
+   "spread": 3.6,
    "eloHome": 1352,
-   "eloAway": 1483.5
+   "eloAway": 1490.8
   },
   "2027_20261223_CHA_ORL": {
-   "pHome": 0.6111,
+   "pHome": 0.6099,
    "spread": -2.9,
    "eloHome": 1473.8,
    "eloAway": 1438.3
   },
   "2027_20261223_CHI_MIA": {
-   "pHome": 0.7206,
-   "spread": -6.2,
-   "eloHome": 1548.5,
+   "pHome": 0.7306,
+   "spread": -6.5,
+   "eloHome": 1558.2,
    "eloAway": 1422
   },
   "2027_20261223_CLE_WAS": {
-   "pHome": 0.2634,
+   "pHome": 0.2624,
    "spread": 6.7,
    "eloHome": 1352,
    "eloAway": 1533.6
   },
   "2027_20261223_DAL_SAC": {
-   "pHome": 0.3529,
-   "spread": 3.9,
+   "pHome": 0.341,
+   "spread": 4.3,
    "eloHome": 1309.7,
-   "eloAway": 1493.1
+   "eloAway": 1501.3
   },
   "2027_20261223_DEN_LAL": {
-   "pHome": 0.6717,
-   "spread": -4.7,
-   "eloHome": 1607,
-   "eloAway": 1525.7
+   "pHome": 0.6561,
+   "spread": -4.2,
+   "eloHome": 1603.8,
+   "eloAway": 1533.7
   },
   "2027_20261223_DET_ATL": {
-   "pHome": 0.5337,
-   "spread": -0.9,
-   "eloHome": 1551.5,
-   "eloAway": 1621.1
+   "pHome": 0.5375,
+   "spread": -1,
+   "eloHome": 1557.5,
+   "eloAway": 1623.6
   },
   "2027_20261223_GSW_LAC": {
-   "pHome": 0.5303,
-   "spread": -0.8,
-   "eloHome": 1412.5,
-   "eloAway": 1474.5
+   "pHome": 0.5337,
+   "spread": -0.9,
+   "eloHome": 1407.2,
+   "eloAway": 1465.9
   },
   "2027_20261223_HOU_PHI": {
-   "pHome": 0.4731,
-   "spread": 0.7,
-   "eloHome": 1566.1,
+   "pHome": 0.4863,
+   "spread": 0.4,
+   "eloHome": 1576.2,
    "eloAway": 1622.9
   },
   "2027_20261223_IND_PHX": {
-   "pHome": 0.7637,
-   "spread": -7.6,
-   "eloHome": 1534.2,
-   "eloAway": 1373.5
+   "pHome": 0.7647,
+   "spread": -7.7,
+   "eloHome": 1526,
+   "eloAway": 1363.4
   },
   "2027_20261223_MIN_MIL": {
-   "pHome": 0.1754,
-   "spread": 10.1,
-   "eloHome": 1316.4,
-   "eloAway": 1623.3
+   "pHome": 0.1823,
+   "spread": 9.8,
+   "eloHome": 1313.9,
+   "eloAway": 1611.8
   },
   "2027_20261223_OKC_NOP": {
-   "pHome": 0.3115,
-   "spread": 5.2,
-   "eloHome": 1368.4,
+   "pHome": 0.317,
+   "spread": 5,
+   "eloHome": 1373.7,
    "eloAway": 1589.2
   },
   "2027_20261223_POR_BOS": {
-   "pHome": 0.6112,
-   "spread": -2.9,
-   "eloHome": 1629.2,
-   "eloAway": 1598.6
+   "pHome": 0.59,
+   "spread": -2.4,
+   "eloHome": 1623.2,
+   "eloAway": 1607.1
   },
   "2027_20261223_SAS_BKN": {
-   "pHome": 0.126,
-   "spread": 12.6,
-   "eloHome": 1320.1,
-   "eloAway": 1699.6
+   "pHome": 0.1189,
+   "spread": 13,
+   "eloHome": 1312.8,
+   "eloAway": 1702.8
   },
   "2027_20261223_TOR_MEM": {
-   "pHome": 0.6491,
-   "spread": -4,
-   "eloHome": 1507.3,
-   "eloAway": 1483.5
+   "pHome": 0.6535,
+   "spread": -4.1,
+   "eloHome": 1518.8,
+   "eloAway": 1490.8
   },
   "2027_20261223_UTA_NYK": {
-   "pHome": 0.9116,
-   "spread": -15.2,
-   "eloHome": 1685.8,
-   "eloAway": 1318.6
+   "pHome": 0.9104,
+   "spread": -15.1,
+   "eloHome": 1676.2,
+   "eloAway": 1310.6
   },
   "2027_20261225_DEN_GSW": {
-   "pHome": 0.481,
-   "spread": 0.5,
-   "eloHome": 1474.5,
-   "eloAway": 1525.7
+   "pHome": 0.456,
+   "spread": 1.1,
+   "eloHome": 1465.9,
+   "eloAway": 1533.7
   },
   "2027_20261225_MIA_BOS": {
-   "pHome": 0.6708,
-   "spread": -4.6,
-   "eloHome": 1629.2,
-   "eloAway": 1548.5
+   "pHome": 0.6495,
+   "spread": -4,
+   "eloHome": 1623.2,
+   "eloAway": 1558.2
   },
   "2027_20261225_OKC_MIN": {
-   "pHome": 0.6161,
-   "spread": -3.1,
-   "eloHome": 1623.3,
+   "pHome": 0.5991,
+   "spread": -2.6,
+   "eloHome": 1611.8,
    "eloAway": 1589.2
   },
   "2027_20261225_PHI_LAL": {
-   "pHome": 0.6185,
-   "spread": -3.1,
-   "eloHome": 1607,
-   "eloAway": 1566.1
+   "pHome": 0.599,
+   "spread": -2.6,
+   "eloHome": 1603.8,
+   "eloAway": 1576.2
   },
   "2027_20261225_SAS_NYK": {
-   "pHome": 0.542,
-   "spread": -1.1,
-   "eloHome": 1685.8,
-   "eloAway": 1699.6
+   "pHome": 0.5223,
+   "spread": -0.6,
+   "eloHome": 1676.2,
+   "eloAway": 1702.8
   },
   "2027_20261226_CHA_ATL": {
-   "pHome": 0.7109,
-   "spread": -5.8,
-   "eloHome": 1551.5,
+   "pHome": 0.7168,
+   "spread": -6,
+   "eloHome": 1557.5,
    "eloAway": 1438.3
   },
   "2027_20261226_DET_CHI": {
-   "pHome": 0.2894,
-   "spread": 5.8,
+   "pHome": 0.2854,
+   "spread": 6,
    "eloHome": 1422,
-   "eloAway": 1621.1
+   "eloAway": 1623.6
   },
   "2027_20261226_IND_UTA": {
-   "pHome": 0.5689,
+   "pHome": 0.5706,
    "spread": -1.8,
-   "eloHome": 1318.6,
-   "eloAway": 1373.5
+   "eloHome": 1310.6,
+   "eloAway": 1363.4
   },
   "2027_20261226_MEM_LAC": {
-   "pHome": 0.4261,
-   "spread": 1.9,
-   "eloHome": 1412.5,
-   "eloAway": 1507.3
+   "pHome": 0.4014,
+   "spread": 2.6,
+   "eloHome": 1407.2,
+   "eloAway": 1518.8
   },
   "2027_20261226_NOP_BKN": {
-   "pHome": 0.4924,
-   "spread": 0.2,
-   "eloHome": 1320.1,
-   "eloAway": 1368.4
+   "pHome": 0.4731,
+   "spread": 0.7,
+   "eloHome": 1312.8,
+   "eloAway": 1373.7
   },
   "2027_20261226_PHX_DAL": {
-   "pHome": 0.5027,
-   "spread": -0.1,
-   "eloHome": 1493.1,
-   "eloAway": 1534.2
+   "pHome": 0.5252,
+   "spread": -0.7,
+   "eloHome": 1501.3,
+   "eloAway": 1526
   },
   "2027_20261226_POR_WAS": {
-   "pHome": 0.2365,
-   "spread": 7.6,
+   "pHome": 0.2268,
+   "spread": 8,
    "eloHome": 1352,
-   "eloAway": 1598.6
+   "eloAway": 1607.1
   },
   "2027_20261226_TOR_ORL": {
-   "pHome": 0.5478,
-   "spread": -1.2,
+   "pHome": 0.5361,
+   "spread": -0.9,
    "eloHome": 1473.8,
-   "eloAway": 1483.5
+   "eloAway": 1490.8
   },
   "2027_20261227_ATL_SAS": {
-   "pHome": 0.7909,
-   "spread": -8.6,
-   "eloHome": 1699.6,
-   "eloAway": 1551.5
+   "pHome": 0.7874,
+   "spread": -8.5,
+   "eloHome": 1702.8,
+   "eloAway": 1557.5
   },
   "2027_20261227_BKN_NYK": {
-   "pHome": 0.9298,
-   "spread": -16.8,
-   "eloHome": 1685.8,
-   "eloAway": 1320.1
+   "pHome": 0.9286,
+   "spread": -16.7,
+   "eloHome": 1676.2,
+   "eloAway": 1312.8
   },
   "2027_20261227_CHA_MIA": {
-   "pHome": 0.7526,
-   "spread": -7.2,
-   "eloHome": 1548.5,
+   "pHome": 0.7619,
+   "spread": -7.6,
+   "eloHome": 1558.2,
    "eloAway": 1438.3
   },
   "2027_20261227_IND_DEN": {
-   "pHome": 0.8455,
-   "spread": -11,
-   "eloHome": 1525.7,
-   "eloAway": 1373.5
+   "pHome": 0.858,
+   "spread": -11.7,
+   "eloHome": 1533.7,
+   "eloAway": 1363.4
   },
   "2027_20261227_MEM_LAL": {
-   "pHome": 0.7412,
-   "spread": -6.8,
-   "eloHome": 1607,
-   "eloAway": 1507.3
+   "pHome": 0.7235,
+   "spread": -6.3,
+   "eloHome": 1603.8,
+   "eloAway": 1518.8
   },
   "2027_20261227_MIL_ORL": {
-   "pHome": 0.7099,
-   "spread": -5.8,
+   "pHome": 0.7117,
+   "spread": -5.9,
    "eloHome": 1473.8,
-   "eloAway": 1316.4
+   "eloAway": 1313.9
   },
   "2027_20261227_MIN_GSW": {
-   "pHome": 0.3523,
-   "spread": 4,
-   "eloHome": 1474.5,
-   "eloAway": 1623.3
+   "pHome": 0.355,
+   "spread": 3.9,
+   "eloHome": 1465.9,
+   "eloAway": 1611.8
   },
   "2027_20261227_OKC_HOU": {
-   "pHome": 0.6155,
-   "spread": -3.1,
+   "pHome": 0.6143,
+   "spread": -3,
    "eloHome": 1622.9,
    "eloAway": 1589.2
   },
   "2027_20261227_PHI_LAC": {
-   "pHome": 0.2959,
-   "spread": 5.6,
-   "eloHome": 1412.5,
-   "eloAway": 1566.1
+   "pHome": 0.2768,
+   "spread": 6.2,
+   "eloHome": 1407.2,
+   "eloAway": 1576.2
   },
   "2027_20261227_POR_DET": {
-   "pHome": 0.5932,
-   "spread": -2.5,
-   "eloHome": 1621.1,
-   "eloAway": 1598.6
+   "pHome": 0.5835,
+   "spread": -2.2,
+   "eloHome": 1623.6,
+   "eloAway": 1607.1
   },
   "2027_20261227_UTA_SAC": {
-   "pHome": 0.612,
-   "spread": -3,
+   "pHome": 0.6217,
+   "spread": -3.2,
    "eloHome": 1309.7,
-   "eloAway": 1318.6
+   "eloAway": 1310.6
   },
   "2027_20261227_WAS_CLE": {
-   "pHome": 0.8253,
+   "pHome": 0.8245,
    "spread": -10.1,
    "eloHome": 1533.6,
    "eloAway": 1352
+  },
+  "2027_20261228_CLE_BOS": {
+   "pHome": 0.7345,
+   "spread": -6.6,
+   "eloHome": 1623.2,
+   "eloAway": 1533.6
+  },
+  "2027_20261228_GSW_PHX": {
+   "pHome": 0.7,
+   "spread": -5.5,
+   "eloHome": 1526,
+   "eloAway": 1465.9
+  },
+  "2027_20261228_MIN_DEN": {
+   "pHome": 0.5346,
+   "spread": -0.9,
+   "eloHome": 1533.7,
+   "eloAway": 1611.8
+  },
+  "2027_20261228_NOP_TOR": {
+   "pHome": 0.7144,
+   "spread": -6,
+   "eloHome": 1490.8,
+   "eloAway": 1373.7
   }
  },
- "generated": "2026-11-27T17:29Z"
+ "generated": "2026-11-28T16:12Z"
 }

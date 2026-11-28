@@ -391,7 +391,7 @@
     "name": "Grayson Allen",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5060701",
@@ -1401,7 +1401,7 @@
     "name": "Johnny Furphy",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4396993",

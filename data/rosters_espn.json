@@ -1904,7 +1904,7 @@
     "name": "Isaiah Stewart",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5112087",
@@ -2409,7 +2409,7 @@
     "name": "Zion Williamson",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    }
   ],
   "NYK": [
@@ -2432,7 +2432,7 @@
     "name": "OG Anunoby",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3147657",
@@ -2453,7 +2453,7 @@
     "name": "Jordan Clarkson",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5211983",
@@ -2495,7 +2495,7 @@
     "name": "Miles McBride",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4838721",
@@ -3342,7 +3342,7 @@
     "name": "Keldon Johnson",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4713010",
@@ -3535,7 +3535,7 @@
     "name": "Mo Bamba",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4065673",

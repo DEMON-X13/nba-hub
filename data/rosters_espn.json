@@ -412,7 +412,7 @@
     "name": "Moussa Diabate",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4701225",
@@ -2463,6 +2463,13 @@
     "injured": false
    },
    {
+    "id": "5289900",
+    "name": "Mohamed Diawara",
+    "pos": "F",
+    "status": "active",
+    "injured": false
+   },
+   {
     "id": "6585",
     "name": "Andre Drummond",
     "pos": "C",
@@ -2681,7 +2688,7 @@
     "name": "Anthony Black",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4278572",
@@ -3107,7 +3114,7 @@
     "name": "Ja Morant",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4066399",
@@ -3135,7 +3142,7 @@
     "name": "Robert Williams III",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4706557",
@@ -3477,7 +3484,7 @@
     "name": "Collin Murray-Boyles",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3134908",
@@ -3491,7 +3498,7 @@
     "name": "Immanuel Quickley",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4432241",
@@ -3512,7 +3519,7 @@
     "name": "Ja'Kobe Walter",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    }
   ],
   "UTA": [
@@ -3684,7 +3691,7 @@
     "name": "Anthony Davis",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5142718",
@@ -3733,7 +3740,7 @@
     "name": "Felix Okpara",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5144126",

@@ -412,7 +412,7 @@
     "name": "Moussa Diabate",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4701225",
@@ -540,7 +540,7 @@
     "name": "Noa Essengue",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4871145",
@@ -610,7 +610,7 @@
     "name": "Jalen Smith",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4848625",
@@ -1429,7 +1429,7 @@
     "name": "T.J. McConnell",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "2580365",
@@ -1799,7 +1799,7 @@
     "name": "Zach Edey",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "2991070",
@@ -2481,7 +2481,7 @@
     "name": "Josh Hart",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4897943",
@@ -2816,7 +2816,7 @@
     "name": "Kentavious Caldwell-Pope",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5124612",
@@ -3349,7 +3349,7 @@
     "name": "Keldon Johnson",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4713010",
@@ -3484,7 +3484,7 @@
     "name": "Collin Murray-Boyles",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3134908",
@@ -3498,7 +3498,7 @@
     "name": "Immanuel Quickley",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4432241",
@@ -3619,7 +3619,7 @@
     "name": "Svi Mykhailiuk",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3102530",

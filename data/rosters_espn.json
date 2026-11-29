@@ -384,7 +384,7 @@
     "name": "Michael Ajayi",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3135045",
@@ -2281,7 +2281,7 @@
     "name": "Rocco Zikarsky",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    }
   ],
   "NOP": [
@@ -2458,13 +2458,6 @@
    {
     "id": "5211983",
     "name": "Pacome Dadiet",
-    "pos": "F",
-    "status": "active",
-    "injured": false
-   },
-   {
-    "id": "5289900",
-    "name": "Mohamed Diawara",
     "pos": "F",
     "status": "active",
     "injured": false

@@ -817,7 +817,7 @@
     "name": "Daniel Gafford",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5105806",
@@ -831,7 +831,7 @@
     "name": "Kyrie Irving",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4873153",
@@ -1257,7 +1257,7 @@
     "name": "Gui Santos",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4397040",
@@ -2069,21 +2069,21 @@
     "name": "Tyler Herro",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5214640",
     "name": "Kasparas Jakucionis",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4432848",
     "name": "Jaime Jaquez Jr.",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4697268",
@@ -2097,7 +2097,7 @@
     "name": "Kyle Kuzma",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "2991043",
@@ -2225,7 +2225,7 @@
     "name": "Rudy Gobert",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4592492",
@@ -3037,7 +3037,7 @@
     "name": "Deni Avdija",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4431736",

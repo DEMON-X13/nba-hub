@@ -50,15 +50,6 @@
   ],
   "BOS": [
    {
-    "id": "4351852",
-    "name": "Mitchell Robinson",
-    "pos": "C",
-    "status": "Out",
-    "detail": "Illness",
-    "date": "2026-11-30",
-    "returns": "2026-11-30"
-   },
-   {
     "id": "4251",
     "name": "Paul George",
     "pos": "F",
@@ -246,7 +237,7 @@
     "name": "Jamal Murray",
     "pos": "G",
     "status": "Out",
-    "detail": "Rest",
+    "detail": "Knee",
     "date": "2026-11-30",
     "returns": "2026-12-02"
    },
@@ -437,7 +428,7 @@
     "pos": "C",
     "status": "Day-To-Day",
     "detail": "Toe Soreness",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "returns": "2026-12-01"
    },
    {
@@ -546,6 +537,15 @@
   ],
   "MIL": [
    {
+    "id": "4432848",
+    "name": "Jaime Jaquez Jr.",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Ankle",
+    "date": "2026-12-01",
+    "returns": "2026-12-02"
+   },
+   {
     "id": "5214640",
     "name": "Kasparas Jakucionis",
     "pos": "G",
@@ -553,15 +553,6 @@
     "detail": "Ankle",
     "date": "2026-11-30",
     "returns": "2026-12-02"
-   },
-   {
-    "id": "4432848",
-    "name": "Jaime Jaquez Jr.",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Ankle",
-    "date": "2026-11-30",
-    "returns": "2026-11-30"
    },
    {
     "id": "3133628",
@@ -613,15 +604,6 @@
   ],
   "NOP": [
    {
-    "id": "4683634",
-    "name": "Bennedict Mathurin",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Foot Plantar Fasciitis",
-    "date": "2026-11-30",
-    "returns": "2026-11-30"
-   },
-   {
     "id": "4277813",
     "name": "Herbert Jones",
     "pos": "F",
@@ -668,6 +650,15 @@
    }
   ],
   "NYK": [
+   {
+    "id": "2528426",
+    "name": "Jordan Clarkson",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Foot",
+    "date": "2026-12-01",
+    "returns": "2026-12-01"
+   },
    {
     "id": "6585",
     "name": "Andre Drummond",
@@ -850,49 +841,49 @@
   ],
   "POR": [
    {
+    "id": "4706557",
+    "name": "Chris Youngblood",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Heel Bruise",
+    "date": "2026-12-01",
+    "returns": "2026-12-01"
+   },
+   {
     "id": "4066211",
     "name": "Robert Williams III",
     "pos": "C",
     "status": "Day-To-Day",
     "detail": "Illness",
-    "date": "2026-11-30",
-    "returns": "2026-12-01"
-   },
-   {
-    "id": "6606",
-    "name": "Damian Lillard",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Calf Soreness",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "returns": "2026-12-01"
    },
    {
     "id": "5217746",
     "name": "Yang Hansen",
     "pos": "C",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Ankle Sprain",
-    "date": "2026-11-30",
-    "returns": "2026-12-01"
+    "date": "2026-12-01",
+    "returns": "2026-12-03"
+   },
+   {
+    "id": "6606",
+    "name": "Damian Lillard",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Calf Soreness",
+    "date": "2026-12-01",
+    "returns": "2026-12-03"
    },
    {
     "id": "4683021",
     "name": "Deni Avdija",
     "pos": "F",
     "status": "Day-To-Day",
-    "detail": "Leg",
-    "date": "2026-11-30",
+    "detail": "Quadriceps Bruise",
+    "date": "2026-12-01",
     "returns": "2026-12-01"
-   },
-   {
-    "id": "4706557",
-    "name": "Chris Youngblood",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Heel Bruise",
-    "date": "2026-11-29",
-    "returns": "2026-12-05"
    },
    {
     "id": "4578893",
@@ -943,15 +934,6 @@
    }
   ],
   "SAS": [
-   {
-    "id": "4395723",
-    "name": "Keldon Johnson",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Johnson (knee) is questionable for Monday's game against Milwaukee due to left knee soreness.",
-    "date": "2026-11-30",
-    "returns": ""
-   },
    {
     "id": "5037871",
     "name": "Dylan Harper",
@@ -1023,10 +1005,10 @@
     "id": "3133602",
     "name": "Svi Mykhailiuk",
     "pos": "G",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Calf Strain",
-    "date": "2026-11-30",
-    "returns": "2026-12-01"
+    "date": "2026-12-01",
+    "returns": "2026-12-03"
    },
    {
     "id": "4066336",

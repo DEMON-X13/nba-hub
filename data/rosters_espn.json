@@ -212,7 +212,7 @@
     "name": "Mitchell Robinson",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4593841",
@@ -2332,7 +2332,7 @@
     "name": "Bennedict Mathurin",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4997538",
@@ -2453,7 +2453,7 @@
     "name": "Jordan Clarkson",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5211983",
@@ -3545,13 +3545,6 @@
     "injured": false
    },
    {
-    "id": "4065673",
-    "name": "Tony Bradley",
-    "pos": "C",
-    "status": "active",
-    "injured": false
-   },
-   {
     "id": "4683736",
     "name": "Kobe Bufkin",
     "pos": "G",
@@ -3646,6 +3639,13 @@
     "id": "5105839",
     "name": "Brice Sensabaugh",
     "pos": "F",
+    "status": "active",
+    "injured": false
+   },
+   {
+    "id": "4432174",
+    "name": "Cam Thomas",
+    "pos": "G",
     "status": "active",
     "injured": false
    }

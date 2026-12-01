@@ -2042,20 +2042,20 @@
  },
  "upcoming": {
   "2027_20261130_BOS_DAL": {
-   "pHome": 0.4542,
-   "spread": 1.4
+   "pHome": 0.4678,
+   "spread": 1
   },
   "2027_20261130_DEN_DET": {
-   "pHome": 0.5763,
-   "spread": -2.4
+   "pHome": 0.7916,
+   "spread": -10.2
   },
   "2027_20261130_LAL_HOU": {
    "pHome": 0.7077,
    "spread": -6.8
   },
   "2027_20261130_NOP_SAC": {
-   "pHome": 0.4704,
-   "spread": 0.9
+   "pHome": 0.5725,
+   "spread": -2.2
   },
   "2027_20261130_OKC_BKN": {
    "pHome": 0.3144,
@@ -2082,16 +2082,16 @@
    "spread": -4.8
   },
   "2027_20261201_MEM_PHI": {
-   "pHome": 0.5312,
-   "spread": -1
+   "pHome": 0.4784,
+   "spread": 0.7
   },
   "2027_20261201_MIN_POR": {
-   "pHome": 0.5459,
-   "spread": -1.4
+   "pHome": 0.6134,
+   "spread": -3.5
   },
   "2027_20261201_NYK_CHI": {
-   "pHome": 0.2984,
-   "spread": 6.5
+   "pHome": 0.2623,
+   "spread": 7.9
   },
   "2027_20261201_TOR_HOU": {
    "pHome": 0.7734,
@@ -2102,8 +2102,8 @@
    "spread": -6.1
   },
   "2027_20261202_BKN_OKC": {
-   "pHome": 0.782,
-   "spread": -9.8
+   "pHome": 0.7979,
+   "spread": -10.5
   },
   "2027_20261202_CHA_BOS": {
    "pHome": 0.8123,
@@ -2829,5 +2829,5 @@
  "status": {
   "ok": true
  },
- "generated": "2026-11-30T20:17Z"
+ "generated": "2026-12-01T00:07Z"
 }

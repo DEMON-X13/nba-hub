@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "teams": {
   "ATL": [
    {
@@ -581,7 +581,7 @@
     "status": "Day-To-Day",
     "detail": "Knee",
     "date": "2026-11-25",
-    "returns": "2026-12-01"
+    "returns": "2026-12-02"
    },
    {
     "id": "3907497",
@@ -862,15 +862,6 @@
    }
   ],
   "TOR": [
-   {
-    "id": "4433134",
-    "name": "Scottie Barnes",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Knee",
-    "date": "2026-12-02",
-    "returns": "2026-12-01"
-   },
    {
     "id": "6450",
     "name": "Kawhi Leonard",

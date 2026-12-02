@@ -163,7 +163,7 @@
     "name": "Paul George",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5175647",
@@ -547,7 +547,7 @@
     "name": "Josh Giddey",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4683750",
@@ -668,7 +668,7 @@
     "name": "James Harden",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "2995706",
@@ -710,7 +710,7 @@
     "name": "Norchad Omier",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4701233",
@@ -880,7 +880,7 @@
     "name": "Marcus Sasser",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4278078",
@@ -917,7 +917,7 @@
     "name": "DeMar DeRozan",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4065813",
@@ -931,7 +931,7 @@
     "name": "Aaron Gordon",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4433607",
@@ -980,7 +980,7 @@
     "name": "Jamal Murray",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4433629",
@@ -1208,7 +1208,7 @@
     "name": "De'Anthony Melton",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4432171",
@@ -1236,7 +1236,7 @@
     "name": "Brandin Podziemski",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3102531",
@@ -1257,7 +1257,7 @@
     "name": "Gui Santos",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4397040",
@@ -1385,7 +1385,7 @@
     "name": "Fred VanVleet",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    }
   ],
   "IND": [
@@ -1429,7 +1429,7 @@
     "name": "T.J. McConnell",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "2580365",
@@ -1762,7 +1762,7 @@
     "name": "Matisse Thybulle",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4278077",
@@ -1904,7 +1904,7 @@
     "name": "Isaiah Stewart",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5112087",
@@ -1927,7 +1927,7 @@
     "name": "Giannis Antetokounmpo",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5107157",
@@ -1990,7 +1990,7 @@
     "name": "Pelle Larsson",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4278053",
@@ -2332,7 +2332,7 @@
     "name": "Bennedict Mathurin",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4997538",
@@ -2588,7 +2588,7 @@
     "name": "Aday Mara",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4683778",
@@ -2630,7 +2630,7 @@
     "name": "Nikola Topic",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4683692",
@@ -2758,7 +2758,7 @@
     "name": "Kevin Porter Jr.",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5239561",
@@ -2795,7 +2795,7 @@
     "name": "Dominick Barlow",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5105637",
@@ -3037,7 +3037,7 @@
     "name": "Deni Avdija",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4431736",
@@ -3249,7 +3249,7 @@
     "name": "Maxime Raynaud",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3155942",
@@ -3307,14 +3307,14 @@
     "name": "Stephon Castle",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4592479",
     "name": "Julian Champagnie",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4066259",
@@ -3335,7 +3335,7 @@
     "name": "Dylan Harper",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "6440",
@@ -3398,7 +3398,7 @@
     "name": "Victor Wembanyama",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    }
   ],
   "TOR": [
@@ -3414,7 +3414,7 @@
     "name": "Scottie Barnes",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4395625",
@@ -3449,7 +3449,7 @@
     "name": "Allen Graves",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4431684",
@@ -3577,7 +3577,7 @@
     "name": "Josh Green",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4397077",

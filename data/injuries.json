@@ -93,9 +93,9 @@
     "id": "5044385",
     "name": "Leonard Miller",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Hamstring Soreness",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "returns": "2026-12-03"
    },
    {
@@ -122,9 +122,9 @@
     "id": "3992",
     "name": "James Harden",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Illness",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "returns": "2026-12-03"
    },
    {
@@ -327,25 +327,34 @@
   ],
   "HOU": [
    {
-    "id": "4592857",
-    "name": "Isaiah Crawford",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Knee Not Specified",
-    "date": "2026-12-01",
-    "returns": "2026-12-06"
-   },
-   {
     "id": "2991230",
     "name": "Fred VanVleet",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Rest",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
+    "returns": "2026-12-06"
+   },
+   {
+    "id": "4592857",
+    "name": "Isaiah Crawford",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Knee Not Specified",
+    "date": "2026-12-02",
     "returns": "2026-12-06"
    }
   ],
   "IND": [
+   {
+    "id": "5157066",
+    "name": "Johnny Furphy",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Knee Surgery",
+    "date": "2026-12-02",
+    "returns": "2026-12-13"
+   },
    {
     "id": "4396993",
     "name": "Tyrese Haliburton",
@@ -354,15 +363,6 @@
     "detail": "Rest",
     "date": "2026-12-02",
     "returns": "2026-12-02"
-   },
-   {
-    "id": "5157066",
-    "name": "Johnny Furphy",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Knee Surgery",
-    "date": "2026-11-28",
-    "returns": "2026-12-13"
    },
    {
     "id": "4433076",
@@ -379,9 +379,9 @@
     "id": "5108024",
     "name": "Yanic Konan Niederhauser",
     "pos": "C",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Toe Soreness",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "returns": "2026-12-02"
    },
    {
@@ -419,9 +419,9 @@
     "id": "4600663",
     "name": "Zach Edey",
     "pos": "C",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Ankle Soreness",
-    "date": "2026-11-30",
+    "date": "2026-12-02",
     "returns": "2026-12-02"
    },
    {
@@ -471,15 +471,6 @@
    }
   ],
   "MIL": [
-   {
-    "id": "5214640",
-    "name": "Kasparas Jakucionis",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Ankle",
-    "date": "2026-12-02",
-    "returns": "2026-12-06"
-   },
    {
     "id": "4432848",
     "name": "Jaime Jaquez Jr.",
@@ -598,18 +589,18 @@
     "id": "3062679",
     "name": "Josh Hart",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Calf",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "returns": "2026-12-02"
    },
    {
     "id": "2528426",
     "name": "Jordan Clarkson",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Foot",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "returns": "2026-12-02"
    },
    {
@@ -749,30 +740,30 @@
   ],
   "POR": [
    {
-    "id": "4706557",
-    "name": "Chris Youngblood",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Heel Bruise",
-    "date": "2026-12-02",
-    "returns": "2026-12-03"
-   },
-   {
     "id": "4066211",
     "name": "Robert Williams III",
     "pos": "C",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Illness",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "returns": "2026-12-03"
    },
    {
     "id": "5217746",
     "name": "Yang Hansen",
     "pos": "C",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Ankle Sprain",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
+    "returns": "2026-12-03"
+   },
+   {
+    "id": "4706557",
+    "name": "Chris Youngblood",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Heel Bruise",
+    "date": "2026-12-02",
     "returns": "2026-12-03"
    },
    {
@@ -883,21 +874,21 @@
   ],
   "UTA": [
    {
-    "id": "4432811",
-    "name": "Josh Green",
+    "id": "3133602",
+    "name": "Svi Mykhailiuk",
     "pos": "G",
-    "status": "Out",
-    "detail": "Ankle Sprain",
+    "status": "Day-To-Day",
+    "detail": "Calf Strain",
     "date": "2026-12-02",
     "returns": "2026-12-03"
    },
    {
-    "id": "3133602",
-    "name": "Svi Mykhailiuk",
+    "id": "4432811",
+    "name": "Josh Green",
     "pos": "G",
-    "status": "Out",
-    "detail": "Calf Strain",
-    "date": "2026-12-01",
+    "status": "Day-To-Day",
+    "detail": "Ankle Sprain",
+    "date": "2026-12-02",
     "returns": "2026-12-03"
    },
    {

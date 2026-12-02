@@ -2122,16 +2122,16 @@
    "spread": 9.2
   },
   "2027_20261202_MEM_DET": {
-   "pHome": 0.7382,
-   "spread": -7.9
+   "pHome": 0.6878,
+   "spread": -6
   },
   "2027_20261202_MIN_LAC": {
-   "pHome": 0.3874,
-   "spread": 3.5
+   "pHome": 0.3837,
+   "spread": 3.6
   },
   "2027_20261202_NYK_MIL": {
-   "pHome": 0.2542,
-   "spread": 8.2
+   "pHome": 0.2152,
+   "spread": 9.9
   },
   "2027_20261202_ORL_DAL": {
    "pHome": 0.5282,
@@ -2889,5 +2889,5 @@
  "status": {
   "ok": true
  },
- "generated": "2026-12-02T09:04Z"
+ "generated": "2026-12-02T15:39Z"
 }

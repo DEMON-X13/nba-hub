@@ -1094,7 +1094,7 @@
     "name": "Ebuka Okorie",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5037878",
@@ -1401,7 +1401,7 @@
     "name": "Johnny Furphy",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4396993",
@@ -3414,7 +3414,7 @@
     "name": "Scottie Barnes",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4395625",
@@ -3484,7 +3484,7 @@
     "name": "Collin Murray-Boyles",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3134908",
@@ -3498,7 +3498,7 @@
     "name": "Immanuel Quickley",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4432241",

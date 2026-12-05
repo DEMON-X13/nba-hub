@@ -95,7 +95,7 @@
     "pos": "G",
     "status": "Out",
     "detail": "Hamstring Strain",
-    "date": "2026-12-02",
+    "date": "2026-12-05",
     "returns": "2026-12-10"
    },
    {
@@ -197,15 +197,6 @@
   ],
   "DET": [
    {
-    "id": "5258459",
-    "name": "Ebuka Okorie",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Oblique Strain",
-    "date": "2026-12-04",
-    "returns": "2026-12-05"
-   },
-   {
     "id": "4432166",
     "name": "Cade Cunningham",
     "pos": "G",
@@ -298,15 +289,6 @@
     "detail": "Hamstring",
     "date": "2026-12-02",
     "returns": "2026-12-07"
-   },
-   {
-    "id": "5157066",
-    "name": "Johnny Furphy",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Knee Surgery",
-    "date": "2026-12-02",
-    "returns": "2026-12-13"
    },
    {
     "id": "4433076",
@@ -439,7 +421,7 @@
     "pos": "G",
     "status": "Day-To-Day",
     "detail": "Ankle Sprain",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "returns": "2026-12-07"
    }
   ],
@@ -559,11 +541,20 @@
   ],
   "NYK": [
    {
-    "id": "4683730",
-    "name": "Jaden Akins",
+    "id": "2528426",
+    "name": "Jordan Clarkson",
     "pos": "G",
     "status": "Day-To-Day",
-    "detail": "Ankle",
+    "detail": "Foot",
+    "date": "2026-12-05",
+    "returns": "2026-12-06"
+   },
+   {
+    "id": "3136195",
+    "name": "Karl-Anthony Towns",
+    "pos": "C",
+    "status": "Day-To-Day",
+    "detail": "Achilles Soreness",
     "date": "2026-12-05",
     "returns": "2026-12-06"
    },
@@ -573,25 +564,16 @@
     "pos": "C",
     "status": "Out",
     "detail": "Concussion Not Specified",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "returns": "2026-12-06"
    },
    {
-    "id": "3136195",
-    "name": "Karl-Anthony Towns",
-    "pos": "C",
-    "status": "Day-To-Day",
-    "detail": "Achilles Soreness",
-    "date": "2026-12-03",
-    "returns": "2026-12-06"
-   },
-   {
-    "id": "2528426",
-    "name": "Jordan Clarkson",
+    "id": "4683730",
+    "name": "Jaden Akins",
     "pos": "G",
     "status": "Day-To-Day",
-    "detail": "Foot",
-    "date": "2026-12-03",
+    "detail": "Ankle",
+    "date": "2026-12-05",
     "returns": "2026-12-06"
    }
   ],
@@ -653,31 +635,13 @@
   ],
   "ORL": [
    {
-    "id": "4432573",
-    "name": "Paolo Banchero",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Ankle Sprain",
-    "date": "2026-12-04",
-    "returns": "2026-12-14"
-   },
-   {
     "id": "5107251",
     "name": "Izaiyah Nelson",
     "pos": "F",
     "status": "Out",
     "detail": "Ankle Surgery",
-    "date": "2026-11-29",
-    "returns": "2026-12-06"
-   },
-   {
-    "id": "4065654",
-    "name": "Jonathan Isaac",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Knee Not Specified",
-    "date": "2026-11-29",
-    "returns": "2026-12-06"
+    "date": "2026-12-05",
+    "returns": "2026-12-14"
    },
    {
     "id": "5214637",
@@ -685,8 +649,26 @@
     "pos": "F",
     "status": "Out",
     "detail": "Hamstring Strain",
-    "date": "2026-11-29",
-    "returns": "2026-12-06"
+    "date": "2026-12-05",
+    "returns": "2026-12-14"
+   },
+   {
+    "id": "4065654",
+    "name": "Jonathan Isaac",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Knee Not Specified",
+    "date": "2026-12-05",
+    "returns": "2026-12-14"
+   },
+   {
+    "id": "4432573",
+    "name": "Paolo Banchero",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Ankle Sprain",
+    "date": "2026-12-04",
+    "returns": "2026-12-14"
    }
   ],
   "PHI": [
@@ -836,6 +818,15 @@
   ],
   "TOR": [
    {
+    "id": "4395625",
+    "name": "RJ Barrett",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Hamstring Strain",
+    "date": "2026-12-05",
+    "returns": "2026-12-13"
+   },
+   {
     "id": "6450",
     "name": "Kawhi Leonard",
     "pos": "F",
@@ -845,15 +836,6 @@
     "returns": "2026-12-13"
    },
    {
-    "id": "5093267",
-    "name": "Collin Murray-Boyles",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Lower Leg",
-    "date": "2026-12-03",
-    "returns": "2026-12-07"
-   },
-   {
     "id": "4431684",
     "name": "Trayce Jackson-Davis",
     "pos": "F",
@@ -861,33 +843,6 @@
     "detail": "Ankle Sprain",
     "date": "2026-12-03",
     "returns": "2026-12-07"
-   },
-   {
-    "id": "4433134",
-    "name": "Scottie Barnes",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Knee Soreness",
-    "date": "2026-12-03",
-    "returns": "2026-12-07"
-   },
-   {
-    "id": "4395724",
-    "name": "Immanuel Quickley",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Foot",
-    "date": "2026-12-03",
-    "returns": "2026-12-07"
-   },
-   {
-    "id": "4395625",
-    "name": "RJ Barrett",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Hamstring Strain",
-    "date": "2026-12-02",
-    "returns": "2026-12-13"
    }
   ],
   "UTA": [

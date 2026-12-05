@@ -7048,7 +7048,6 @@ date,team,player_id,name,status
 2026-12-05,DAL,4683688,Dereck Lively II,Out
 2026-12-05,DAL,5279129,Sergio de Larrea,Out
 2026-12-05,DEN,4592427,Spencer Jones,Out
-2026-12-05,DET,5258459,Ebuka Okorie,Out
 2026-12-05,DET,4432166,Cade Cunningham,Out
 2026-12-05,DET,4433621,Jalen Duren,Out
 2026-12-05,DET,2990962,Taurean Prince,Out
@@ -7059,7 +7058,6 @@ date,team,player_id,name,status
 2026-12-05,IND,4592829,Quenton Jackson,Out
 2026-12-05,IND,2530530,T.J. McConnell,Day-To-Day
 2026-12-05,IND,4396993,Tyrese Haliburton,Out
-2026-12-05,IND,5157066,Johnny Furphy,Out
 2026-12-05,IND,4433076,Ben Sheppard,Out
 2026-12-05,LAC,5108024,Yanic Konan Niederhauser,Out
 2026-12-05,LAC,4396907,Darius Garland,Day-To-Day
@@ -7086,20 +7084,20 @@ date,team,player_id,name,status
 2026-12-05,NOP,4683634,Bennedict Mathurin,Day-To-Day
 2026-12-05,NOP,4437244,Jalen Green,Day-To-Day
 2026-12-05,NOP,4683742,Julian Reese,Day-To-Day
-2026-12-05,NYK,4683730,Jaden Akins,Day-To-Day
-2026-12-05,NYK,6585,Andre Drummond,Out
-2026-12-05,NYK,3136195,Karl-Anthony Towns,Day-To-Day
 2026-12-05,NYK,2528426,Jordan Clarkson,Day-To-Day
+2026-12-05,NYK,3136195,Karl-Anthony Towns,Day-To-Day
+2026-12-05,NYK,6585,Andre Drummond,Out
+2026-12-05,NYK,4683730,Jaden Akins,Day-To-Day
 2026-12-05,OKC,4900671,Ajay Mitchell,Day-To-Day
 2026-12-05,OKC,4432823,Jaylin Williams,Out
 2026-12-05,OKC,4593803,Jalen Williams,Out
 2026-12-05,OKC,5061603,Thomas Sorber,Out
 2026-12-05,OKC,4683692,Cason Wallace,Out
 2026-12-05,OKC,4433255,Chet Holmgren,Out
-2026-12-05,ORL,4432573,Paolo Banchero,Out
 2026-12-05,ORL,5107251,Izaiyah Nelson,Out
-2026-12-05,ORL,4065654,Jonathan Isaac,Out
 2026-12-05,ORL,5214637,Noah Penda,Out
+2026-12-05,ORL,4065654,Jonathan Isaac,Out
+2026-12-05,ORL,4432573,Paolo Banchero,Out
 2026-12-05,PHI,3912848,Dean Wade,Out
 2026-12-05,PHI,3917376,Jaylen Brown,Out
 2026-12-05,PHI,4871141,Ariel Hukporti,Out
@@ -7115,12 +7113,9 @@ date,team,player_id,name,status
 2026-12-05,SAC,3907387,Ben Simmons,Out
 2026-12-05,SAS,6440,Tobias Harris,Out
 2026-12-05,SAS,5101845,Jayden Quaintance,Out
-2026-12-05,TOR,6450,Kawhi Leonard,Out
-2026-12-05,TOR,5093267,Collin Murray-Boyles,Day-To-Day
-2026-12-05,TOR,4431684,Trayce Jackson-Davis,Day-To-Day
-2026-12-05,TOR,4433134,Scottie Barnes,Day-To-Day
-2026-12-05,TOR,4395724,Immanuel Quickley,Day-To-Day
 2026-12-05,TOR,4395625,RJ Barrett,Out
+2026-12-05,TOR,6450,Kawhi Leonard,Out
+2026-12-05,TOR,4431684,Trayce Jackson-Davis,Day-To-Day
 2026-12-05,UTA,4432811,Josh Green,Day-To-Day
 2026-12-05,UTA,3133602,Svi Mykhailiuk,Out
 2026-12-05,UTA,4066336,Lauri Markkanen,Out

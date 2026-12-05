@@ -35,7 +35,7 @@
     "name": "Luguentz Dort",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5106262",
@@ -845,7 +845,7 @@
     "name": "Tobi Lawal",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4683688",
@@ -3086,7 +3086,7 @@
     "name": "Jrue Holiday",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4703889",

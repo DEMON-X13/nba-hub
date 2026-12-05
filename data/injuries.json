@@ -503,6 +503,15 @@
   ],
   "NOP": [
    {
+    "id": "4437244",
+    "name": "Jalen Green",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Illness",
+    "date": "2026-12-05",
+    "returns": "2026-12-07"
+   },
+   {
     "id": "4277813",
     "name": "Herbert Jones",
     "pos": "F",
@@ -517,15 +526,6 @@
     "pos": "G",
     "status": "Day-To-Day",
     "detail": "Foot",
-    "date": "2026-12-03",
-    "returns": "2026-12-07"
-   },
-   {
-    "id": "4437244",
-    "name": "Jalen Green",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Illness",
     "date": "2026-12-03",
     "returns": "2026-12-07"
    },
@@ -722,6 +722,15 @@
   ],
   "POR": [
    {
+    "id": "3995",
+    "name": "Jrue Holiday",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Shoulder Soreness",
+    "date": "2026-12-05",
+    "returns": "2026-12-08"
+   },
+   {
     "id": "5217746",
     "name": "Yang Hansen",
     "pos": "C",
@@ -729,24 +738,6 @@
     "detail": "Ankle Sprain",
     "date": "2026-12-05",
     "returns": "2026-12-12"
-   },
-   {
-    "id": "4066211",
-    "name": "Robert Williams III",
-    "pos": "C",
-    "status": "Out",
-    "detail": "Illness",
-    "date": "2026-12-05",
-    "returns": "2026-12-05"
-   },
-   {
-    "id": "3995",
-    "name": "Jrue Holiday",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Shoulder Soreness",
-    "date": "2026-12-05",
-    "returns": "2026-12-05"
    },
    {
     "id": "6606",

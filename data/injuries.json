@@ -1,5 +1,5 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "teams": {
   "ATL": [
    {
@@ -206,13 +206,31 @@
   ],
   "DET": [
    {
+    "id": "2596112",
+    "name": "Javonte Green",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Groin",
+    "date": "2026-12-06",
+    "returns": "2026-12-10"
+   },
+   {
+    "id": "4278562",
+    "name": "Paul Reed",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Ankle",
+    "date": "2026-12-06",
+    "returns": "2026-12-10"
+   },
+   {
     "id": "4432166",
     "name": "Cade Cunningham",
     "pos": "G",
     "status": "Out",
     "detail": "Knee",
     "date": "2026-12-04",
-    "returns": "2026-12-13"
+    "returns": "2026-12-10"
    },
    {
     "id": "4433621",
@@ -221,7 +239,7 @@
     "status": "Out",
     "detail": "Ankle Sprain",
     "date": "2026-12-02",
-    "returns": "2026-12-13"
+    "returns": "2026-12-10"
    },
    {
     "id": "2990962",
@@ -340,40 +358,13 @@
     "returns": "2026-12-10"
    },
    {
-    "id": "4396907",
-    "name": "Darius Garland",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Groin Soreness",
-    "date": "2026-12-03",
-    "returns": "2026-12-06"
-   },
-   {
-    "id": "3913176",
-    "name": "Brandon Ingram",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Achilles",
-    "date": "2026-12-03",
-    "returns": "2026-12-06"
-   },
-   {
-    "id": "4066648",
-    "name": "Rui Hachimura",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Hamstring",
-    "date": "2026-12-03",
-    "returns": "2026-12-06"
-   },
-   {
     "id": "6580",
     "name": "Bradley Beal",
     "pos": "G",
     "status": "Out",
     "detail": "Knee Inflammation",
     "date": "2026-10-15",
-    "returns": "2026-12-06"
+    "returns": "2026-12-10"
    },
    {
     "id": "4396818",
@@ -393,7 +384,7 @@
     "status": "Out",
     "detail": "Back Soreness",
     "date": "2026-11-24",
-    "returns": "2026-12-12"
+    "returns": "2026-12-08"
    },
    {
     "id": "5041935",
@@ -411,7 +402,7 @@
     "status": "Out",
     "detail": "Calf Not Specified",
     "date": "2026-11-23",
-    "returns": "2026-12-12"
+    "returns": "2026-12-08"
    },
    {
     "id": "5105550",
@@ -707,10 +698,10 @@
     "id": "3995",
     "name": "Jrue Holiday",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Shoulder Soreness",
-    "date": "2026-12-05",
-    "returns": "2026-12-08"
+    "date": "2026-12-06",
+    "returns": "2026-12-10"
    },
    {
     "id": "5217746",
@@ -719,7 +710,7 @@
     "status": "Out",
     "detail": "Ankle Sprain",
     "date": "2026-12-05",
-    "returns": "2026-12-12"
+    "returns": "2026-12-10"
    },
    {
     "id": "6606",
@@ -728,7 +719,7 @@
     "status": "Out",
     "detail": "Calf Soreness",
     "date": "2026-12-05",
-    "returns": "2026-12-12"
+    "returns": "2026-12-10"
    },
    {
     "id": "4578893",

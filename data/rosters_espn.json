@@ -1301,7 +1301,7 @@
     "name": "Isaiah Crawford",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3202",
@@ -1315,7 +1315,7 @@
     "name": "Tari Eason",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5105553",
@@ -1762,7 +1762,7 @@
     "name": "Matisse Thybulle",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4278077",
@@ -2132,7 +2132,7 @@
     "name": "Cormac Ryan",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4277922",
@@ -2602,7 +2602,7 @@
     "name": "Ajay Mitchell",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4432185",

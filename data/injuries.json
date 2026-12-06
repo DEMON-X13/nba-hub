@@ -79,13 +79,13 @@
   ],
   "CHA": [
    {
-    "id": "3032979",
-    "name": "Dennis Schroder",
+    "id": "4395651",
+    "name": "Coby White",
     "pos": "G",
-    "status": "Out",
-    "detail": "Hamstring Strain",
-    "date": "2026-11-24",
-    "returns": "2026-12-12"
+    "status": "Day-To-Day",
+    "detail": "Back Soreness",
+    "date": "2026-12-06",
+    "returns": "2026-12-07"
    },
    {
     "id": "5061575",
@@ -122,19 +122,10 @@
     "id": "5041951",
     "name": "Meleek Thomas",
     "pos": "G",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Illness",
     "date": "2026-12-06",
-    "returns": "2026-12-06"
-   },
-   {
-    "id": "4066328",
-    "name": "Jarrett Allen",
-    "pos": "C",
-    "status": "Day-To-Day",
-    "detail": "Oblique Strain",
-    "date": "2026-12-05",
-    "returns": "2026-12-06"
+    "returns": "2026-12-10"
    },
    {
     "id": "4702134",
@@ -309,6 +300,15 @@
   ],
   "IND": [
    {
+    "id": "5157066",
+    "name": "Johnny Furphy",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Knee",
+    "date": "2026-12-06",
+    "returns": "2026-12-10"
+   },
+   {
     "id": "4592829",
     "name": "Quenton Jackson",
     "pos": "G",
@@ -316,24 +316,6 @@
     "detail": "Foot Fracture",
     "date": "2026-12-04",
     "returns": "2027-02-26"
-   },
-   {
-    "id": "2530530",
-    "name": "T.J. McConnell",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Hamstring",
-    "date": "2026-12-03",
-    "returns": "2026-12-07"
-   },
-   {
-    "id": "4396993",
-    "name": "Tyrese Haliburton",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Hamstring",
-    "date": "2026-12-02",
-    "returns": "2026-12-07"
    },
    {
     "id": "4433076",
@@ -443,15 +425,6 @@
   ],
   "MIL": [
    {
-    "id": "5214640",
-    "name": "Kasparas Jakucionis",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah.",
-    "date": "2026-12-05",
-    "returns": ""
-   },
-   {
     "id": "3133628",
     "name": "Myles Turner",
     "pos": "C",
@@ -466,10 +439,10 @@
     "id": "4431671",
     "name": "Jaden McDaniels",
     "pos": "F",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Illness",
     "date": "2026-12-06",
-    "returns": "2026-12-06"
+    "returns": "2026-12-10"
    },
    {
     "id": "4432816",
@@ -510,30 +483,21 @@
   ],
   "NOP": [
    {
-    "id": "4437244",
-    "name": "Jalen Green",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Illness",
-    "date": "2026-12-05",
-    "returns": "2026-12-07"
-   },
-   {
-    "id": "4277813",
-    "name": "Herbert Jones",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Knee Tendinitis",
-    "date": "2026-12-03",
-    "returns": "2026-12-07"
-   },
-   {
     "id": "4683634",
     "name": "Bennedict Mathurin",
     "pos": "G",
     "status": "Day-To-Day",
     "detail": "Foot",
-    "date": "2026-12-03",
+    "date": "2026-12-06",
+    "returns": "2026-12-07"
+   },
+   {
+    "id": "4997538",
+    "name": "Karlo Matkovic",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Achilles Soreness",
+    "date": "2026-12-06",
     "returns": "2026-12-07"
    },
    {
@@ -548,6 +512,15 @@
   ],
   "NYK": [
    {
+    "id": "3934719",
+    "name": "OG Anunoby",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Hamstring Soreness",
+    "date": "2026-12-06",
+    "returns": "2026-12-10"
+   },
+   {
     "id": "2528426",
     "name": "Jordan Clarkson",
     "pos": "G",
@@ -555,15 +528,6 @@
     "detail": "Foot Plantar Fasciitis",
     "date": "2026-12-05",
     "returns": "2026-12-10"
-   },
-   {
-    "id": "3934719",
-    "name": "OG Anunoby",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Hamstring Soreness",
-    "date": "2026-12-05",
-    "returns": "2026-12-06"
    },
    {
     "id": "4683730",
@@ -798,13 +762,22 @@
   ],
   "TOR": [
    {
+    "id": "4431684",
+    "name": "Trayce Jackson-Davis",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Ankle Sprain",
+    "date": "2026-12-06",
+    "returns": "2026-12-10"
+   },
+   {
     "id": "4395625",
     "name": "RJ Barrett",
     "pos": "F",
     "status": "Out",
     "detail": "Hamstring Strain",
-    "date": "2026-12-05",
-    "returns": "2026-12-13"
+    "date": "2026-12-06",
+    "returns": "2026-12-07"
    },
    {
     "id": "6450",
@@ -814,15 +787,6 @@
     "detail": "Knee Inflammation",
     "date": "2026-12-04",
     "returns": "2026-12-13"
-   },
-   {
-    "id": "4431684",
-    "name": "Trayce Jackson-Davis",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Ankle Sprain",
-    "date": "2026-12-03",
-    "returns": "2026-12-07"
    }
   ],
   "UTA": [

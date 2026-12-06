@@ -482,7 +482,7 @@
     "name": "Dennis Schroder",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5281370",
@@ -496,7 +496,7 @@
     "name": "Coby White",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4066218",
@@ -640,7 +640,7 @@
     "name": "Jarrett Allen",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4702099",
@@ -1401,14 +1401,14 @@
     "name": "Johnny Furphy",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4396993",
     "name": "Tyrese Haliburton",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4065731",
@@ -1429,7 +1429,7 @@
     "name": "T.J. McConnell",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "2580365",
@@ -2311,7 +2311,7 @@
     "name": "Jalen Green",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5170947",
@@ -2325,7 +2325,7 @@
     "name": "Herbert Jones",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3442",
@@ -2346,7 +2346,7 @@
     "name": "Karlo Matkovic",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4576086",

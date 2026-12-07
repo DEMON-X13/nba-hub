@@ -1,15 +1,15 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "teams": {
   "ATL": [
    {
     "id": "4397020",
     "name": "Luguentz Dort",
     "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Shoulder Bruise",
-    "date": "2026-12-05",
-    "returns": "2026-12-08"
+    "status": "Out",
+    "detail": "Shoulder Sprain",
+    "date": "2026-12-07",
+    "returns": "2026-12-17"
    },
    {
     "id": "4873201",
@@ -49,15 +49,6 @@
    }
   ],
   "BKN": [
-   {
-    "id": "5175643",
-    "name": "Egor Demin",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Back",
-    "date": "2026-12-06",
-    "returns": "2026-12-07"
-   },
    {
     "id": "3150844",
     "name": "Moritz Wagner",
@@ -104,8 +95,8 @@
     "pos": "G",
     "status": "Out",
     "detail": "Hamstring Strain",
-    "date": "2026-12-06",
-    "returns": "2026-12-07"
+    "date": "2026-12-07",
+    "returns": "2026-12-10"
    },
    {
     "id": "5095151",
@@ -122,9 +113,9 @@
     "id": "5041951",
     "name": "Meleek Thomas",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Illness",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "returns": "2026-12-10"
    },
    {
@@ -157,6 +148,15 @@
   ],
   "DAL": [
    {
+    "id": "4683688",
+    "name": "Dereck Lively II",
+    "pos": "C",
+    "status": "Out",
+    "detail": "Foot Surgery",
+    "date": "2026-12-07",
+    "returns": "2026-12-22"
+   },
+   {
     "id": "4432107",
     "name": "Marcus Sasser",
     "pos": "G",
@@ -184,15 +184,6 @@
     "returns": "2026-12-19"
    },
    {
-    "id": "4683688",
-    "name": "Dereck Lively II",
-    "pos": "C",
-    "status": "Out",
-    "detail": "Foot Surgery",
-    "date": "2026-11-29",
-    "returns": "2026-12-14"
-   },
-   {
     "id": "5279129",
     "name": "Sergio de Larrea",
     "pos": "F",
@@ -203,6 +194,15 @@
    }
   ],
   "DEN": [
+   {
+    "id": "3936299",
+    "name": "Jamal Murray",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Ankle",
+    "date": "2026-12-07",
+    "returns": "2026-12-10"
+   },
    {
     "id": "4592427",
     "name": "Spencer Jones",
@@ -261,6 +261,15 @@
    }
   ],
   "GSW": [
+   {
+    "id": "3134903",
+    "name": "Gary Payton II",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Knee",
+    "date": "2026-12-07",
+    "returns": "2026-12-10"
+   },
    {
     "id": "3975",
     "name": "Stephen Curry",
@@ -344,7 +353,7 @@
     "status": "Out",
     "detail": "Knee Inflammation",
     "date": "2026-10-15",
-    "returns": "2026-12-10"
+    "returns": "2026-12-31"
    },
    {
     "id": "4396818",
@@ -364,7 +373,7 @@
     "status": "Out",
     "detail": "Back Soreness",
     "date": "2026-11-24",
-    "returns": "2026-12-08"
+    "returns": "2026-12-12"
    },
    {
     "id": "5041935",
@@ -382,7 +391,7 @@
     "status": "Out",
     "detail": "Calf Not Specified",
     "date": "2026-11-23",
-    "returns": "2026-12-08"
+    "returns": "2026-12-12"
    },
    {
     "id": "5105550",
@@ -410,7 +419,7 @@
     "pos": "G",
     "status": "Day-To-Day",
     "detail": "Ankle Sprain",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "returns": "2026-12-07"
    },
    {
@@ -436,12 +445,30 @@
   ],
   "MIN": [
    {
+    "id": "3934673",
+    "name": "Donte DiVincenzo",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Achilles Surgery",
+    "date": "2026-12-07",
+    "returns": "2027-01-03"
+   },
+   {
+    "id": "4432247",
+    "name": "Jaylen Clark",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Hamstring Strain",
+    "date": "2026-12-07",
+    "returns": "2026-12-10"
+   },
+   {
     "id": "4431671",
     "name": "Jaden McDaniels",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Illness",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "returns": "2026-12-10"
    },
    {
@@ -452,24 +479,6 @@
     "detail": "Ankle Sprain",
     "date": "2026-12-05",
     "returns": "2026-12-10"
-   },
-   {
-    "id": "4432247",
-    "name": "Jaylen Clark",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Hamstring Strain",
-    "date": "2026-11-29",
-    "returns": "2026-12-10"
-   },
-   {
-    "id": "3934673",
-    "name": "Donte DiVincenzo",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Achilles Surgery",
-    "date": "2026-11-24",
-    "returns": "2027-01-03"
    },
    {
     "id": "4594268",
@@ -483,22 +492,22 @@
   ],
   "NOP": [
    {
-    "id": "4683634",
-    "name": "Bennedict Mathurin",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Foot",
-    "date": "2026-12-06",
-    "returns": "2026-12-07"
-   },
-   {
     "id": "4997538",
     "name": "Karlo Matkovic",
     "pos": "F",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Achilles Soreness",
-    "date": "2026-12-06",
-    "returns": "2026-12-07"
+    "date": "2026-12-07",
+    "returns": "2026-12-10"
+   },
+   {
+    "id": "4683634",
+    "name": "Bennedict Mathurin",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Foot",
+    "date": "2026-12-07",
+    "returns": "2026-12-10"
    },
    {
     "id": "4683742",
@@ -507,17 +516,26 @@
     "status": "Day-To-Day",
     "detail": "Knee",
     "date": "2026-11-25",
-    "returns": "2026-12-06"
+    "returns": "2026-12-11"
    }
   ],
   "NYK": [
    {
+    "id": "4897943",
+    "name": "Dalton Knecht",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Knee",
+    "date": "2026-12-07",
+    "returns": "2026-12-08"
+   },
+   {
     "id": "3934719",
     "name": "OG Anunoby",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Hamstring Soreness",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "returns": "2026-12-10"
    },
    {
@@ -528,15 +546,6 @@
     "detail": "Foot Plantar Fasciitis",
     "date": "2026-12-05",
     "returns": "2026-12-10"
-   },
-   {
-    "id": "4683730",
-    "name": "Jaden Akins",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Ankle",
-    "date": "2026-12-05",
-    "returns": "2026-12-06"
    }
   ],
   "OKC": [
@@ -630,8 +639,8 @@
     "name": "Dean Wade",
     "pos": "F",
     "status": "Out",
-    "detail": "Hamstring",
-    "date": "2026-12-03",
+    "detail": "Illness",
+    "date": "2026-12-07",
     "returns": "2026-12-10"
    },
    {
@@ -640,7 +649,7 @@
     "pos": "G",
     "status": "Out",
     "detail": "Hamstring",
-    "date": "2026-12-03",
+    "date": "2026-12-07",
     "returns": "2026-12-10"
    },
    {
@@ -767,8 +776,8 @@
     "pos": "F",
     "status": "Out",
     "detail": "Ankle Sprain",
-    "date": "2026-12-06",
-    "returns": "2026-12-10"
+    "date": "2026-12-07",
+    "returns": "2026-12-22"
    },
    {
     "id": "4395625",
@@ -832,9 +841,9 @@
     "id": "4278129",
     "name": "Deandre Ayton",
     "pos": "C",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Illness",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "returns": "2026-12-10"
    },
    {

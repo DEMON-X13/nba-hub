@@ -75,8 +75,8 @@
     "pos": "G",
     "status": "Out",
     "detail": "Hamstring Strain",
-    "date": "2026-11-08",
-    "returns": "2026-12-12"
+    "date": "2026-12-08",
+    "returns": "2026-12-16"
    }
   ],
   "CHI": [
@@ -200,7 +200,7 @@
     "pos": "G",
     "status": "Day-To-Day",
     "detail": "Ankle",
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "returns": "2026-12-10"
    },
    {
@@ -354,6 +354,26 @@
     "detail": "Shoulder Surgery",
     "date": "2026-08-26",
     "returns": "2027-03-02"
+   }
+  ],
+  "LAL": [
+   {
+    "id": "3945274",
+    "name": "Luka Doncic",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Calf",
+    "date": "2026-12-08",
+    "returns": "2026-12-10"
+   },
+   {
+    "id": "4066457",
+    "name": "Austin Reaves",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Heel",
+    "date": "2026-12-08",
+    "returns": "2026-12-10"
    }
   ],
   "MEM": [
@@ -530,6 +550,15 @@
   ],
   "NYK": [
    {
+    "id": "3934719",
+    "name": "OG Anunoby",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Hamstring Soreness",
+    "date": "2026-12-08",
+    "returns": "2026-12-10"
+   },
+   {
     "id": "4897943",
     "name": "Dalton Knecht",
     "pos": "F",
@@ -537,15 +566,6 @@
     "detail": "Knee",
     "date": "2026-12-07",
     "returns": "2026-12-08"
-   },
-   {
-    "id": "3934719",
-    "name": "OG Anunoby",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Hamstring Soreness",
-    "date": "2026-12-07",
-    "returns": "2026-12-10"
    },
    {
     "id": "2528426",
@@ -678,7 +698,7 @@
     "pos": "G",
     "status": "Out",
     "detail": "Not Injury Related",
-    "date": "2026-12-06",
+    "date": "2026-12-08",
     "returns": "2026-12-10"
    },
    {

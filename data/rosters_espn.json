@@ -496,7 +496,7 @@
     "name": "Coby White",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4066218",
@@ -547,7 +547,7 @@
     "name": "Josh Giddey",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4683750",
@@ -1166,7 +1166,7 @@
     "name": "Stephen Curry",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "6589",
@@ -1792,7 +1792,7 @@
     "name": "Cedric Coward",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4600663",
@@ -1827,7 +1827,7 @@
     "name": "Ty Jerome",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5231919",
@@ -1990,7 +1990,7 @@
     "name": "Pelle Larsson",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4278053",

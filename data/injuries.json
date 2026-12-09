@@ -396,24 +396,6 @@
     "returns": "2026-12-11"
    },
    {
-    "id": "4903027",
-    "name": "Cedric Coward",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Calf Soreness",
-    "date": "2026-12-07",
-    "returns": "2026-12-08"
-   },
-   {
-    "id": "4431785",
-    "name": "Scotty Pippen Jr.",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Back Soreness",
-    "date": "2026-12-07",
-    "returns": "2026-12-08"
-   },
-   {
     "id": "5041935",
     "name": "Cameron Boozer",
     "pos": "F",
@@ -780,13 +762,22 @@
   ],
   "SAS": [
    {
+    "id": "5037871",
+    "name": "Dylan Harper",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Ankle",
+    "date": "2026-12-09",
+    "returns": "2026-12-11"
+   },
+   {
     "id": "3064560",
     "name": "Luke Kornet",
     "pos": "C",
     "status": "Out",
     "detail": "Personal",
     "date": "2026-12-08",
-    "returns": "2026-12-13"
+    "returns": "2026-12-11"
    },
    {
     "id": "6440",
@@ -795,7 +786,7 @@
     "status": "Out",
     "detail": "Calf Strain",
     "date": "2026-12-07",
-    "returns": "2026-12-13"
+    "returns": "2026-12-11"
    },
    {
     "id": "5101845",

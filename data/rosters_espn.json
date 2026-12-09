@@ -685,13 +685,6 @@
     "injured": false
    },
    {
-    "id": "5177362",
-    "name": "Riley Minix",
-    "pos": "F",
-    "status": "active",
-    "injured": false
-   },
-   {
     "id": "3908809",
     "name": "Donovan Mitchell",
     "pos": "G",
@@ -1792,7 +1785,7 @@
     "name": "Cedric Coward",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4600663",
@@ -1862,7 +1855,7 @@
     "name": "Scotty Pippen Jr.",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4593016",

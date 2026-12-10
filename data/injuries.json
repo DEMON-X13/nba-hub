@@ -447,13 +447,22 @@
   ],
   "MIN": [
    {
-    "id": "3934673",
-    "name": "Donte DiVincenzo",
+    "id": "5279133",
+    "name": "Joan Beringer",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Knee Soreness",
+    "date": "2026-12-10",
+    "returns": "2026-12-10"
+   },
+   {
+    "id": "4432847",
+    "name": "Terrence Shannon Jr.",
     "pos": "G",
-    "status": "Out",
-    "detail": "Achilles Surgery",
-    "date": "2026-12-07",
-    "returns": "2027-01-03"
+    "status": "Day-To-Day",
+    "detail": "Knee Bruise",
+    "date": "2026-12-10",
+    "returns": "2026-12-10"
    },
    {
     "id": "4432247",
@@ -461,17 +470,8 @@
     "pos": "G",
     "status": "Out",
     "detail": "Hamstring Strain",
-    "date": "2026-12-07",
-    "returns": "2026-12-10"
-   },
-   {
-    "id": "4431671",
-    "name": "Jaden McDaniels",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Illness",
-    "date": "2026-12-07",
-    "returns": "2026-12-10"
+    "date": "2026-12-10",
+    "returns": "2026-12-12"
    },
    {
     "id": "4432816",
@@ -479,8 +479,17 @@
     "pos": "G",
     "status": "Out",
     "detail": "Ankle Sprain",
-    "date": "2026-12-05",
+    "date": "2026-12-10",
     "returns": "2026-12-12"
+   },
+   {
+    "id": "3934673",
+    "name": "Donte DiVincenzo",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Achilles Surgery",
+    "date": "2026-12-07",
+    "returns": "2027-01-03"
    },
    {
     "id": "4594268",
@@ -834,8 +843,17 @@
     "pos": "F",
     "status": "Out",
     "detail": "Hand Fracture",
-    "date": "2026-12-08",
-    "returns": "2027-01-04"
+    "date": "2026-12-10",
+    "returns": "2026-12-10"
+   },
+   {
+    "id": "3133602",
+    "name": "Svi Mykhailiuk",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Calf Strain",
+    "date": "2026-12-10",
+    "returns": "2026-12-12"
    },
    {
     "id": "4277961",
@@ -845,15 +863,6 @@
     "detail": "Knee Not Specified",
     "date": "2026-12-08",
     "returns": "2026-12-23"
-   },
-   {
-    "id": "3133602",
-    "name": "Svi Mykhailiuk",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Calf Strain",
-    "date": "2026-12-06",
-    "returns": "2026-12-10"
    },
    {
     "id": "4432811",

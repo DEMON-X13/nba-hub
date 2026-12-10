@@ -859,7 +859,7 @@
     "name": "Caleb Martin",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5211175",
@@ -973,7 +973,7 @@
     "name": "Jamal Murray",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4433629",
@@ -1734,7 +1734,7 @@
     "name": "Austin Reaves",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4277811",
@@ -1748,7 +1748,7 @@
     "name": "Adou Thiero",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3907498",
@@ -2246,7 +2246,7 @@
     "name": "Jaden McDaniels",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4592979",

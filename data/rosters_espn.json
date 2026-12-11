@@ -547,7 +547,7 @@
     "name": "Josh Giddey",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4683750",
@@ -696,7 +696,7 @@
     "name": "Evan Mobley",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4702134",
@@ -789,7 +789,7 @@
     "name": "Walter Clayton Jr.",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5279129",
@@ -880,7 +880,7 @@
     "name": "P.J. Washington",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    }
   ],
   "DEN": [
@@ -1748,7 +1748,7 @@
     "name": "Adou Thiero",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3907498",
@@ -1920,7 +1920,7 @@
     "name": "Giannis Antetokounmpo",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5107157",
@@ -2018,7 +2018,7 @@
     "name": "Klay Thompson",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3059319",
@@ -2139,7 +2139,7 @@
     "name": "Gary Trent Jr.",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3133628",
@@ -2260,7 +2260,7 @@
     "name": "Terrence Shannon Jr.",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4895758",
@@ -2795,7 +2795,7 @@
     "name": "Adem Bona",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3917376",
@@ -2972,7 +2972,7 @@
     "name": "Luke Kennard",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5203685",
@@ -3065,7 +3065,7 @@
     "name": "Yang Hansen",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4683678",
@@ -3384,7 +3384,7 @@
     "name": "Victor Wembanyama",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    }
   ],
   "TOR": [
@@ -3407,7 +3407,7 @@
     "name": "RJ Barrett",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4431893",

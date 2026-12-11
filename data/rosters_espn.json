@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "teams": {
   "ATL": [
    {
@@ -301,15 +301,15 @@
     "injured": false
    },
    {
-    "id": "3907823",
-    "name": "Terance Mann",
-    "pos": "G",
+    "id": "4687718",
+    "name": "Josh Minott",
+    "pos": "F",
     "status": "active",
     "injured": false
    },
    {
-    "id": "4687718",
-    "name": "Josh Minott",
+    "id": "4397688",
+    "name": "Trey Murphy III",
     "pos": "F",
     "status": "active",
     "injured": false
@@ -322,9 +322,9 @@
     "injured": true
    },
    {
-    "id": "4278104",
-    "name": "Michael Porter Jr.",
-    "pos": "F",
+    "id": "4277956",
+    "name": "Jordan Poole",
+    "pos": "G",
     "status": "active",
     "injured": false
    },
@@ -1201,7 +1201,7 @@
     "name": "De'Anthony Melton",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4432171",
@@ -2328,6 +2328,13 @@
     "injured": false
    },
    {
+    "id": "3907823",
+    "name": "Terance Mann",
+    "pos": "G",
+    "status": "active",
+    "injured": false
+   },
+   {
     "id": "4683634",
     "name": "Bennedict Mathurin",
     "pos": "G",
@@ -2356,13 +2363,6 @@
     "injured": false
    },
    {
-    "id": "4397688",
-    "name": "Trey Murphy III",
-    "pos": "F",
-    "status": "active",
-    "injured": false
-   },
-   {
     "id": "4703115",
     "name": "Jaron Pierre Jr.",
     "pos": "G",
@@ -2370,9 +2370,9 @@
     "injured": false
    },
    {
-    "id": "4277956",
-    "name": "Jordan Poole",
-    "pos": "G",
+    "id": "4278104",
+    "name": "Michael Porter Jr.",
+    "pos": "F",
     "status": "active",
     "injured": false
    },
@@ -3766,35 +3766,35 @@
   ]
  },
  "asOf": {
-  "ATL": "2026-12-10",
-  "BOS": "2026-12-10",
-  "BKN": "2026-12-10",
-  "CHA": "2026-12-10",
-  "CHI": "2026-12-10",
-  "CLE": "2026-12-10",
-  "DAL": "2026-12-10",
-  "DEN": "2026-12-10",
-  "DET": "2026-12-10",
-  "GSW": "2026-12-10",
-  "HOU": "2026-12-10",
-  "IND": "2026-12-10",
-  "LAC": "2026-12-10",
-  "LAL": "2026-12-10",
-  "MEM": "2026-12-10",
-  "MIA": "2026-12-10",
-  "MIL": "2026-12-10",
-  "MIN": "2026-12-10",
-  "NOP": "2026-12-10",
-  "NYK": "2026-12-10",
-  "OKC": "2026-12-10",
-  "ORL": "2026-12-10",
-  "PHI": "2026-12-10",
-  "PHX": "2026-12-10",
-  "POR": "2026-12-10",
-  "SAC": "2026-12-10",
-  "SAS": "2026-12-10",
-  "TOR": "2026-12-10",
-  "UTA": "2026-12-10",
-  "WAS": "2026-12-10"
+  "ATL": "2026-12-11",
+  "BOS": "2026-12-11",
+  "BKN": "2026-12-11",
+  "CHA": "2026-12-11",
+  "CHI": "2026-12-11",
+  "CLE": "2026-12-11",
+  "DAL": "2026-12-11",
+  "DEN": "2026-12-11",
+  "DET": "2026-12-11",
+  "GSW": "2026-12-11",
+  "HOU": "2026-12-11",
+  "IND": "2026-12-11",
+  "LAC": "2026-12-11",
+  "LAL": "2026-12-11",
+  "MEM": "2026-12-11",
+  "MIA": "2026-12-11",
+  "MIL": "2026-12-11",
+  "MIN": "2026-12-11",
+  "NOP": "2026-12-11",
+  "NYK": "2026-12-11",
+  "OKC": "2026-12-11",
+  "ORL": "2026-12-11",
+  "PHI": "2026-12-11",
+  "PHX": "2026-12-11",
+  "POR": "2026-12-11",
+  "SAC": "2026-12-11",
+  "SAS": "2026-12-11",
+  "TOR": "2026-12-11",
+  "UTA": "2026-12-11",
+  "WAS": "2026-12-11"
  }
 }

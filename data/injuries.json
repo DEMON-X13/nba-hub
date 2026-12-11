@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "teams": {
   "ATL": [
    {
@@ -226,10 +226,19 @@
   ],
   "GSW": [
    {
+    "id": "4066436",
+    "name": "De'Anthony Melton",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Back Spasms",
+    "date": "2026-12-11",
+    "returns": "2026-12-12"
+   },
+   {
     "id": "6589",
     "name": "Draymond Green",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Neck Not Specified",
     "date": "2026-12-11",
     "returns": "2026-12-12"
@@ -316,9 +325,9 @@
     "id": "3945274",
     "name": "Luka Doncic",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Calf Bruise",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "returns": "2026-12-14"
    }
   ],
@@ -374,9 +383,9 @@
     "id": "4277843",
     "name": "Gary Trent Jr.",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Groin",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "returns": "2026-12-12"
    },
    {
@@ -394,9 +403,9 @@
     "id": "5279133",
     "name": "Joan Beringer",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Knee Soreness",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "returns": "2026-12-12"
    },
    {
@@ -548,8 +557,8 @@
     "pos": "F",
     "status": "Out",
     "detail": "Ankle Surgery",
-    "date": "2026-12-05",
-    "returns": "2026-12-14"
+    "date": "2026-12-11",
+    "returns": "2027-01-01"
    },
    {
     "id": "5214637",
@@ -613,7 +622,7 @@
     "id": "3913174",
     "name": "Luke Kennard",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Back",
     "date": "2026-12-11",
     "returns": "2026-12-12"
@@ -749,7 +758,7 @@
     "pos": "F",
     "status": "Out",
     "detail": "Knee Inflammation",
-    "date": "2026-12-09",
+    "date": "2026-12-11",
     "returns": "2026-12-22"
    },
    {

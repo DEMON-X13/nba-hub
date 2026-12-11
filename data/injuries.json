@@ -50,6 +50,15 @@
   ],
   "BKN": [
    {
+    "id": "4702670",
+    "name": "Grant Nelson",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Ankle Sprain",
+    "date": "2026-12-11",
+    "returns": "2026-12-13"
+   },
+   {
     "id": "3150844",
     "name": "Moritz Wagner",
     "pos": "C",
@@ -95,18 +104,18 @@
     "id": "5041951",
     "name": "Meleek Thomas",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Illness",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "returns": "2026-12-12"
    },
    {
     "id": "4701233",
     "name": "Craig Porter Jr.",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Illness",
-    "date": "2026-12-09",
+    "date": "2026-12-11",
     "returns": "2026-12-12"
    },
    {
@@ -170,6 +179,24 @@
   ],
   "DET": [
    {
+    "id": "4278562",
+    "name": "Paul Reed",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Ankle Sprain",
+    "date": "2026-12-11",
+    "returns": "2026-12-13"
+   },
+   {
+    "id": "2596112",
+    "name": "Javonte Green",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Groin Strain",
+    "date": "2026-12-11",
+    "returns": "2026-12-13"
+   },
+   {
     "id": "4432166",
     "name": "Cade Cunningham",
     "pos": "G",
@@ -188,24 +215,6 @@
     "returns": "2026-12-16"
    },
    {
-    "id": "2596112",
-    "name": "Javonte Green",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Groin Strain",
-    "date": "2026-12-09",
-    "returns": "2026-12-13"
-   },
-   {
-    "id": "4278562",
-    "name": "Paul Reed",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Ankle Sprain",
-    "date": "2026-12-09",
-    "returns": "2026-12-13"
-   },
-   {
     "id": "2990962",
     "name": "Taurean Prince",
     "pos": "F",
@@ -217,13 +226,31 @@
   ],
   "GSW": [
    {
-    "id": "3134903",
-    "name": "Gary Payton II",
+    "id": "6589",
+    "name": "Draymond Green",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Neck Not Specified",
+    "date": "2026-12-11",
+    "returns": "2026-12-12"
+   },
+   {
+    "id": "4432171",
+    "name": "Moses Moody",
     "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Knee",
-    "date": "2026-12-09",
-    "returns": "2026-12-10"
+    "status": "Out",
+    "detail": "Knee Surgery",
+    "date": "2026-12-11",
+    "returns": "2027-01-15"
+   },
+   {
+    "id": "6430",
+    "name": "Jimmy Butler III",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Knee Surgery",
+    "date": "2026-12-11",
+    "returns": "2027-01-15"
    },
    {
     "id": "3102531",
@@ -233,36 +260,9 @@
     "detail": "Illness",
     "date": "2026-11-06",
     "returns": "2027-01-02"
-   },
-   {
-    "id": "4432171",
-    "name": "Moses Moody",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Knee Surgery",
-    "date": "2026-10-16",
-    "returns": "2026-12-30"
-   },
-   {
-    "id": "6430",
-    "name": "Jimmy Butler III",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Knee Surgery",
-    "date": "2026-10-16",
-    "returns": "2027-01-02"
    }
   ],
   "IND": [
-   {
-    "id": "5157066",
-    "name": "Johnny Furphy",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Knee",
-    "date": "2026-12-10",
-    "returns": "2026-12-13"
-   },
    {
     "id": "4592829",
     "name": "Quenton Jackson",
@@ -289,8 +289,8 @@
     "pos": "C",
     "status": "Out",
     "detail": "Toe Soreness",
-    "date": "2026-12-10",
-    "returns": "2026-12-10"
+    "date": "2026-12-11",
+    "returns": "2026-12-13"
    },
    {
     "id": "6580",
@@ -613,10 +613,10 @@
     "id": "3913174",
     "name": "Luke Kennard",
     "pos": "G",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Back",
-    "date": "2026-12-10",
-    "returns": "2026-12-10"
+    "date": "2026-12-11",
+    "returns": "2026-12-12"
    },
    {
     "id": "4701232",
@@ -633,9 +633,9 @@
     "id": "3995",
     "name": "Jrue Holiday",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Shoulder Soreness",
-    "date": "2026-12-09",
+    "date": "2026-12-11",
     "returns": "2026-12-12"
    },
    {
@@ -763,15 +763,6 @@
    }
   ],
   "UTA": [
-   {
-    "id": "4066336",
-    "name": "Lauri Markkanen",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Hand Fracture",
-    "date": "2026-12-10",
-    "returns": "2026-12-10"
-   },
    {
     "id": "3133602",
     "name": "Svi Mykhailiuk",

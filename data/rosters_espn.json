@@ -319,7 +319,7 @@
     "name": "Grant Nelson",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4278104",
@@ -1166,7 +1166,7 @@
     "name": "Draymond Green",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3213",
@@ -1222,7 +1222,7 @@
     "name": "Gary Payton II",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4709138",
@@ -1394,7 +1394,7 @@
     "name": "Johnny Furphy",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4396993",
@@ -3591,7 +3591,7 @@
     "name": "Lauri Markkanen",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3133602",

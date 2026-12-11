@@ -436,18 +436,10 @@
   "2027_20261211_SAS_BOS": {"pHome":0.5577,"spread":-2.1}
  },
  "upcoming": {
-  "2027_20261210_CHI_ORL": {"pHome":0.7401,"spread":-9.7},
-  "2027_20261210_CLE_MIA": {"pHome":0.5659,"spread":-2.4},
   "2027_20261210_DEN_GSW": {"pHome":0.5067,"spread":-0.2},
-  "2027_20261210_DET_PHI": {"pHome":0.5991,"spread":-3.7},
   "2027_20261210_HOU_LAC": {"pHome":0.2588,"spread":9.7},
-  "2027_20261210_IND_WAS": {"pHome":0.4169,"spread":3.1},
   "2027_20261210_MIN_SAC": {"pHome":0.2381,"spread":10.7},
-  "2027_20261210_NOP_BKN": {"pHome":0.4931,"spread":0.3},
-  "2027_20261210_NYK_CHA": {"pHome":0.3318,"spread":6.5},
   "2027_20261210_OKC_PHX": {"pHome":0.4318,"spread":2.5},
-  "2027_20261210_POR_DAL": {"pHome":0.5361,"spread":-1.3},
-  "2027_20261210_TOR_MIL": {"pHome":0.2633,"spread":9.5},
   "2027_20261210_UTA_LAL": {"pHome":0.6873,"spread":-7.3},
   "2027_20261211_SAS_BOS": {"pHome":0.5577,"spread":-2.1}
  },
@@ -779,5 +771,5 @@
  "status": {
   "ok": true
  },
- "generated": "2026-12-11T00:15Z"
+ "generated": "2026-12-11T04:27Z"
 }

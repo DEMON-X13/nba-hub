@@ -3307,7 +3307,7 @@
     "name": "De'Aaron Fox",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5107968",
@@ -3384,7 +3384,7 @@
     "name": "Victor Wembanyama",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    }
   ],
   "TOR": [

@@ -671,10 +671,10 @@
     "id": "3995",
     "name": "Jrue Holiday",
     "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Shoulder Soreness",
-    "date": "2026-12-11",
-    "returns": "2026-12-12"
+    "status": "Out",
+    "detail": "Shoulder Strain",
+    "date": "2026-12-12",
+    "returns": "2026-12-15"
    },
    {
     "id": "6606",
@@ -682,7 +682,7 @@
     "pos": "G",
     "status": "Out",
     "detail": "Calf Soreness",
-    "date": "2026-12-09",
+    "date": "2026-12-12",
     "returns": "2026-12-12"
    },
    {
@@ -726,22 +726,13 @@
   ],
   "SAS": [
    {
-    "id": "5037871",
-    "name": "Dylan Harper",
+    "id": "4066259",
+    "name": "De'Aaron Fox",
     "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Ankle",
-    "date": "2026-12-11",
-    "returns": "2026-12-11"
-   },
-   {
-    "id": "5104157",
-    "name": "Victor Wembanyama",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Knee",
-    "date": "2026-12-11",
-    "returns": "2026-12-11"
+    "status": "Out",
+    "detail": "Hamstring",
+    "date": "2026-12-12",
+    "returns": "2026-12-13"
    },
    {
     "id": "3064560",

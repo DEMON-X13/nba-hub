@@ -163,7 +163,7 @@
     "name": "Paul George",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5175647",
@@ -205,7 +205,7 @@
     "name": "Neemias Queta",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4351852",
@@ -312,7 +312,7 @@
     "name": "Trey Murphy III",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4702670",
@@ -326,7 +326,7 @@
     "name": "Jordan Poole",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5037873",
@@ -575,7 +575,7 @@
     "name": "Leonard Miller",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4432822",
@@ -589,7 +589,7 @@
     "name": "Norman Powell",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4593049",
@@ -824,7 +824,7 @@
     "name": "Kyrie Irving",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4873153",
@@ -1401,7 +1401,7 @@
     "name": "Tyrese Haliburton",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4065731",
@@ -2260,7 +2260,7 @@
     "name": "Terrence Shannon Jr.",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4895758",
@@ -2388,7 +2388,7 @@
     "name": "Julian Reese",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4431675",
@@ -3328,7 +3328,7 @@
     "name": "Tobias Harris",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4395723",
@@ -3470,7 +3470,7 @@
     "name": "Collin Murray-Boyles",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3134908",
@@ -3642,7 +3642,7 @@
     "name": "Deandre Ayton",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4845374",
@@ -3719,7 +3719,7 @@
     "name": "Felix Okpara",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5144126",

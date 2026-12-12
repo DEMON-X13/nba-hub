@@ -2430,28 +2430,28 @@
    "spread": -1
   },
   "2027_20261212_MIL_MEM": {
-   "pHome": 0.8304,
-   "spread": -12.1
+   "pHome": 0.8285,
+   "spread": -12
   },
   "2027_20261212_MIN_PHX": {
-   "pHome": 0.3533,
-   "spread": 4.6
+   "pHome": 0.3624,
+   "spread": 4.3
   },
   "2027_20261212_NYK_MIA": {
-   "pHome": 0.4941,
-   "spread": 0.2
+   "pHome": 0.5446,
+   "spread": -1.4
   },
   "2027_20261212_ORL_PHI": {
-   "pHome": 0.6242,
-   "spread": -3.9
+   "pHome": 0.5271,
+   "spread": -0.8
   },
   "2027_20261213_BOS_BKN": {
    "pHome": 0.2091,
    "spread": 10.2
   },
   "2027_20261213_DET_IND": {
-   "pHome": 0.3523,
-   "spread": 4.7
+   "pHome": 0.3387,
+   "spread": 5.1
   },
   "2027_20261213_HOU_CHI": {
    "pHome": 0.1995,
@@ -2474,8 +2474,8 @@
    "spread": -0.5
   },
   "2027_20261214_BKN_DET": {
-   "pHome": 0.8547,
-   "spread": -13.6
+   "pHome": 0.862,
+   "spread": -14
   },
   "2027_20261214_GSW_MEM": {
    "pHome": 0.61,
@@ -3329,5 +3329,5 @@
  "status": {
   "ok": true
  },
- "generated": "2026-12-11T06:36Z"
+ "generated": "2026-12-12T00:33Z"
 }

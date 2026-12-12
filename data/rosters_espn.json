@@ -1138,7 +1138,7 @@
     "name": "Charles Bassey",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "6430",
@@ -1799,7 +1799,7 @@
     "name": "Jerami Grant",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4684806",
@@ -1983,7 +1983,7 @@
     "name": "Pelle Larsson",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4278053",
@@ -2090,7 +2090,7 @@
     "name": "Kyle Kuzma",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "2991043",
@@ -2481,7 +2481,7 @@
     "name": "Dalton Knecht",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4433225",
@@ -2495,7 +2495,7 @@
     "name": "Miles McBride",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4838721",
@@ -2730,7 +2730,7 @@
     "name": "Alex Morales",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5107251",
@@ -3321,7 +3321,7 @@
     "name": "Dylan Harper",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "6440",
@@ -3605,7 +3605,7 @@
     "name": "Jusuf Nurkic",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4065663",

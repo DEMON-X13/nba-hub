@@ -312,7 +312,7 @@
     "name": "Trey Murphy III",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4702670",
@@ -326,7 +326,7 @@
     "name": "Jordan Poole",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5037873",
@@ -710,7 +710,7 @@
     "name": "Craig Porter Jr.",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5023693",
@@ -724,7 +724,7 @@
     "name": "Meleek Thomas",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5106268",
@@ -1138,7 +1138,7 @@
     "name": "Charles Bassey",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "6430",
@@ -1201,7 +1201,7 @@
     "name": "De'Anthony Melton",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4432171",
@@ -2425,7 +2425,7 @@
     "name": "OG Anunoby",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3147657",
@@ -2644,7 +2644,7 @@
     "name": "Jaylin Williams",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3133626",
@@ -2779,7 +2779,7 @@
     "name": "Franz Wagner",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    }
   ],
   "PHI": [
@@ -3193,7 +3193,7 @@
     "name": "Zach LaVine",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5107897",
@@ -3214,7 +3214,7 @@
     "name": "Keegan Murray",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4709131",
@@ -3321,14 +3321,14 @@
     "name": "Dylan Harper",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "6440",
     "name": "Tobias Harris",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4395723",
@@ -3349,7 +3349,7 @@
     "name": "Luke Kornet",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3134916",
@@ -3384,7 +3384,7 @@
     "name": "Victor Wembanyama",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    }
   ],
   "TOR": [
@@ -3598,14 +3598,14 @@
     "name": "Svi Mykhailiuk",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3102530",
     "name": "Jusuf Nurkic",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4065663",
@@ -3642,7 +3642,7 @@
     "name": "Deandre Ayton",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4845374",

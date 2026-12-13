@@ -198,7 +198,7 @@
     "name": "Payton Pritchard",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4397424",
@@ -585,6 +585,13 @@
     "injured": false
    },
    {
+    "id": "4397689",
+    "name": "Drew Peterson",
+    "pos": "F",
+    "status": "active",
+    "injured": false
+   },
+   {
     "id": "2595516",
     "name": "Norman Powell",
     "pos": "G",
@@ -817,7 +824,7 @@
     "name": "Jett Howard",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "6442",
@@ -1222,7 +1229,7 @@
     "name": "Gary Payton II",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4709138",
@@ -1394,7 +1401,7 @@
     "name": "Johnny Furphy",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4396993",
@@ -2567,7 +2574,7 @@
     "name": "Isaiah Hartenstein",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4433255",
@@ -2730,7 +2737,7 @@
     "name": "Alex Morales",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5107251",
@@ -2788,7 +2795,7 @@
     "name": "Dominick Barlow",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5105637",
@@ -3684,7 +3691,7 @@
     "name": "Kyshawn George",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "2581184",

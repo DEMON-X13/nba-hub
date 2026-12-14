@@ -789,7 +789,7 @@
     "name": "Moussa Cisse",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4896372",
@@ -1401,7 +1401,7 @@
     "name": "Johnny Furphy",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4396993",
@@ -2986,7 +2986,7 @@
     "name": "Khaman Maluach",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3907497",
@@ -3335,7 +3335,7 @@
     "name": "Tobias Harris",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4395723",
@@ -3391,7 +3391,7 @@
     "name": "Victor Wembanyama",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    }
   ],
   "TOR": [
@@ -3456,7 +3456,7 @@
     "name": "Kawhi Leonard",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4702656",

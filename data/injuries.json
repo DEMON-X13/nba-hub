@@ -3,6 +3,15 @@
  "teams": {
   "ATL": [
    {
+    "id": "2490149",
+    "name": "CJ McCollum",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Calf Strain",
+    "date": "2026-12-15",
+    "returns": "2026-12-26"
+   },
+   {
     "id": "4701230",
     "name": "Jalen Johnson",
     "pos": "F",
@@ -30,15 +39,6 @@
     "returns": "2027-03-17"
    },
    {
-    "id": "2490149",
-    "name": "CJ McCollum",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Calf Strain",
-    "date": "2026-11-17",
-    "returns": "2026-12-19"
-   },
-   {
     "id": "5105571",
     "name": "Henri Veesaar",
     "pos": "C",
@@ -59,18 +59,9 @@
     "returns": "2026-12-16"
    },
    {
-    "id": "4065648",
-    "name": "Jayson Tatum",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Rest",
-    "date": "2026-12-15",
-    "returns": "2026-12-16"
-   },
-   {
-    "id": "4351852",
-    "name": "Mitchell Robinson",
-    "pos": "C",
+    "id": "3078576",
+    "name": "Derrick White",
+    "pos": "G",
     "status": "Day-To-Day",
     "detail": "Rest",
     "date": "2026-12-15",
@@ -79,11 +70,11 @@
   ],
   "BKN": [
    {
-    "id": "4397688",
-    "name": "Trey Murphy III",
-    "pos": "F",
+    "id": "4432194",
+    "name": "Day'Ron Sharpe",
+    "pos": "C",
     "status": "Day-To-Day",
-    "detail": "Knee",
+    "detail": "Knee Soreness",
     "date": "2026-12-15",
     "returns": "2026-12-16"
    },
@@ -124,7 +115,7 @@
     "pos": "F",
     "status": "Out",
     "detail": "Illness",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "returns": "2026-12-16"
    },
    {
@@ -150,6 +141,15 @@
   ],
   "DAL": [
    {
+    "id": "5279129",
+    "name": "Sergio de Larrea",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Knee Strain",
+    "date": "2026-12-15",
+    "returns": "2026-12-16"
+   },
+   {
     "id": "4278078",
     "name": "P.J. Washington",
     "pos": "F",
@@ -166,15 +166,6 @@
     "detail": "Thumb Not Specified",
     "date": "2026-12-15",
     "returns": "2026-12-16"
-   },
-   {
-    "id": "5279129",
-    "name": "Sergio de Larrea",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Knee Strain",
-    "date": "2026-12-13",
-    "returns": "2026-12-22"
    },
    {
     "id": "5105806",
@@ -217,13 +208,13 @@
   ],
   "DET": [
    {
-    "id": "4433621",
-    "name": "Jalen Duren",
-    "pos": "C",
+    "id": "4278562",
+    "name": "Paul Reed",
+    "pos": "F",
     "status": "Out",
     "detail": "Ankle Sprain",
-    "date": "2026-12-14",
-    "returns": "2026-12-16"
+    "date": "2026-12-15",
+    "returns": "2026-12-18"
    },
    {
     "id": "2596112",
@@ -231,16 +222,16 @@
     "pos": "G",
     "status": "Out",
     "detail": "Groin Strain",
-    "date": "2026-12-14",
-    "returns": "2026-12-16"
+    "date": "2026-12-15",
+    "returns": "2026-12-18"
    },
    {
-    "id": "4278562",
-    "name": "Paul Reed",
-    "pos": "F",
+    "id": "4433621",
+    "name": "Jalen Duren",
+    "pos": "C",
     "status": "Out",
     "detail": "Ankle Sprain",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "returns": "2026-12-16"
    },
    {
@@ -263,6 +254,15 @@
    }
   ],
   "GSW": [
+   {
+    "id": "6589",
+    "name": "Draymond Green",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Shoulder",
+    "date": "2026-12-15",
+    "returns": "2026-12-16"
+   },
    {
     "id": "4432171",
     "name": "Moses Moody",
@@ -293,15 +293,6 @@
   ],
   "HOU": [
    {
-    "id": "2991230",
-    "name": "Fred VanVleet",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Knee",
-    "date": "2026-12-15",
-    "returns": "2026-12-16"
-   },
-   {
     "id": "4871144",
     "name": "Alperen Sengun",
     "pos": "C",
@@ -313,12 +304,21 @@
   ],
   "IND": [
    {
+    "id": "5157066",
+    "name": "Johnny Furphy",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Knee",
+    "date": "2026-12-15",
+    "returns": "2026-12-17"
+   },
+   {
     "id": "4396993",
     "name": "Tyrese Haliburton",
     "pos": "G",
     "status": "Day-To-Day",
     "detail": "Calf Soreness",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "returns": "2026-12-16"
    },
    {
@@ -341,6 +341,15 @@
    }
   ],
   "LAC": [
+   {
+    "id": "5108024",
+    "name": "Yanic Konan Niederhauser",
+    "pos": "C",
+    "status": "Out",
+    "detail": "Toe Soreness",
+    "date": "2026-12-15",
+    "returns": "2026-12-18"
+   },
    {
     "id": "6580",
     "name": "Bradley Beal",
@@ -365,10 +374,10 @@
     "id": "4683774",
     "name": "Bronny James",
     "pos": "G",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Illness",
     "date": "2026-12-15",
-    "returns": "2026-12-16"
+    "returns": "2026-12-18"
    },
    {
     "id": "3945274",
@@ -385,10 +394,19 @@
     "id": "5231919",
     "name": "Karim Lopez",
     "pos": "F",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Hamstring Strain",
     "date": "2026-12-15",
-    "returns": "2026-12-16"
+    "returns": "2026-12-21"
+   },
+   {
+    "id": "4596528",
+    "name": "Lawson Lovering",
+    "pos": "C",
+    "status": "Day-To-Day",
+    "detail": "Toe Sprain",
+    "date": "2026-12-15",
+    "returns": "2026-12-15"
    },
    {
     "id": "4065733",
@@ -427,13 +445,24 @@
     "returns": "2027-01-18"
    }
   ],
-  "MIL": [
+  "MIA": [
    {
-    "id": "3134907",
-    "name": "Kyle Kuzma",
+    "id": "4997528",
+    "name": "Nikola Jovic",
     "pos": "F",
     "status": "Day-To-Day",
-    "detail": "Groin Soreness",
+    "detail": "Elbow Soreness",
+    "date": "2026-12-15",
+    "returns": "2026-12-16"
+   }
+  ],
+  "MIL": [
+   {
+    "id": "5164559",
+    "name": "Nate Ament",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Back Spasms",
     "date": "2026-12-15",
     "returns": "2026-12-16"
    },
@@ -441,8 +470,17 @@
     "id": "4432848",
     "name": "Jaime Jaquez Jr.",
     "pos": "F",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Ankle Inflammation",
+    "date": "2026-12-15",
+    "returns": "2026-12-18"
+   },
+   {
+    "id": "3134907",
+    "name": "Kyle Kuzma",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Groin Soreness",
     "date": "2026-12-15",
     "returns": "2026-12-16"
    },
@@ -467,21 +505,21 @@
     "returns": "2026-12-16"
    },
    {
+    "id": "4432247",
+    "name": "Jaylen Clark",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Hamstring Strain",
+    "date": "2026-12-15",
+    "returns": "2026-12-16"
+   },
+   {
     "id": "5279133",
     "name": "Joan Beringer",
     "pos": "F",
     "status": "Day-To-Day",
     "detail": "Knee Sprain",
     "date": "2026-12-15",
-    "returns": "2026-12-16"
-   },
-   {
-    "id": "4432247",
-    "name": "Jaylen Clark",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Hamstring Strain",
-    "date": "2026-12-14",
     "returns": "2026-12-16"
    },
    {
@@ -505,42 +543,33 @@
   ],
   "NOP": [
    {
-    "id": "4683634",
-    "name": "Bennedict Mathurin",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Foot Plantar Fasciitis",
-    "date": "2026-12-14",
-    "returns": "2026-12-16"
-   },
-   {
     "id": "4997538",
     "name": "Karlo Matkovic",
     "pos": "F",
     "status": "Out",
     "detail": "Achilles Soreness",
-    "date": "2026-12-14",
-    "returns": "2026-12-16"
+    "date": "2026-12-15",
+    "returns": "2026-12-18"
+   },
+   {
+    "id": "4683634",
+    "name": "Bennedict Mathurin",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Foot Plantar Fasciitis",
+    "date": "2026-12-15",
+    "returns": "2026-12-18"
    }
   ],
   "NYK": [
    {
-    "id": "4431823",
-    "name": "Miles McBride",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Groin",
-    "date": "2026-12-15",
-    "returns": "2026-12-16"
-   },
-   {
     "id": "5289900",
     "name": "Mohamed Diawara",
     "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Calf Not Specified",
+    "status": "Out",
+    "detail": "Calf Strain",
     "date": "2026-12-15",
-    "returns": "2026-12-16"
+    "returns": "2026-12-18"
    },
    {
     "id": "2528426",
@@ -548,8 +577,17 @@
     "pos": "G",
     "status": "Out",
     "detail": "Foot Plantar Fasciitis",
-    "date": "2026-12-11",
-    "returns": "2026-12-16"
+    "date": "2026-12-15",
+    "returns": "2026-12-21"
+   },
+   {
+    "id": "4431823",
+    "name": "Miles McBride",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Groin",
+    "date": "2026-12-15",
+    "returns": "2026-12-18"
    }
   ],
   "OKC": [
@@ -559,7 +597,7 @@
     "pos": "C",
     "status": "Day-To-Day",
     "detail": "Back Spasms",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "returns": "2026-12-16"
    },
    {
@@ -601,6 +639,33 @@
   ],
   "ORL": [
    {
+    "id": "5214637",
+    "name": "Noah Penda",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Hamstring Strain",
+    "date": "2026-12-15",
+    "returns": "2027-01-06"
+   },
+   {
+    "id": "4065654",
+    "name": "Jonathan Isaac",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Knee Not Specified",
+    "date": "2026-12-15",
+    "returns": "2026-12-29"
+   },
+   {
+    "id": "4432573",
+    "name": "Paolo Banchero",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Ankle Sprain",
+    "date": "2026-12-15",
+    "returns": "2026-12-23"
+   },
+   {
     "id": "4566434",
     "name": "Franz Wagner",
     "pos": "F",
@@ -617,33 +682,6 @@
     "detail": "Ankle Surgery",
     "date": "2026-12-11",
     "returns": "2027-01-01"
-   },
-   {
-    "id": "5214637",
-    "name": "Noah Penda",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Hamstring Strain",
-    "date": "2026-12-05",
-    "returns": "2026-12-16"
-   },
-   {
-    "id": "4065654",
-    "name": "Jonathan Isaac",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Knee Not Specified",
-    "date": "2026-12-05",
-    "returns": "2026-12-16"
-   },
-   {
-    "id": "4432573",
-    "name": "Paolo Banchero",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Ankle Sprain",
-    "date": "2026-12-04",
-    "returns": "2026-12-16"
    }
   ],
   "PHI": [
@@ -682,26 +720,26 @@
     "pos": "G",
     "status": "Out",
     "detail": "Back",
-    "date": "2026-12-15",
-    "returns": "2026-12-16"
-   },
-   {
-    "id": "4278585",
-    "name": "Collin Gillespie",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Ankle Sprain",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "returns": "2026-12-16"
    },
    {
     "id": "5041953",
     "name": "Koa Peat",
     "pos": "F",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Ankle Soreness",
     "date": "2026-12-15",
-    "returns": "2026-12-16"
+    "returns": "2026-12-18"
+   },
+   {
+    "id": "4278585",
+    "name": "Collin Gillespie",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Ankle Sprain",
+    "date": "2026-12-15",
+    "returns": "2026-12-18"
    },
    {
     "id": "4701232",
@@ -715,6 +753,24 @@
   ],
   "POR": [
    {
+    "id": "6606",
+    "name": "Damian Lillard",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Calf Soreness",
+    "date": "2026-12-15",
+    "returns": "2027-01-02"
+   },
+   {
+    "id": "5217746",
+    "name": "Yang Hansen",
+    "pos": "C",
+    "status": "Out",
+    "detail": "Ankle Sprain",
+    "date": "2026-12-15",
+    "returns": "2026-12-17"
+   },
+   {
     "id": "3995",
     "name": "Jrue Holiday",
     "pos": "G",
@@ -722,15 +778,6 @@
     "detail": "Shoulder Strain",
     "date": "2026-12-15",
     "returns": "2026-12-17"
-   },
-   {
-    "id": "6606",
-    "name": "Damian Lillard",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Calf Soreness",
-    "date": "2026-12-15",
-    "returns": "2026-12-15"
    },
    {
     "id": "4431736",
@@ -767,7 +814,7 @@
     "pos": "F",
     "status": "Day-To-Day",
     "detail": "Ankle",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "returns": "2026-12-16"
    },
    {
@@ -785,10 +832,10 @@
     "id": "5037871",
     "name": "Dylan Harper",
     "pos": "G",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Ankle Soreness",
-    "date": "2026-12-14",
-    "returns": "2026-12-15"
+    "date": "2026-12-15",
+    "returns": "2026-12-16"
    },
    {
     "id": "3064560",
@@ -838,13 +885,13 @@
     "returns": "2026-12-16"
    },
    {
-    "id": "4395625",
-    "name": "RJ Barrett",
+    "id": "6450",
+    "name": "Kawhi Leonard",
     "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Hamstring",
+    "status": "Out",
+    "detail": "Knee Inflammation",
     "date": "2026-12-15",
-    "returns": "2026-12-16"
+    "returns": "2026-12-22"
    },
    {
     "id": "4431684",
@@ -861,10 +908,10 @@
     "id": "5041955",
     "name": "Darryn Peterson",
     "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Thigh Not Specified",
+    "status": "Out",
+    "detail": "Groin Strain",
     "date": "2026-12-15",
-    "returns": "2026-12-16"
+    "returns": "2026-12-23"
    },
    {
     "id": "4432811",
@@ -873,10 +920,19 @@
     "status": "Out",
     "detail": "Ankle Sprain",
     "date": "2026-12-05",
-    "returns": "2026-12-16"
+    "returns": "2026-12-23"
    }
   ],
   "WAS": [
+   {
+    "id": "5160992",
+    "name": "Alex Sarr",
+    "pos": "C",
+    "status": "Day-To-Day",
+    "detail": "Foot",
+    "date": "2026-12-15",
+    "returns": "2026-12-16"
+   },
    {
     "id": "4997537",
     "name": "Tristan Vukcevic",
@@ -884,7 +940,7 @@
     "status": "Out",
     "detail": "Hip Pinched Nerve",
     "date": "2026-12-02",
-    "returns": "2026-12-16"
+    "returns": "2026-12-26"
    },
    {
     "id": "4432907",

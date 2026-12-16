@@ -8055,7 +8055,6 @@ date,team,player_id,name,status
 2026-12-16,ATL,4873201,Asa Newell,Out
 2026-12-16,ATL,5105571,Henri Veesaar,Out
 2026-12-16,BOS,3078576,Derrick White,Out
-2026-12-16,BKN,4432194,Day'Ron Sharpe,Day-To-Day
 2026-12-16,BKN,3150844,Moritz Wagner,Out
 2026-12-16,BKN,5279130,Nolan Traore,Out
 2026-12-16,CHA,5061575,Kon Knueppel,Out
@@ -8067,6 +8066,7 @@ date,team,player_id,name,status
 2026-12-16,DAL,4683688,Dereck Lively II,Out
 2026-12-16,DAL,5148538,Tarik Biberovic,Out
 2026-12-16,DEN,4592427,Spencer Jones,Out
+2026-12-16,DET,4395702,Isaiah Joe,Day-To-Day
 2026-12-16,DET,4278562,Paul Reed,Out
 2026-12-16,DET,2596112,Javonte Green,Out
 2026-12-16,DET,4433621,Jalen Duren,Out
@@ -8093,13 +8093,14 @@ date,team,player_id,name,status
 2026-12-16,MEM,5041935,Cameron Boozer,Out
 2026-12-16,MEM,5105550,GG Jackson,Out
 2026-12-16,MEM,5105462,Richie Saunders,Out
-2026-12-16,MIL,5214640,Kasparas Jakucionis,Out
-2026-12-16,MIL,5164559,Nate Ament,Day-To-Day
-2026-12-16,MIL,4432848,Jaime Jaquez Jr.,Out
+2026-12-16,MIL,5164559,Nate Ament,Out
 2026-12-16,MIL,3134907,Kyle Kuzma,Day-To-Day
+2026-12-16,MIL,5214640,Kasparas Jakucionis,Out
+2026-12-16,MIL,4432848,Jaime Jaquez Jr.,Out
 2026-12-16,MIL,3133628,Myles Turner,Out
+2026-12-16,MIN,4432847,Terrence Shannon Jr.,Out
+2026-12-16,MIN,4592492,Bones Hyland,Day-To-Day
 2026-12-16,MIN,5279133,Joan Beringer,Out
-2026-12-16,MIN,4432847,Terrence Shannon Jr.,Day-To-Day
 2026-12-16,MIN,4432247,Jaylen Clark,Out
 2026-12-16,MIN,3934673,Donte DiVincenzo,Out
 2026-12-16,MIN,4594268,Anthony Edwards,Out
@@ -8119,8 +8120,8 @@ date,team,player_id,name,status
 2026-12-16,ORL,4432573,Paolo Banchero,Out
 2026-12-16,ORL,4566434,Franz Wagner,Out
 2026-12-16,ORL,5107251,Izaiyah Nelson,Out
+2026-12-16,PHI,4873090,Labaron Philon Jr.,Out
 2026-12-16,PHI,3917376,Jaylen Brown,Out
-2026-12-16,PHI,3912848,Dean Wade,Out
 2026-12-16,PHI,4871141,Ariel Hukporti,Out
 2026-12-16,PHX,3913174,Luke Kennard,Out
 2026-12-16,PHX,5041953,Koa Peat,Out
@@ -8131,13 +8132,15 @@ date,team,player_id,name,status
 2026-12-16,POR,3995,Jrue Holiday,Out
 2026-12-16,POR,4578893,Vit Krejci,Out
 2026-12-16,POR,4914336,Shaedon Sharpe,Out
-2026-12-16,SAC,4594327,Keegan Murray,Day-To-Day
 2026-12-16,SAC,3907387,Ben Simmons,Out
-2026-12-16,SAS,3064560,Luke Kornet,Day-To-Day
+2026-12-16,SAS,3064560,Luke Kornet,Out
+2026-12-16,SAS,6440,Tobias Harris,Out
 2026-12-16,SAS,5037871,Dylan Harper,Day-To-Day
+2026-12-16,SAS,5104157,Victor Wembanyama,Day-To-Day
 2026-12-16,SAS,5101845,Jayden Quaintance,Out
 2026-12-16,SAS,4066259,De'Aaron Fox,Out
 2026-12-16,SAS,4395723,Keldon Johnson,Out
+2026-12-16,TOR,4431893,Jamison Battle,Day-To-Day
 2026-12-16,TOR,5093267,Collin Murray-Boyles,Day-To-Day
 2026-12-16,TOR,6450,Kawhi Leonard,Out
 2026-12-16,TOR,4431684,Trayce Jackson-Davis,Out

@@ -163,7 +163,7 @@
     "name": "Paul George",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5175647",
@@ -198,7 +198,7 @@
     "name": "Payton Pritchard",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4397424",
@@ -1031,7 +1031,7 @@
     "name": "Jalen Duren",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "2596112",
@@ -1173,7 +1173,7 @@
     "name": "Draymond Green",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3213",
@@ -1208,7 +1208,7 @@
     "name": "De'Anthony Melton",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4432171",
@@ -1329,7 +1329,7 @@
     "name": "Alperen Sengun",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4711272",
@@ -1408,7 +1408,7 @@
     "name": "Tyrese Haliburton",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4065731",
@@ -1650,7 +1650,7 @@
     "name": "Cameron Carr",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5105817",
@@ -1664,7 +1664,7 @@
     "name": "Luka Doncic",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4397014",
@@ -2190,7 +2190,7 @@
     "name": "Jaylen Clark",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3934673",
@@ -3328,7 +3328,7 @@
     "name": "Dylan Harper",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "6440",
@@ -3391,7 +3391,7 @@
     "name": "Victor Wembanyama",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    }
   ],
   "TOR": [

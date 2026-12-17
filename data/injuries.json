@@ -141,6 +141,15 @@
   ],
   "DAL": [
    {
+    "id": "6442",
+    "name": "Kyrie Irving",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Knee Soreness",
+    "date": "2026-12-17",
+    "returns": "2026-12-17"
+   },
+   {
     "id": "5105806",
     "name": "Jett Howard",
     "pos": "G",
@@ -155,15 +164,6 @@
     "pos": "F",
     "status": "Day-To-Day",
     "detail": "Ankle Sprain",
-    "date": "2026-12-17",
-    "returns": "2026-12-17"
-   },
-   {
-    "id": "6442",
-    "name": "Kyrie Irving",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Knee Soreness",
     "date": "2026-12-17",
     "returns": "2026-12-17"
    },
@@ -352,8 +352,17 @@
     "id": "4396993",
     "name": "Tyrese Haliburton",
     "pos": "G",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Leg Soreness",
+    "date": "2026-12-17",
+    "returns": "2026-12-20"
+   },
+   {
+    "id": "2530530",
+    "name": "T.J. McConnell",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Hamstring",
     "date": "2026-12-17",
     "returns": "2026-12-17"
    },
@@ -765,20 +774,29 @@
   ],
   "PHI": [
    {
-    "id": "3917376",
-    "name": "Jaylen Brown",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Hamstring",
-    "date": "2026-12-16",
-    "returns": "2026-12-17"
-   },
-   {
     "id": "4873090",
     "name": "Labaron Philon Jr.",
     "pos": "G",
     "status": "Day-To-Day",
     "detail": "Illness",
+    "date": "2026-12-17",
+    "returns": "2026-12-17"
+   },
+   {
+    "id": "4432446",
+    "name": "Jabari Walker",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Illness",
+    "date": "2026-12-17",
+    "returns": "2026-12-17"
+   },
+   {
+    "id": "3917376",
+    "name": "Jaylen Brown",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Hamstring",
     "date": "2026-12-16",
     "returns": "2026-12-17"
    },

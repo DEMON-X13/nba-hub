@@ -2593,12 +2593,12 @@
    "spread": -7
   },
   "2027_20261217_DAL_PHI": {
-   "pHome": 0.6257,
-   "spread": -4
+   "pHome": 0.6826,
+   "spread": -5.9
   },
   "2027_20261217_POR_IND": {
-   "pHome": 0.5226,
-   "spread": -0.7
+   "pHome": 0.4525,
+   "spread": 1.5
   },
   "2027_20261218_CHI_SAS": {
    "pHome": 0.8656,
@@ -3520,5 +3520,5 @@
  "status": {
   "ok": true
  },
- "generated": "2026-12-17T17:14Z"
+ "generated": "2026-12-17T18:26Z"
 }

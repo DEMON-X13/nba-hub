@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "teams": {
   "ATL": [
    {
@@ -831,7 +831,7 @@
     "name": "Kyrie Irving",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4873153",
@@ -927,8 +927,15 @@
     "injured": false
    },
    {
-    "id": "3064290",
-    "name": "Aaron Gordon",
+    "id": "2991139",
+    "name": "Kris Dunn",
+    "pos": "G",
+    "status": "active",
+    "injured": false
+   },
+   {
+    "id": "4066648",
+    "name": "Rui Hachimura",
     "pos": "F",
     "status": "active",
     "injured": false
@@ -976,6 +983,13 @@
     "injured": false
    },
    {
+    "id": "3936099",
+    "name": "Derrick Jones Jr.",
+    "pos": "F",
+    "status": "active",
+    "injured": false
+   },
+   {
     "id": "3936299",
     "name": "Jamal Murray",
     "pos": "G",
@@ -986,13 +1000,6 @@
     "id": "4433629",
     "name": "Ryan Nembhard",
     "pos": "G",
-    "status": "active",
-    "injured": false
-   },
-   {
-    "id": "4431690",
-    "name": "Zeke Nnaji",
-    "pos": "F",
     "status": "active",
     "injured": false
    },
@@ -1408,7 +1415,7 @@
     "name": "Tyrese Haliburton",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4065731",
@@ -1532,13 +1539,6 @@
     "injured": false
    },
    {
-    "id": "2991139",
-    "name": "Kris Dunn",
-    "pos": "G",
-    "status": "active",
-    "injured": false
-   },
-   {
     "id": "4396907",
     "name": "Darius Garland",
     "pos": "G",
@@ -1546,8 +1546,8 @@
     "injured": false
    },
    {
-    "id": "4066648",
-    "name": "Rui Hachimura",
+    "id": "3064290",
+    "name": "Aaron Gordon",
     "pos": "F",
     "status": "active",
     "injured": false
@@ -1562,13 +1562,6 @@
    {
     "id": "4432170",
     "name": "Isaiah Jackson",
-    "pos": "F",
-    "status": "active",
-    "injured": false
-   },
-   {
-    "id": "3936099",
-    "name": "Derrick Jones Jr.",
     "pos": "F",
     "status": "active",
     "injured": false
@@ -1607,6 +1600,13 @@
     "pos": "C",
     "status": "active",
     "injured": true
+   },
+   {
+    "id": "4431690",
+    "name": "Zeke Nnaji",
+    "pos": "F",
+    "status": "active",
+    "injured": false
    },
    {
     "id": "4398390",
@@ -2546,7 +2546,7 @@
     "name": "Alex Caruso",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4702384",
@@ -3773,35 +3773,35 @@
   ]
  },
  "asOf": {
-  "ATL": "2026-12-16",
-  "BOS": "2026-12-16",
-  "BKN": "2026-12-16",
-  "CHA": "2026-12-16",
-  "CHI": "2026-12-16",
-  "CLE": "2026-12-16",
-  "DAL": "2026-12-16",
-  "DEN": "2026-12-16",
-  "DET": "2026-12-16",
-  "GSW": "2026-12-16",
-  "HOU": "2026-12-16",
-  "IND": "2026-12-16",
-  "LAC": "2026-12-16",
-  "LAL": "2026-12-16",
-  "MEM": "2026-12-16",
-  "MIA": "2026-12-16",
-  "MIL": "2026-12-16",
-  "MIN": "2026-12-16",
-  "NOP": "2026-12-16",
-  "NYK": "2026-12-16",
-  "OKC": "2026-12-16",
-  "ORL": "2026-12-16",
-  "PHI": "2026-12-16",
-  "PHX": "2026-12-16",
-  "POR": "2026-12-16",
-  "SAC": "2026-12-16",
-  "SAS": "2026-12-16",
-  "TOR": "2026-12-16",
-  "UTA": "2026-12-16",
-  "WAS": "2026-12-16"
+  "ATL": "2026-12-17",
+  "BOS": "2026-12-17",
+  "BKN": "2026-12-17",
+  "CHA": "2026-12-17",
+  "CHI": "2026-12-17",
+  "CLE": "2026-12-17",
+  "DAL": "2026-12-17",
+  "DEN": "2026-12-17",
+  "DET": "2026-12-17",
+  "GSW": "2026-12-17",
+  "HOU": "2026-12-17",
+  "IND": "2026-12-17",
+  "LAC": "2026-12-17",
+  "LAL": "2026-12-17",
+  "MEM": "2026-12-17",
+  "MIA": "2026-12-17",
+  "MIL": "2026-12-17",
+  "MIN": "2026-12-17",
+  "NOP": "2026-12-17",
+  "NYK": "2026-12-17",
+  "OKC": "2026-12-17",
+  "ORL": "2026-12-17",
+  "PHI": "2026-12-17",
+  "PHX": "2026-12-17",
+  "POR": "2026-12-17",
+  "SAC": "2026-12-17",
+  "SAS": "2026-12-17",
+  "TOR": "2026-12-17",
+  "UTA": "2026-12-17",
+  "WAS": "2026-12-17"
  }
 }

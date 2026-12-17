@@ -540,7 +540,7 @@
     "name": "Noa Essengue",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4871145",
@@ -931,14 +931,14 @@
     "name": "Kris Dunn",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4066648",
     "name": "Rui Hachimura",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4433607",
@@ -987,7 +987,7 @@
     "name": "Derrick Jones Jr.",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3936299",
@@ -1280,7 +1280,7 @@
     "name": "Steven Adams",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3037789",
@@ -1550,7 +1550,7 @@
     "name": "Aaron Gordon",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3913176",
@@ -1606,7 +1606,7 @@
     "name": "Zeke Nnaji",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4398390",
@@ -2076,7 +2076,7 @@
     "name": "Kasparas Jakucionis",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4432848",
@@ -3407,7 +3407,7 @@
     "name": "Scottie Barnes",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4395625",
@@ -3470,7 +3470,7 @@
     "name": "Kevin McCullar Jr.",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5093267",

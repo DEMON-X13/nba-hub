@@ -163,7 +163,7 @@
     "name": "Paul George",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5175647",
@@ -219,7 +219,7 @@
     "name": "Baylor Scheierman",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4065648",
@@ -240,7 +240,7 @@
     "name": "Derrick White",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4702745",
@@ -496,7 +496,7 @@
     "name": "Coby White",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4066218",
@@ -1180,7 +1180,7 @@
     "name": "Draymond Green",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3213",
@@ -1436,7 +1436,7 @@
     "name": "T.J. McConnell",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "2580365",
@@ -1599,7 +1599,7 @@
     "name": "Yanic Konan Niederhauser",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4431690",
@@ -2574,7 +2574,7 @@
     "name": "Isaiah Hartenstein",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4433255",
@@ -2879,7 +2879,7 @@
     "name": "Labaron Philon Jr.",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5099752",

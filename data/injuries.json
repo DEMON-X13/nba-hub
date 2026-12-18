@@ -79,12 +79,12 @@
   ],
   "BKN": [
    {
-    "id": "3150844",
-    "name": "Moritz Wagner",
-    "pos": "C",
-    "status": "Out",
-    "detail": "Knee Soreness",
-    "date": "2026-12-17",
+    "id": "5175643",
+    "name": "Egor Demin",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Illness",
+    "date": "2026-12-18",
     "returns": "2026-12-18"
    },
    {
@@ -672,10 +672,19 @@
     "id": "5289900",
     "name": "Mohamed Diawara",
     "pos": "F",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Calf Strain",
-    "date": "2026-12-17",
-    "returns": "2026-12-18"
+    "date": "2026-12-18",
+    "returns": "2026-12-21"
+   },
+   {
+    "id": "4431823",
+    "name": "Miles McBride",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Groin",
+    "date": "2026-12-18",
+    "returns": "2026-12-21"
    },
    {
     "id": "2528426",
@@ -685,15 +694,6 @@
     "detail": "Foot Plantar Fasciitis",
     "date": "2026-12-16",
     "returns": "2026-12-23"
-   },
-   {
-    "id": "4431823",
-    "name": "Miles McBride",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Groin",
-    "date": "2026-12-15",
-    "returns": "2026-12-18"
    }
   ],
   "OKC": [
@@ -818,7 +818,7 @@
     "status": "Out",
     "detail": "Back Sprain",
     "date": "2026-12-18",
-    "returns": "2026-12-20"
+    "returns": "2026-12-18"
    },
    {
     "id": "5041953",

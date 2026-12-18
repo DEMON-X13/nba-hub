@@ -2032,7 +2032,7 @@
     "name": "Andrew Wiggins",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    }
   ],
   "MIL": [
@@ -2097,14 +2097,14 @@
     "name": "Kyle Kuzma",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "2991043",
     "name": "Caris LeVert",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5214989",

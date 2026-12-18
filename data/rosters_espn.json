@@ -1997,7 +1997,7 @@
     "name": "Davion Mitchell",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3064482",
@@ -2232,14 +2232,14 @@
     "name": "Bones Hyland",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4433247",
     "name": "Jonathan Kuminga",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3136196",
@@ -2709,7 +2709,7 @@
     "name": "Wendell Carter Jr.",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4397204",
@@ -3740,7 +3740,7 @@
     "name": "Alex Sarr",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5106708",

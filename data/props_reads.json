@@ -485,5 +485,8 @@
  "2027_20261216_SAC_OKC": {"at":"2026-12-17T14:24Z","status":"ok","lines":93,"tries":1},
  "2027_20261216_SAS_TOR": {"at":"2026-12-17T14:24Z","status":"ok","lines":115,"tries":1},
  "2027_20261216_UTA_CHI": {"at":"2026-12-17T14:24Z","status":"ok","lines":115,"tries":1},
- "2027_20261216_WAS_BOS": {"at":"2026-12-17T14:24Z","status":"ok","lines":99,"tries":1}
+ "2027_20261216_WAS_BOS": {"at":"2026-12-17T14:24Z","status":"ok","lines":99,"tries":1},
+ "2027_20261217_ATL_DEN": {"at":"2026-12-18T13:57Z","status":"ok","lines":99,"tries":1},
+ "2027_20261217_DAL_PHI": {"at":"2026-12-18T13:57Z","status":"ok","lines":127,"tries":1},
+ "2027_20261217_POR_IND": {"at":"2026-12-18T13:57Z","status":"ok","lines":124,"tries":1}
 }

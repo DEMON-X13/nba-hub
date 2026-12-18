@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "teams": {
   "ATL": [
    {
@@ -119,7 +119,7 @@
     "name": "Aaron Wiggins",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4431714",
@@ -1650,7 +1650,7 @@
     "name": "Cameron Carr",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5105817",
@@ -1664,7 +1664,7 @@
     "name": "Luka Doncic",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4397014",
@@ -2069,7 +2069,7 @@
     "name": "Tyler Herro",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5214640",
@@ -2239,7 +2239,7 @@
     "name": "Jonathan Kuminga",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3136196",
@@ -2809,7 +2809,7 @@
     "name": "Jaylen Brown",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "2581018",
@@ -2900,7 +2900,7 @@
     "name": "Dean Wade",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4432446",
@@ -3221,7 +3221,7 @@
     "name": "Keegan Murray",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4709131",
@@ -3335,7 +3335,7 @@
     "name": "Tobias Harris",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4395723",
@@ -3356,7 +3356,7 @@
     "name": "Luke Kornet",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3134916",
@@ -3773,35 +3773,35 @@
   ]
  },
  "asOf": {
-  "ATL": "2026-12-17",
-  "BOS": "2026-12-17",
-  "BKN": "2026-12-17",
-  "CHA": "2026-12-17",
-  "CHI": "2026-12-17",
-  "CLE": "2026-12-17",
-  "DAL": "2026-12-17",
-  "DEN": "2026-12-17",
-  "DET": "2026-12-17",
-  "GSW": "2026-12-17",
-  "HOU": "2026-12-17",
-  "IND": "2026-12-17",
-  "LAC": "2026-12-17",
-  "LAL": "2026-12-17",
-  "MEM": "2026-12-17",
-  "MIA": "2026-12-17",
-  "MIL": "2026-12-17",
-  "MIN": "2026-12-17",
-  "NOP": "2026-12-17",
-  "NYK": "2026-12-17",
-  "OKC": "2026-12-17",
-  "ORL": "2026-12-17",
-  "PHI": "2026-12-17",
-  "PHX": "2026-12-17",
-  "POR": "2026-12-17",
-  "SAC": "2026-12-17",
-  "SAS": "2026-12-17",
-  "TOR": "2026-12-17",
-  "UTA": "2026-12-17",
-  "WAS": "2026-12-17"
+  "ATL": "2026-12-18",
+  "BOS": "2026-12-18",
+  "BKN": "2026-12-18",
+  "CHA": "2026-12-18",
+  "CHI": "2026-12-18",
+  "CLE": "2026-12-18",
+  "DAL": "2026-12-18",
+  "DEN": "2026-12-18",
+  "DET": "2026-12-18",
+  "GSW": "2026-12-18",
+  "HOU": "2026-12-18",
+  "IND": "2026-12-18",
+  "LAC": "2026-12-18",
+  "LAL": "2026-12-18",
+  "MEM": "2026-12-18",
+  "MIA": "2026-12-18",
+  "MIL": "2026-12-18",
+  "MIN": "2026-12-18",
+  "NOP": "2026-12-18",
+  "NYK": "2026-12-18",
+  "OKC": "2026-12-18",
+  "ORL": "2026-12-18",
+  "PHI": "2026-12-18",
+  "PHX": "2026-12-18",
+  "POR": "2026-12-18",
+  "SAC": "2026-12-18",
+  "SAS": "2026-12-18",
+  "TOR": "2026-12-18",
+  "UTA": "2026-12-18",
+  "WAS": "2026-12-18"
  }
 }

@@ -547,7 +547,7 @@
     "name": "Josh Giddey",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4683750",
@@ -568,7 +568,7 @@
     "name": "Tre Jones",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5044385",
@@ -596,7 +596,7 @@
     "name": "Norman Powell",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4593049",
@@ -617,7 +617,7 @@
     "name": "Jalen Smith",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4848625",
@@ -631,7 +631,7 @@
     "name": "Patrick Williams",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5095151",
@@ -931,14 +931,14 @@
     "name": "Kris Dunn",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4066648",
     "name": "Rui Hachimura",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4433607",
@@ -987,7 +987,7 @@
     "name": "Derrick Jones Jr.",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3936299",

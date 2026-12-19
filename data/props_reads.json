@@ -488,5 +488,17 @@
  "2027_20261216_WAS_BOS": {"at":"2026-12-17T14:24Z","status":"ok","lines":99,"tries":1},
  "2027_20261217_ATL_DEN": {"at":"2026-12-18T13:57Z","status":"ok","lines":99,"tries":1},
  "2027_20261217_DAL_PHI": {"at":"2026-12-18T13:57Z","status":"ok","lines":127,"tries":1},
- "2027_20261217_POR_IND": {"at":"2026-12-18T13:57Z","status":"ok","lines":124,"tries":1}
+ "2027_20261217_POR_IND": {"at":"2026-12-18T13:57Z","status":"ok","lines":124,"tries":1},
+ "2027_20261218_CHI_SAS": {"at":"2026-12-19T13:16Z","status":"ok","lines":111,"tries":1},
+ "2027_20261218_CLE_DET": {"at":"2026-12-19T13:16Z","status":"ok","lines":114,"tries":1},
+ "2027_20261218_GSW_TOR": {"at":"2026-12-19T13:16Z","status":"ok","lines":115,"tries":1},
+ "2027_20261218_HOU_MEM": {"at":"2026-12-19T13:16Z","status":"ok","lines":115,"tries":1},
+ "2027_20261218_LAC_MIA": {"at":"2026-12-19T13:16Z","status":"ok","lines":141,"tries":1},
+ "2027_20261218_LAL_MIN": {"at":"2026-12-19T13:16Z","status":"ok","lines":112,"tries":1},
+ "2027_20261218_NYK_WAS": {"at":"2026-12-19T13:16Z","status":"ok","lines":114,"tries":1},
+ "2027_20261218_OKC_CHA": {"at":"2026-12-19T13:16Z","status":"ok","lines":133,"tries":1},
+ "2027_20261218_ORL_BKN": {"at":"2026-12-19T13:16Z","status":"ok","lines":126,"tries":1},
+ "2027_20261218_PHX_MIL": {"at":"2026-12-19T13:16Z","status":"ok","lines":109,"tries":1},
+ "2027_20261218_SAC_NOP": {"at":"2026-12-19T13:16Z","status":"ok","lines":109,"tries":1},
+ "2027_20261218_UTA_BOS": {"at":"2026-12-19T13:16Z","status":"ok","lines":130,"tries":1}
 }

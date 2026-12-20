@@ -199,6 +199,15 @@
   ],
   "DET": [
    {
+    "id": "4433621",
+    "name": "Jalen Duren",
+    "pos": "C",
+    "status": "Out",
+    "detail": "Hamstring",
+    "date": "2026-12-20",
+    "returns": "2026-12-22"
+   },
+   {
     "id": "2596112",
     "name": "Javonte Green",
     "pos": "G",
@@ -213,15 +222,6 @@
     "pos": "F",
     "status": "Out",
     "detail": "Ankle Sprain",
-    "date": "2026-12-19",
-    "returns": "2026-12-20"
-   },
-   {
-    "id": "4433621",
-    "name": "Jalen Duren",
-    "pos": "C",
-    "status": "Day-To-Day",
-    "detail": "Hamstring",
     "date": "2026-12-19",
     "returns": "2026-12-20"
    },
@@ -251,8 +251,17 @@
     "pos": "F",
     "status": "Day-To-Day",
     "detail": "Pelvis Bruise",
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "returns": "2026-12-20"
+   },
+   {
+    "id": "6589",
+    "name": "Draymond Green",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Abdomen",
+    "date": "2026-12-20",
+    "returns": "2026-12-22"
    },
    {
     "id": "4066436",
@@ -260,15 +269,6 @@
     "pos": "G",
     "status": "Day-To-Day",
     "detail": "Knee Soreness",
-    "date": "2026-12-19",
-    "returns": "2026-12-20"
-   },
-   {
-    "id": "6589",
-    "name": "Draymond Green",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Abdomen",
     "date": "2026-12-19",
     "returns": "2026-12-20"
    },
@@ -463,6 +463,15 @@
   ],
   "MEM": [
    {
+    "id": "4595400",
+    "name": "Olivier-Maxence Prosper",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Head",
+    "date": "2026-12-20",
+    "returns": "2026-12-20"
+   },
+   {
     "id": "5041935",
     "name": "Cameron Boozer",
     "pos": "F",
@@ -526,44 +535,24 @@
     "returns": "2027-01-18"
    }
   ],
-  "MIA": [
-   {
-    "id": "3059319",
-    "name": "Andrew Wiggins",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Personal",
-    "date": "2026-12-19",
-    "returns": "2026-12-20"
-   },
-   {
-    "id": "4278053",
-    "name": "Davion Mitchell",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Hamstring Soreness",
-    "date": "2026-12-19",
-    "returns": "2026-12-20"
-   }
-  ],
   "MIL": [
-   {
-    "id": "5164559",
-    "name": "Nate Ament",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Back Spasms",
-    "date": "2026-12-19",
-    "returns": "2026-12-20"
-   },
    {
     "id": "2991043",
     "name": "Caris LeVert",
     "pos": "G",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Knee",
-    "date": "2026-12-19",
-    "returns": "2026-12-20"
+    "date": "2026-12-20",
+    "returns": "2026-12-21"
+   },
+   {
+    "id": "5164559",
+    "name": "Nate Ament",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Back Spasms",
+    "date": "2026-12-20",
+    "returns": "2026-12-21"
    },
    {
     "id": "4432848",
@@ -586,6 +575,15 @@
   ],
   "MIN": [
    {
+    "id": "3934673",
+    "name": "Donte DiVincenzo",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Achilles Surgery",
+    "date": "2026-12-20",
+    "returns": "2027-01-03"
+   },
+   {
     "id": "4432847",
     "name": "Terrence Shannon Jr.",
     "pos": "G",
@@ -602,15 +600,6 @@
     "detail": "Knee Sprain",
     "date": "2026-12-16",
     "returns": "2026-12-25"
-   },
-   {
-    "id": "3934673",
-    "name": "Donte DiVincenzo",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Achilles Surgery",
-    "date": "2026-12-07",
-    "returns": "2027-01-03"
    },
    {
     "id": "4594268",
@@ -777,10 +766,10 @@
     "id": "4348700",
     "name": "Goga Bitadze",
     "pos": "C",
-    "status": "Day-To-Day",
-    "detail": "Shoulder",
+    "status": "Out",
+    "detail": "Pectoral Ruptured",
     "date": "2026-12-20",
-    "returns": "2026-12-21"
+    "returns": "2027-10-01"
    },
    {
     "id": "5214637",
@@ -877,6 +866,15 @@
     "returns": "2026-12-20"
    },
    {
+    "id": "3155526",
+    "name": "Dillon Brooks",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Knee Soreness",
+    "date": "2026-12-20",
+    "returns": "2026-12-21"
+   },
+   {
     "id": "5041953",
     "name": "Koa Peat",
     "pos": "F",
@@ -893,15 +891,6 @@
     "detail": "Ankle Sprain",
     "date": "2026-12-19",
     "returns": "2026-12-21"
-   },
-   {
-    "id": "3155526",
-    "name": "Dillon Brooks",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Knee Soreness",
-    "date": "2026-12-19",
-    "returns": "2026-12-20"
    },
    {
     "id": "4701232",
@@ -1002,31 +991,13 @@
   ],
   "TOR": [
    {
-    "id": "4431893",
-    "name": "Jamison Battle",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Back Soreness",
-    "date": "2026-12-19",
-    "returns": "2026-12-20"
-   },
-   {
     "id": "3134908",
     "name": "Jakob Poeltl",
     "pos": "C",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Oblique Strain",
-    "date": "2026-12-19",
-    "returns": "2026-12-20"
-   },
-   {
-    "id": "4432241",
-    "name": "Jamal Shead",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Illness",
-    "date": "2026-12-19",
-    "returns": "2026-12-20"
+    "date": "2026-12-20",
+    "returns": "2026-12-22"
    },
    {
     "id": "4433134",
@@ -1034,8 +1005,8 @@
     "pos": "F",
     "status": "Out",
     "detail": "Knee",
-    "date": "2026-12-19",
-    "returns": "2026-12-22"
+    "date": "2026-12-20",
+    "returns": "2026-12-28"
    },
    {
     "id": "6450",
@@ -1045,15 +1016,6 @@
     "detail": "Knee Surgery",
     "date": "2026-12-17",
     "returns": "2027-02-26"
-   },
-   {
-    "id": "4411057",
-    "name": "Kevin McCullar Jr.",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Hamstring",
-    "date": "2026-12-17",
-    "returns": "2026-12-20"
    },
    {
     "id": "4431684",
@@ -1090,19 +1052,10 @@
     "id": "5238230",
     "name": "Tre Johnson",
     "pos": "G",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Knee Bruise",
-    "date": "2026-12-19",
-    "returns": "2026-12-20"
-   },
-   {
-    "id": "6583",
-    "name": "Anthony Davis",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Back",
-    "date": "2026-12-19",
-    "returns": "2026-12-20"
+    "date": "2026-12-20",
+    "returns": "2026-12-22"
    },
    {
     "id": "4997537",

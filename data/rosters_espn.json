@@ -1869,7 +1869,7 @@
     "name": "Olivier-Maxence Prosper",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5105462",
@@ -1990,7 +1990,7 @@
     "name": "Davion Mitchell",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3064482",
@@ -2025,7 +2025,7 @@
     "name": "Andrew Wiggins",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    }
   ],
   "MIL": [
@@ -2972,7 +2972,7 @@
     "name": "Luke Kennard",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5203685",
@@ -3414,7 +3414,7 @@
     "name": "Jamison Battle",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4432586",
@@ -3443,6 +3443,13 @@
     "pos": "F",
     "status": "active",
     "injured": true
+   },
+   {
+    "id": "4279143",
+    "name": "Tyreke Key",
+    "pos": "G",
+    "status": "active",
+    "injured": false
    },
    {
     "id": "6450",
@@ -3491,7 +3498,7 @@
     "name": "Jamal Shead",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4397784",
@@ -3670,7 +3677,7 @@
     "name": "Anthony Davis",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5142718",

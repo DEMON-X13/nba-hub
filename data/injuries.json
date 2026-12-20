@@ -95,18 +95,18 @@
     "id": "5242496",
     "name": "Noa Essengue",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Pelvis Bruise",
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "returns": "2026-12-21"
    },
    {
     "id": "4397189",
     "name": "Jalen Smith",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Calf Soreness",
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "returns": "2026-12-21"
    },
    {
@@ -131,6 +131,15 @@
    }
   ],
   "DAL": [
+   {
+    "id": "6442",
+    "name": "Kyrie Irving",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Knee Not Specified",
+    "date": "2026-12-20",
+    "returns": "2026-12-22"
+   },
    {
     "id": "5279129",
     "name": "Sergio de Larrea",
@@ -159,15 +168,6 @@
     "returns": "2026-12-22"
    },
    {
-    "id": "6442",
-    "name": "Kyrie Irving",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Knee Not Specified",
-    "date": "2026-12-18",
-    "returns": "2026-12-22"
-   },
-   {
     "id": "4278078",
     "name": "P.J. Washington",
     "pos": "F",
@@ -191,9 +191,9 @@
     "id": "4698719",
     "name": "Trevon Brazile",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Thumb Sprain",
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "returns": "2026-12-21"
    }
   ],
@@ -425,20 +425,29 @@
   ],
   "LAL": [
    {
+    "id": "5060631",
+    "name": "Adou Thiero",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Face",
+    "date": "2026-12-20",
+    "returns": "2026-12-21"
+   },
+   {
     "id": "3907498",
     "name": "Matisse Thybulle",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Knee Bruise",
     "date": "2026-12-20",
     "returns": "2026-12-21"
    },
    {
-    "id": "5060631",
-    "name": "Adou Thiero",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Face",
+    "id": "3945274",
+    "name": "Luka Doncic",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Calf Bruise",
     "date": "2026-12-20",
     "returns": "2026-12-21"
    },
@@ -448,15 +457,6 @@
     "pos": "G",
     "status": "Out",
     "detail": "Illness",
-    "date": "2026-12-19",
-    "returns": "2026-12-21"
-   },
-   {
-    "id": "3945274",
-    "name": "Luka Doncic",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Calf Bruise",
     "date": "2026-12-19",
     "returns": "2026-12-21"
    }
@@ -496,7 +496,7 @@
     "status": "Day-To-Day",
     "detail": "Toe Sprain",
     "date": "2026-12-15",
-    "returns": "2026-12-19"
+    "returns": "2026-12-21"
    },
    {
     "id": "4065733",
@@ -777,7 +777,7 @@
     "id": "4348700",
     "name": "Goga Bitadze",
     "pos": "C",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Shoulder",
     "date": "2026-12-20",
     "returns": "2026-12-21"

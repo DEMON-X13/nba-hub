@@ -526,7 +526,7 @@
     "name": "Nic Claxton",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4066650",
@@ -1350,7 +1350,7 @@
     "name": "Jabari Smith Jr.",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3136777",
@@ -1869,7 +1869,7 @@
     "name": "Olivier-Maxence Prosper",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5105462",
@@ -2025,7 +2025,7 @@
     "name": "Andrew Wiggins",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    }
   ],
   "MIL": [
@@ -2879,7 +2879,7 @@
     "name": "Rayan Rupert",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4351851",
@@ -2900,7 +2900,7 @@
     "name": "Jabari Walker",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    }
   ],
   "PHX": [

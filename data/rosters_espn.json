@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "teams": {
   "ATL": [
    {
@@ -547,7 +547,7 @@
     "name": "Josh Giddey",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4683750",
@@ -568,7 +568,7 @@
     "name": "Tre Jones",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5044385",
@@ -596,7 +596,7 @@
     "name": "Norman Powell",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4898010",
@@ -624,7 +624,7 @@
     "name": "Patrick Williams",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5095151",
@@ -1166,7 +1166,7 @@
     "name": "Stephen Curry",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "6589",
@@ -1257,7 +1257,7 @@
     "name": "Gui Santos",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4397040",
@@ -1485,7 +1485,7 @@
     "name": "Braden Smith",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4278355",
@@ -1592,14 +1592,14 @@
     "name": "Yanic Konan Niederhauser",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4431690",
     "name": "Zeke Nnaji",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4398390",
@@ -2062,7 +2062,7 @@
     "name": "Tyler Herro",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5214640",
@@ -2395,7 +2395,7 @@
     "name": "Trendon Watford",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4395628",
@@ -2674,7 +2674,7 @@
     "name": "Goga Bitadze",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4712849",
@@ -2702,7 +2702,7 @@
     "name": "Wendell Carter Jr.",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4397204",
@@ -3328,7 +3328,7 @@
     "name": "Tobias Harris",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4395723",
@@ -3766,35 +3766,35 @@
   ]
  },
  "asOf": {
-  "ATL": "2026-12-19",
-  "BOS": "2026-12-19",
-  "BKN": "2026-12-19",
-  "CHA": "2026-12-19",
-  "CHI": "2026-12-19",
-  "CLE": "2026-12-19",
-  "DAL": "2026-12-19",
-  "DEN": "2026-12-19",
-  "DET": "2026-12-19",
-  "GSW": "2026-12-19",
-  "HOU": "2026-12-19",
-  "IND": "2026-12-19",
-  "LAC": "2026-12-19",
-  "LAL": "2026-12-19",
-  "MEM": "2026-12-19",
-  "MIA": "2026-12-19",
-  "MIL": "2026-12-19",
-  "MIN": "2026-12-19",
-  "NOP": "2026-12-19",
-  "NYK": "2026-12-19",
-  "OKC": "2026-12-19",
-  "ORL": "2026-12-19",
-  "PHI": "2026-12-19",
-  "PHX": "2026-12-19",
-  "POR": "2026-12-19",
-  "SAC": "2026-12-19",
-  "SAS": "2026-12-19",
-  "TOR": "2026-12-19",
-  "UTA": "2026-12-19",
-  "WAS": "2026-12-19"
+  "ATL": "2026-12-20",
+  "BOS": "2026-12-20",
+  "BKN": "2026-12-20",
+  "CHA": "2026-12-20",
+  "CHI": "2026-12-20",
+  "CLE": "2026-12-20",
+  "DAL": "2026-12-20",
+  "DEN": "2026-12-20",
+  "DET": "2026-12-20",
+  "GSW": "2026-12-20",
+  "HOU": "2026-12-20",
+  "IND": "2026-12-20",
+  "LAC": "2026-12-20",
+  "LAL": "2026-12-20",
+  "MEM": "2026-12-20",
+  "MIA": "2026-12-20",
+  "MIL": "2026-12-20",
+  "MIN": "2026-12-20",
+  "NOP": "2026-12-20",
+  "NYK": "2026-12-20",
+  "OKC": "2026-12-20",
+  "ORL": "2026-12-20",
+  "PHI": "2026-12-20",
+  "PHX": "2026-12-20",
+  "POR": "2026-12-20",
+  "SAC": "2026-12-20",
+  "SAS": "2026-12-20",
+  "TOR": "2026-12-20",
+  "UTA": "2026-12-20",
+  "WAS": "2026-12-20"
  }
 }

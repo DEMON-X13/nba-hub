@@ -1,5 +1,5 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "teams": {
   "ATL": [
    {
@@ -1038,7 +1038,7 @@
     "name": "Javonte Green",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4397449",
@@ -1115,7 +1115,7 @@
     "name": "Paul Reed",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3157465",
@@ -1166,7 +1166,7 @@
     "name": "Stephen Curry",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "6589",
@@ -1257,7 +1257,7 @@
     "name": "Gui Santos",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4397040",
@@ -1401,7 +1401,7 @@
     "name": "Johnny Furphy",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4396993",
@@ -1502,6 +1502,13 @@
     "injured": false
    },
    {
+    "id": "4683935",
+    "name": "Blake Wesley",
+    "pos": "G",
+    "status": "active",
+    "injured": false
+   },
+   {
     "id": "4017837",
     "name": "Ivica Zubac",
     "pos": "C",
@@ -1550,7 +1557,7 @@
     "name": "Brandon Ingram",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4432170",
@@ -1628,13 +1635,6 @@
     "pos": "G",
     "status": "active",
     "injured": false
-   },
-   {
-    "id": "4683935",
-    "name": "Blake Wesley",
-    "pos": "G",
-    "status": "active",
-    "injured": false
    }
   ],
   "LAL": [
@@ -1657,7 +1657,7 @@
     "name": "Luka Doncic",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4397014",
@@ -1678,7 +1678,7 @@
     "name": "Bronny James",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4433599",
@@ -2062,7 +2062,7 @@
     "name": "Tyler Herro",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5214640",
@@ -2225,7 +2225,7 @@
     "name": "Bones Hyland",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4433247",
@@ -2311,7 +2311,7 @@
     "name": "AJ Johnson",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4277813",
@@ -2353,7 +2353,7 @@
     "name": "Bryce McGowens",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5061589",
@@ -2439,7 +2439,7 @@
     "name": "Jalen Brunson",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "2528426",
@@ -3079,7 +3079,7 @@
     "name": "Jrue Holiday",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4703889",
@@ -3328,7 +3328,7 @@
     "name": "Tobias Harris",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4395723",
@@ -3773,35 +3773,35 @@
   ]
  },
  "asOf": {
-  "ATL": "2026-12-20",
-  "BOS": "2026-12-20",
-  "BKN": "2026-12-20",
-  "CHA": "2026-12-20",
-  "CHI": "2026-12-20",
-  "CLE": "2026-12-20",
-  "DAL": "2026-12-20",
-  "DEN": "2026-12-20",
-  "DET": "2026-12-20",
-  "GSW": "2026-12-20",
-  "HOU": "2026-12-20",
-  "IND": "2026-12-20",
-  "LAC": "2026-12-20",
-  "LAL": "2026-12-20",
-  "MEM": "2026-12-20",
-  "MIA": "2026-12-20",
-  "MIL": "2026-12-20",
-  "MIN": "2026-12-20",
-  "NOP": "2026-12-20",
-  "NYK": "2026-12-20",
-  "OKC": "2026-12-20",
-  "ORL": "2026-12-20",
-  "PHI": "2026-12-20",
-  "PHX": "2026-12-20",
-  "POR": "2026-12-20",
-  "SAC": "2026-12-20",
-  "SAS": "2026-12-20",
-  "TOR": "2026-12-20",
-  "UTA": "2026-12-20",
-  "WAS": "2026-12-20"
+  "ATL": "2026-12-21",
+  "BOS": "2026-12-21",
+  "BKN": "2026-12-21",
+  "CHA": "2026-12-21",
+  "CHI": "2026-12-21",
+  "CLE": "2026-12-21",
+  "DAL": "2026-12-21",
+  "DEN": "2026-12-21",
+  "DET": "2026-12-21",
+  "GSW": "2026-12-21",
+  "HOU": "2026-12-21",
+  "IND": "2026-12-21",
+  "LAC": "2026-12-21",
+  "LAL": "2026-12-21",
+  "MEM": "2026-12-21",
+  "MIA": "2026-12-21",
+  "MIL": "2026-12-21",
+  "MIN": "2026-12-21",
+  "NOP": "2026-12-21",
+  "NYK": "2026-12-21",
+  "OKC": "2026-12-21",
+  "ORL": "2026-12-21",
+  "PHI": "2026-12-21",
+  "PHX": "2026-12-21",
+  "POR": "2026-12-21",
+  "SAC": "2026-12-21",
+  "SAS": "2026-12-21",
+  "TOR": "2026-12-21",
+  "UTA": "2026-12-21",
+  "WAS": "2026-12-21"
  }
 }

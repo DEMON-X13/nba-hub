@@ -1401,7 +1401,7 @@
     "name": "Johnny Furphy",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4396993",
@@ -1429,7 +1429,7 @@
     "name": "T.J. McConnell",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "2580365",
@@ -1543,14 +1543,14 @@
     "name": "Darius Garland",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3064290",
     "name": "Aaron Gordon",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3913176",
@@ -1599,7 +1599,7 @@
     "name": "Yanic Konan Niederhauser",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4431690",

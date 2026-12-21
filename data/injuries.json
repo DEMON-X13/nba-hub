@@ -70,6 +70,15 @@
   ],
   "BKN": [
    {
+    "id": "4432194",
+    "name": "Day'Ron Sharpe",
+    "pos": "C",
+    "status": "Out",
+    "detail": "Hip",
+    "date": "2026-12-21",
+    "returns": "2026-12-23"
+   },
+   {
     "id": "5175643",
     "name": "Egor Demin",
     "pos": "G",
@@ -77,15 +86,6 @@
     "detail": "Hip Bruise",
     "date": "2026-12-21",
     "returns": "2026-12-21"
-   },
-   {
-    "id": "4432194",
-    "name": "Day'Ron Sharpe",
-    "pos": "C",
-    "status": "Day-To-Day",
-    "detail": "Hip",
-    "date": "2026-12-21",
-    "returns": "2026-12-23"
    },
    {
     "id": "5101761",
@@ -127,24 +127,6 @@
    }
   ],
   "CHI": [
-   {
-    "id": "5242496",
-    "name": "Noa Essengue",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Pelvis Bruise",
-    "date": "2026-12-20",
-    "returns": "2026-12-21"
-   },
-   {
-    "id": "4278067",
-    "name": "Nic Claxton",
-    "pos": "C",
-    "status": "Day-To-Day",
-    "detail": "Groin Soreness",
-    "date": "2026-12-20",
-    "returns": "2026-12-21"
-   },
    {
     "id": "4397189",
     "name": "Jalen Smith",
@@ -535,17 +517,6 @@
     "returns": "2027-01-18"
    }
   ],
-  "MIA": [
-   {
-    "id": "3059319",
-    "name": "Andrew Wiggins",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Back Spasms",
-    "date": "2026-12-21",
-    "returns": "2026-12-21"
-   }
-  ],
   "MIL": [
    {
     "id": "2991043",
@@ -680,6 +651,15 @@
   ],
   "NYK": [
    {
+    "id": "3934672",
+    "name": "Jalen Brunson",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Wrist Soreness",
+    "date": "2026-12-21",
+    "returns": "2026-12-23"
+   },
+   {
     "id": "4431823",
     "name": "Miles McBride",
     "pos": "G",
@@ -694,15 +674,6 @@
     "pos": "G",
     "status": "Out",
     "detail": "Calf",
-    "date": "2026-12-20",
-    "returns": "2026-12-23"
-   },
-   {
-    "id": "3934672",
-    "name": "Jalen Brunson",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Wrist Soreness",
     "date": "2026-12-20",
     "returns": "2026-12-23"
    },
@@ -924,15 +895,6 @@
   ],
   "POR": [
    {
-    "id": "3995",
-    "name": "Jrue Holiday",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Shoulder Soreness",
-    "date": "2026-12-21",
-    "returns": "2026-12-21"
-   },
-   {
     "id": "6606",
     "name": "Damian Lillard",
     "pos": "G",
@@ -1029,6 +991,15 @@
   ],
   "TOR": [
    {
+    "id": "4431684",
+    "name": "Trayce Jackson-Davis",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Ankle Sprain",
+    "date": "2026-12-21",
+    "returns": "2026-12-28"
+   },
+   {
     "id": "3134908",
     "name": "Jakob Poeltl",
     "pos": "C",
@@ -1054,15 +1025,6 @@
     "detail": "Knee Surgery",
     "date": "2026-12-17",
     "returns": "2027-02-26"
-   },
-   {
-    "id": "4431684",
-    "name": "Trayce Jackson-Davis",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Ankle Sprain",
-    "date": "2026-12-07",
-    "returns": "2026-12-28"
    }
   ],
   "UTA": [
@@ -1086,6 +1048,15 @@
    }
   ],
   "WAS": [
+   {
+    "id": "5144126",
+    "name": "Will Riley",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Toe Soreness",
+    "date": "2026-12-21",
+    "returns": "2026-12-22"
+   },
    {
     "id": "5238230",
     "name": "Tre Johnson",

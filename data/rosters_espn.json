@@ -526,7 +526,7 @@
     "name": "Nic Claxton",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4066650",
@@ -540,7 +540,7 @@
     "name": "Noa Essengue",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4871145",
@@ -2025,7 +2025,7 @@
     "name": "Andrew Wiggins",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    }
   ],
   "MIL": [
@@ -2788,7 +2788,7 @@
     "name": "Dominick Barlow",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5105637",
@@ -3079,7 +3079,7 @@
     "name": "Jrue Holiday",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4703889",
@@ -3733,7 +3733,7 @@
     "name": "Will Riley",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5160992",

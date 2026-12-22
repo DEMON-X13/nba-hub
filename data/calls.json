@@ -448,7 +448,7 @@
    "2027_20261223_DEN_LAL": {"pick":"LAL","pHome":0.676,"at":"2026-12-22T15:02Z","src":"published"},
    "2027_20261223_DET_ATL": {"pick":"DET","pHome":0.4425,"at":"2026-12-22T15:02Z","src":"published"},
    "2027_20261223_GSW_LAC": {"pick":"GSW","pHome":0.465,"at":"2026-12-22T15:02Z","src":"published"},
-   "2027_20261223_HOU_PHI": {"pick":"HOU","pHome":0.2642,"at":"2026-12-22T15:02Z","src":"published"},
+   "2027_20261223_HOU_PHI": {"pick":"HOU","pHome":0.2997,"at":"2026-12-22T18:00Z","src":"published"},
    "2027_20261223_IND_PHX": {"pick":"PHX","pHome":0.6014,"at":"2026-12-22T15:02Z","src":"published"},
    "2027_20261223_MIN_MIL": {"pick":"MIN","pHome":0.1803,"at":"2026-12-22T15:02Z","src":"published"},
    "2027_20261223_OKC_NOP": {"pick":"OKC","pHome":0.4344,"at":"2026-12-22T15:02Z","src":"published"},
@@ -1110,8 +1110,8 @@
    "2027_20261225_DEN_GSW": {"pick":"GSW","pHome":0.5112,"at":"2026-12-22T15:02Z","src":"published"},
    "2027_20261225_MIA_BOS": {"pick":"BOS","pHome":0.6983,"at":"2026-12-22T15:02Z","src":"published"},
    "2027_20261225_OKC_MIN": {"pick":"MIN","pHome":0.6006,"at":"2026-12-22T15:02Z","src":"published"},
-   "2027_20261225_PHI_LAL": {"pick":"LAL","pHome":0.7435,"at":"2026-12-22T15:02Z","src":"published"},
-   "2027_20261225_SAS_NYK": {"pick":"SAS","pHome":0.4845,"at":"2026-12-22T15:02Z","src":"published"}
+   "2027_20261225_PHI_LAL": {"pick":"LAL","pHome":0.7276,"at":"2026-12-22T18:00Z","src":"published"},
+   "2027_20261225_SAS_NYK": {"pick":"SAS","pHome":0.4415,"at":"2026-12-22T18:00Z","src":"published"}
   },
   "elo": {
    "2027_20261020_BOS_DET": {"pick":"DET","pHome":0.5831,"at":"2026-10-26T05:38Z","src":"backtest"},
@@ -1559,7 +1559,7 @@
    "2027_20261223_DEN_LAL": {"pick":"LAL","pHome":0.64,"at":"2026-12-22T15:02Z","src":"published"},
    "2027_20261223_DET_ATL": {"pick":"ATL","pHome":0.5419,"at":"2026-12-21T16:54Z","src":"published"},
    "2027_20261223_GSW_LAC": {"pick":"LAC","pHome":0.5066,"at":"2026-12-22T15:02Z","src":"published"},
-   "2027_20261223_HOU_PHI": {"pick":"HOU","pHome":0.3006,"at":"2026-12-22T15:02Z","src":"published"},
+   "2027_20261223_HOU_PHI": {"pick":"HOU","pHome":0.3232,"at":"2026-12-22T18:00Z","src":"published"},
    "2027_20261223_IND_PHX": {"pick":"PHX","pHome":0.5853,"at":"2026-12-22T15:02Z","src":"published"},
    "2027_20261223_MIN_MIL": {"pick":"MIN","pHome":0.292,"at":"2026-12-22T15:02Z","src":"published"},
    "2027_20261223_OKC_NOP": {"pick":"OKC","pHome":0.4635,"at":"2026-12-22T15:02Z","src":"published"},

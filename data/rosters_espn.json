@@ -277,7 +277,7 @@
     "name": "Egor Demin",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4702177",
@@ -852,7 +852,7 @@
     "name": "Naji Marshall",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3138160",
@@ -1180,7 +1180,7 @@
     "name": "Al Horford",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4703396",
@@ -1778,7 +1778,7 @@
     "name": "Cameron Boozer",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4903027",
@@ -1897,7 +1897,7 @@
     "name": "Isaiah Stewart",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5112087",
@@ -2260,7 +2260,7 @@
     "name": "Terrence Shannon Jr.",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4895758",
@@ -2374,7 +2374,7 @@
     "name": "Michael Porter Jr.",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4869780",
@@ -2395,7 +2395,7 @@
     "name": "Trendon Watford",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4395628",

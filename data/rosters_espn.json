@@ -263,7 +263,7 @@
     "name": "Mikel Brown Jr.",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4712896",
@@ -312,7 +312,7 @@
     "name": "Trey Murphy III",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4702670",
@@ -412,7 +412,7 @@
     "name": "Moussa Diabate",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4701225",
@@ -738,7 +738,7 @@
     "name": "Jaylon Tyson",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5106261",
@@ -1785,7 +1785,7 @@
     "name": "Cedric Coward",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4600663",
@@ -2034,7 +2034,7 @@
     "name": "Nate Ament",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5082206",
@@ -2090,7 +2090,7 @@
     "name": "Kyle Kuzma",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "2991043",
@@ -2260,7 +2260,7 @@
     "name": "Terrence Shannon Jr.",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4895758",
@@ -2851,7 +2851,7 @@
     "name": "LeBron James",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4433144",
@@ -3705,7 +3705,7 @@
     "name": "Tre Johnson",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4432819",

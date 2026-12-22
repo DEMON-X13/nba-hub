@@ -64,7 +64,7 @@
     "pos": "C",
     "status": "Day-To-Day",
     "detail": "Knee Bruise",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "returns": "2026-12-23"
    }
   ],
@@ -119,13 +119,13 @@
   ],
   "CHI": [
    {
-    "id": "4397189",
-    "name": "Jalen Smith",
+    "id": "5242496",
+    "name": "Noa Essengue",
     "pos": "F",
-    "status": "Out",
-    "detail": "Calf Strain",
+    "status": "Day-To-Day",
+    "detail": "Hip",
     "date": "2026-12-22",
-    "returns": "2026-12-26"
+    "returns": "2026-12-23"
    },
    {
     "id": "5095151",
@@ -133,8 +133,17 @@
     "pos": "F",
     "status": "Out",
     "detail": "Hand",
-    "date": "2026-12-16",
+    "date": "2026-12-22",
     "returns": "2027-01-02"
+   },
+   {
+    "id": "4397189",
+    "name": "Jalen Smith",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Calf Strain",
+    "date": "2026-12-22",
+    "returns": "2026-12-26"
    }
   ],
   "CLE": [
@@ -159,6 +168,15 @@
   ],
   "DAL": [
    {
+    "id": "5148538",
+    "name": "Tarik Biberovic",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Heel Inflammation",
+    "date": "2026-12-22",
+    "returns": "2026-12-23"
+   },
+   {
     "id": "4278594",
     "name": "Naji Marshall",
     "pos": "F",
@@ -182,15 +200,6 @@
     "pos": "F",
     "status": "Out",
     "detail": "Knee Strain",
-    "date": "2026-12-22",
-    "returns": "2026-12-22"
-   },
-   {
-    "id": "5148538",
-    "name": "Tarik Biberovic",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Heel Inflammation",
     "date": "2026-12-22",
     "returns": "2026-12-22"
    },
@@ -273,13 +282,40 @@
   ],
   "GSW": [
    {
+    "id": "4397886",
+    "name": "Charles Bassey",
+    "pos": "C",
+    "status": "Day-To-Day",
+    "detail": "Illness",
+    "date": "2026-12-22",
+    "returns": "2026-12-22"
+   },
+   {
+    "id": "3213",
+    "name": "Al Horford",
+    "pos": "C",
+    "status": "Out",
+    "detail": "Back",
+    "date": "2026-12-22",
+    "returns": "2026-12-23"
+   },
+   {
+    "id": "6589",
+    "name": "Draymond Green",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Abdomen",
+    "date": "2026-12-22",
+    "returns": "2026-12-23"
+   },
+   {
     "id": "3975",
     "name": "Stephen Curry",
     "pos": "G",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Elbow",
     "date": "2026-12-22",
-    "returns": "2026-12-22"
+    "returns": "2026-12-23"
    },
    {
     "id": "3134903",
@@ -296,24 +332,6 @@
     "pos": "G",
     "status": "Out",
     "detail": "Knee Soreness",
-    "date": "2026-12-22",
-    "returns": "2026-12-22"
-   },
-   {
-    "id": "3213",
-    "name": "Al Horford",
-    "pos": "C",
-    "status": "Day-To-Day",
-    "detail": "Back",
-    "date": "2026-12-22",
-    "returns": "2026-12-22"
-   },
-   {
-    "id": "6589",
-    "name": "Draymond Green",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Abdomen",
     "date": "2026-12-22",
     "returns": "2026-12-22"
    },
@@ -346,6 +364,24 @@
    }
   ],
   "HOU": [
+   {
+    "id": "2990992",
+    "name": "Marcus Smart",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Back",
+    "date": "2026-12-22",
+    "returns": "2026-12-23"
+   },
+   {
+    "id": "4433192",
+    "name": "Tari Eason",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Toe",
+    "date": "2026-12-22",
+    "returns": "2026-12-23"
+   },
    {
     "id": "4432639",
     "name": "Jabari Smith Jr.",
@@ -933,24 +969,6 @@
     "detail": "Lower Leg",
     "date": "2026-12-22",
     "returns": "2026-12-27"
-   },
-   {
-    "id": "4395630",
-    "name": "Devin Vassell",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Hip",
-    "date": "2026-12-22",
-    "returns": "2026-12-23"
-   },
-   {
-    "id": "5104157",
-    "name": "Victor Wembanyama",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Rest",
-    "date": "2026-12-22",
-    "returns": "2026-12-23"
    },
    {
     "id": "5101845",

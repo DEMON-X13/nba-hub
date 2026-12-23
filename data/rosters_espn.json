@@ -852,7 +852,7 @@
     "name": "Naji Marshall",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3138160",
@@ -1145,7 +1145,7 @@
     "name": "Charles Bassey",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "6430",
@@ -1180,7 +1180,7 @@
     "name": "Al Horford",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4703396",
@@ -3228,7 +3228,7 @@
     "name": "Daeqwon Plowden",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4898371",
@@ -3242,7 +3242,7 @@
     "name": "Domantas Sabonis",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5106058",

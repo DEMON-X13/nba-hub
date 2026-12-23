@@ -27,7 +27,7 @@
     "status": "Out",
     "detail": "Calf Strain",
     "date": "2026-12-15",
-    "returns": "2026-12-26"
+    "returns": "2026-12-29"
    },
    {
     "id": "4701230",
@@ -36,7 +36,7 @@
     "status": "Out",
     "detail": "Ankle Sprain",
     "date": "2026-12-14",
-    "returns": "2026-12-26"
+    "returns": "2026-12-29"
    },
    {
     "id": "4873201",
@@ -177,6 +177,15 @@
   ],
   "DAL": [
    {
+    "id": "4278594",
+    "name": "Naji Marshall",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Shoulder",
+    "date": "2026-12-23",
+    "returns": "2026-12-23"
+   },
+   {
     "id": "5148538",
     "name": "Tarik Biberovic",
     "pos": "F",
@@ -192,7 +201,7 @@
     "status": "Out",
     "detail": "Knee Sprain",
     "date": "2026-12-22",
-    "returns": "2026-12-23"
+    "returns": "2026-12-26"
    },
    {
     "id": "6442",
@@ -264,20 +273,11 @@
   ],
   "GSW": [
    {
-    "id": "3213",
-    "name": "Al Horford",
+    "id": "4397886",
+    "name": "Charles Bassey",
     "pos": "C",
     "status": "Day-To-Day",
-    "detail": "Back",
-    "date": "2026-12-23",
-    "returns": "2026-12-23"
-   },
-   {
-    "id": "3975",
-    "name": "Stephen Curry",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Elbow",
+    "detail": "Illness",
     "date": "2026-12-23",
     "returns": "2026-12-23"
    },
@@ -288,7 +288,7 @@
     "status": "Out",
     "detail": "Knee Soreness",
     "date": "2026-12-23",
-    "returns": "2026-12-23"
+    "returns": "2026-12-25"
    },
    {
     "id": "6589",
@@ -296,7 +296,16 @@
     "pos": "F",
     "status": "Out",
     "detail": "Abdomen",
-    "date": "2026-12-22",
+    "date": "2026-12-23",
+    "returns": "2026-12-23"
+   },
+   {
+    "id": "3975",
+    "name": "Stephen Curry",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Elbow",
+    "date": "2026-12-23",
     "returns": "2026-12-23"
    },
    {
@@ -673,7 +682,7 @@
     "status": "Out",
     "detail": "Foot Plantar Fasciitis",
     "date": "2026-12-19",
-    "returns": "2026-12-26"
+    "returns": "2026-12-28"
    }
   ],
   "NYK": [
@@ -711,7 +720,7 @@
     "status": "Out",
     "detail": "Calf Strain",
     "date": "2026-12-18",
-    "returns": "2026-12-25"
+    "returns": "2026-12-27"
    },
    {
     "id": "2528426",
@@ -1125,7 +1134,7 @@
     "status": "Out",
     "detail": "Ankle Sprain",
     "date": "2026-12-22",
-    "returns": "2026-12-26"
+    "returns": "2026-12-30"
    },
    {
     "id": "5041955",
@@ -1134,7 +1143,7 @@
     "status": "Out",
     "detail": "Groin Strain",
     "date": "2026-12-15",
-    "returns": "2026-12-26"
+    "returns": "2026-12-30"
    }
   ],
   "WAS": [

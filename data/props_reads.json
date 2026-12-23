@@ -524,5 +524,8 @@
  "2027_20261221_PHI_CHA": {"at":"2026-12-22T15:02Z","status":"ok","lines":96,"tries":1},
  "2027_20261221_PHX_MIN": {"at":"2026-12-22T15:02Z","status":"ok","lines":114,"tries":1},
  "2027_20261221_POR_BKN": {"at":"2026-12-22T15:02Z","status":"ok","lines":117,"tries":1},
- "2027_20261221_SAC_ORL": {"at":"2026-12-22T15:02Z","status":"ok","lines":90,"tries":1}
+ "2027_20261221_SAC_ORL": {"at":"2026-12-22T15:02Z","status":"ok","lines":90,"tries":1},
+ "2027_20261222_DAL_GSW": {"at":"2026-12-23T14:55Z","status":"ok","lines":129,"tries":1},
+ "2027_20261222_DET_OKC": {"at":"2026-12-23T14:55Z","status":"ok","lines":116,"tries":1},
+ "2027_20261222_TOR_WAS": {"at":"2026-12-23T14:55Z","status":"ok","lines":92,"tries":1}
 }

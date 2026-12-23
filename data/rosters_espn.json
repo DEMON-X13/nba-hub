@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "teams": {
   "ATL": [
    {
@@ -796,7 +796,7 @@
     "name": "Sergio de Larrea",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5041939",
@@ -852,7 +852,7 @@
     "name": "Naji Marshall",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3138160",
@@ -1017,7 +1017,7 @@
     "name": "John Collins",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4432166",
@@ -1145,7 +1145,7 @@
     "name": "Charles Bassey",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "6430",
@@ -1229,7 +1229,7 @@
     "name": "Gary Payton II",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4709138",
@@ -1401,7 +1401,7 @@
     "name": "Johnny Furphy",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4396993",
@@ -1513,7 +1513,7 @@
     "name": "Ivica Zubac",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    }
   ],
   "LAC": [
@@ -1543,7 +1543,7 @@
     "name": "Darius Garland",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3064290",
@@ -1634,7 +1634,7 @@
     "name": "Keaton Wagler",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    }
   ],
   "LAL": [
@@ -3165,7 +3165,7 @@
     "name": "Leaky Black",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4433174",
@@ -3228,7 +3228,7 @@
     "name": "Daeqwon Plowden",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4898371",
@@ -3242,7 +3242,7 @@
     "name": "Domantas Sabonis",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5106058",
@@ -3773,35 +3773,35 @@
   ]
  },
  "asOf": {
-  "ATL": "2026-12-22",
-  "BOS": "2026-12-22",
-  "BKN": "2026-12-22",
-  "CHA": "2026-12-22",
-  "CHI": "2026-12-22",
-  "CLE": "2026-12-22",
-  "DAL": "2026-12-22",
-  "DEN": "2026-12-22",
-  "DET": "2026-12-22",
-  "GSW": "2026-12-22",
-  "HOU": "2026-12-22",
-  "IND": "2026-12-22",
-  "LAC": "2026-12-22",
-  "LAL": "2026-12-22",
-  "MEM": "2026-12-22",
-  "MIA": "2026-12-22",
-  "MIL": "2026-12-22",
-  "MIN": "2026-12-22",
-  "NOP": "2026-12-22",
-  "NYK": "2026-12-22",
-  "OKC": "2026-12-22",
-  "ORL": "2026-12-22",
-  "PHI": "2026-12-22",
-  "PHX": "2026-12-22",
-  "POR": "2026-12-22",
-  "SAC": "2026-12-22",
-  "SAS": "2026-12-22",
-  "TOR": "2026-12-22",
-  "UTA": "2026-12-22",
-  "WAS": "2026-12-22"
+  "ATL": "2026-12-23",
+  "BOS": "2026-12-23",
+  "BKN": "2026-12-23",
+  "CHA": "2026-12-23",
+  "CHI": "2026-12-23",
+  "CLE": "2026-12-23",
+  "DAL": "2026-12-23",
+  "DEN": "2026-12-23",
+  "DET": "2026-12-23",
+  "GSW": "2026-12-23",
+  "HOU": "2026-12-23",
+  "IND": "2026-12-23",
+  "LAC": "2026-12-23",
+  "LAL": "2026-12-23",
+  "MEM": "2026-12-23",
+  "MIA": "2026-12-23",
+  "MIL": "2026-12-23",
+  "MIN": "2026-12-23",
+  "NOP": "2026-12-23",
+  "NYK": "2026-12-23",
+  "OKC": "2026-12-23",
+  "ORL": "2026-12-23",
+  "PHI": "2026-12-23",
+  "PHX": "2026-12-23",
+  "POR": "2026-12-23",
+  "SAC": "2026-12-23",
+  "SAS": "2026-12-23",
+  "TOR": "2026-12-23",
+  "UTA": "2026-12-23",
+  "WAS": "2026-12-23"
  }
 }

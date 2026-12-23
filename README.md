@@ -3123,6 +3123,44 @@ the model's. The card lays the legs out in the builder's order and prices them b
 `parlayProb`, `parlayFair`), on the Bet amount; the chance is the level's own where it says so. A page drawn before a game
 tipped off is drawn again rather than finishing a parlay nobody saw. `pcOpen` and `pcClose` are kept as names for the builder's card.
 
+### Pull from DraftKings
+
+The owner's call of 23 December 2026: "why when doing nba parlay builder i don't have a button to pull from draft kings to
+make a link to open like nfl?" ESPN's feed carries no betslip id for a player's line, so Open in DraftKings put only game
+lines on the slip. On the site owner's own devices the card now has **Pull from DraftKings** before Open in DraftKings, as
+the NFL Hub's card does: it buys that one parlay's player markets from The Odds API, with his credits, for DraftKings' own
+betslip ids and prices. Nothing is pulled on load, on a timer or by any job, and a visitor's card has no button and asks
+nothing.
+
+- **Whose device.** The key is the one the NFL Hub's admin link keeps in the browser (`nflhub_admin_v1`, which the two
+  hubs share on `demon-x13.github.io`): opening the NFL Hub's admin link once makes that browser the owner's here too. The
+  NBA page only reads the record, never writes it; one The Odds API refused (`ok: false`) or a key not 16 to 64 letters
+  and digits is no key. `window.NBA_ADMIN` in `app/nba_hub.html` is the one code that holds or sends the key, and only to
+  The Odds API's NBA events and an event's odds (`no-store`, no referrer, 15 seconds); the card asks through it, so it
+  still neither fetches nor stores (`build.js`).
+- **What it asks.** Each player leg still to tip off asks its stat's market (`player_points`, `player_rebounds`,
+  `player_assists`, `player_threes`, `player_steals`, `player_blocks`, the combos, `player_double_double`,
+  `player_triple_double`), a milestone k+ the stat's `_alternate` ladder (DraftKings' Over k-0.5). The button says what it
+  may cost, "Pull from DraftKings · up to 3 credits" (one a game and market; a market DraftKings has not posted costs
+  nothing). A press makes one free look-up of the NBA's events (a game matched by its two clubs within 36 hours of its
+  tip-off), then asks in the card, "Pull now: up to 3 credits of your 212 left.", with Pull and Cancel (Cancel or Escape
+  spends nothing). Pull is one call a game (`bookmakers=draftkings`, `oddsFormat=american`, `includeSids`), never tried
+  again by itself; a game and market pulled under 5 minutes ago is not asked again.
+- **What it does.** What it read is kept in the card's memory for the page load, never stored. A player's leg goes on the
+  slip at DraftKings' sid: his main line at its own number, else DraftKings' nearest number on the same side, converted
+  and said ("goes on as Under 18.5 points"); a milestone at the ladder's Over k-0.5; a double- or triple-double's Yes. His
+  name is matched plainly (accents, dots and Jr. or II out), else by the one player of the market with his surname and
+  first initial. A leg DraftKings had nothing for says why. Where DraftKings' pulled price is not the card's, the note says
+  so ("leg 1 is −120 there (this card says −115)"): the card's price stays the builder's, and DraftKings' slip pays its
+  own. The status line says what was spent and what is left, from The Odds API's headers; a refused key, no credits, a busy
+  API or no answer is said in a few words.
+
+The parlay card smoke holds it on a stubbed Odds API: a visitor's card with no button and no request; the owner's button,
+its cost, the free look-up, the question, Cancel spending nothing, one call a game with exactly its markets, the sids in
+the card's order (a name with Jr., a milestone, a line at another number), the price note, the spend and the balance, no
+call again within 5 minutes, a card opened again keeping the pull, nothing stored, the key in no request but The Odds
+API's and nowhere on the page, a refused key, and a refused record or a bad key showing no button.
+
 ### The checks
 
 `SMOKE_ONLY=card node tools/smoke.js` (`tools/smoke_card.js`), blocking, boots the page on made-up games tomorrow and the

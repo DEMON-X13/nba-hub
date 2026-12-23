@@ -2814,12 +2814,12 @@
    "spread": 13.4
   },
   "2027_20261223_OKC_NOP": {
-   "pHome": 0.4862,
-   "spread": 0.4
+   "pHome": 0.5425,
+   "spread": -1.3
   },
   "2027_20261223_POR_BOS": {
-   "pHome": 0.779,
-   "spread": -9.6
+   "pHome": 0.808,
+   "spread": -11
   },
   "2027_20261223_SAS_BKN": {
    "pHome": 0.171,
@@ -3725,5 +3725,5 @@
  "status": {
   "ok": true
  },
- "generated": "2026-12-23T17:55Z"
+ "generated": "2026-12-23T19:52Z"
 }

@@ -240,8 +240,8 @@
     "pos": "C",
     "status": "Out",
     "detail": "Hamstring",
-    "date": "2026-12-21",
-    "returns": "2026-12-23"
+    "date": "2026-12-23",
+    "returns": "2026-12-26"
    },
    {
     "id": "4432166",
@@ -357,6 +357,15 @@
    }
   ],
   "IND": [
+   {
+    "id": "3133603",
+    "name": "Kelly Oubre Jr.",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Illness",
+    "date": "2026-12-23",
+    "returns": "2026-12-23"
+   },
    {
     "id": "2530530",
     "name": "T.J. McConnell",
@@ -477,7 +486,7 @@
     "pos": "F",
     "status": "Day-To-Day",
     "detail": "Neck Soreness",
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "returns": "2026-12-23"
    },
    {
@@ -551,8 +560,8 @@
     "pos": "G",
     "status": "Out",
     "detail": "Back Spasms",
-    "date": "2026-12-22",
-    "returns": "2026-12-23"
+    "date": "2026-12-23",
+    "returns": "2026-12-27"
    },
    {
     "id": "2991043",
@@ -635,7 +644,7 @@
     "status": "Out",
     "detail": "Knee Sprain",
     "date": "2026-12-16",
-    "returns": "2026-12-25"
+    "returns": "2026-12-27"
    }
   ],
   "NOP": [
@@ -654,7 +663,7 @@
     "pos": "F",
     "status": "Out",
     "detail": "Achilles Soreness",
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "returns": "2026-12-26"
    },
    {
@@ -719,10 +728,10 @@
     "id": "4432823",
     "name": "Jaylin Williams",
     "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Back Spasms",
+    "status": "Out",
+    "detail": "Illness",
     "date": "2026-12-23",
-    "returns": "2026-12-23"
+    "returns": "2026-12-25"
    },
    {
     "id": "2991350",
@@ -730,8 +739,8 @@
     "pos": "G",
     "status": "Out",
     "detail": "Ankle Sprain",
-    "date": "2026-12-21",
-    "returns": "2026-12-23"
+    "date": "2026-12-23",
+    "returns": "2026-12-25"
    },
    {
     "id": "4900671",
@@ -931,20 +940,20 @@
   ],
   "POR": [
    {
+    "id": "4279888",
+    "name": "Ja Morant",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Nose Bruise",
+    "date": "2026-12-23",
+    "returns": "2026-12-26"
+   },
+   {
     "id": "4066211",
     "name": "Robert Williams III",
     "pos": "C",
     "status": "Day-To-Day",
     "detail": "Knee",
-    "date": "2026-12-22",
-    "returns": "2026-12-23"
-   },
-   {
-    "id": "4279888",
-    "name": "Ja Morant",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Nose Bruise",
     "date": "2026-12-22",
     "returns": "2026-12-23"
    },
@@ -1062,6 +1071,15 @@
    }
   ],
   "TOR": [
+   {
+    "id": "4431893",
+    "name": "Jamison Battle",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Ankle",
+    "date": "2026-12-23",
+    "returns": "2026-12-23"
+   },
    {
     "id": "3134908",
     "name": "Jakob Poeltl",

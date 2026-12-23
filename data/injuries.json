@@ -66,15 +66,6 @@
     "detail": "Teeth Surgery",
     "date": "2026-12-23",
     "returns": "2026-12-25"
-   },
-   {
-    "id": "4397424",
-    "name": "Neemias Queta",
-    "pos": "C",
-    "status": "Day-To-Day",
-    "detail": "Knee Bruise",
-    "date": "2026-12-22",
-    "returns": "2026-12-23"
    }
   ],
   "BKN": [
@@ -113,10 +104,19 @@
     "id": "4431687",
     "name": "Patrick Williams",
     "pos": "F",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Hamstring Soreness",
     "date": "2026-12-23",
-    "returns": "2026-12-23"
+    "returns": "2026-12-26"
+   },
+   {
+    "id": "5242496",
+    "name": "Noa Essengue",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Hip Bruise",
+    "date": "2026-12-23",
+    "returns": "2026-12-26"
    },
    {
     "id": "5095151",
@@ -126,15 +126,6 @@
     "detail": "Hand",
     "date": "2026-12-23",
     "returns": "2026-12-26"
-   },
-   {
-    "id": "5242496",
-    "name": "Noa Essengue",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Hip Bruise",
-    "date": "2026-12-23",
-    "returns": "2026-12-23"
    },
    {
     "id": "4397189",
@@ -157,15 +148,6 @@
     "returns": "2026-12-31"
    },
    {
-    "id": "4576087",
-    "name": "Peyton Watson",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Back Soreness",
-    "date": "2026-12-22",
-    "returns": "2026-12-23"
-   },
-   {
     "id": "5106268",
     "name": "Nae'Qwan Tomlin",
     "pos": "F",
@@ -177,13 +159,13 @@
   ],
   "DAL": [
    {
-    "id": "4278594",
-    "name": "Naji Marshall",
+    "id": "5106040",
+    "name": "Tobi Lawal",
     "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Shoulder",
+    "status": "Out",
+    "detail": "Ankle",
     "date": "2026-12-23",
-    "returns": "2026-12-23"
+    "returns": "2026-12-26"
    },
    {
     "id": "5148538",
@@ -191,7 +173,7 @@
     "pos": "F",
     "status": "Out",
     "detail": "Heel Inflammation",
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "returns": "2026-12-23"
    },
    {
@@ -200,8 +182,17 @@
     "pos": "G",
     "status": "Out",
     "detail": "Knee Sprain",
-    "date": "2026-12-22",
-    "returns": "2026-12-26"
+    "date": "2026-12-23",
+    "returns": "2026-12-29"
+   },
+   {
+    "id": "4278594",
+    "name": "Naji Marshall",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Shoulder",
+    "date": "2026-12-23",
+    "returns": "2026-12-23"
    },
    {
     "id": "6442",
@@ -219,7 +210,7 @@
     "status": "Out",
     "detail": "Foot Surgery",
     "date": "2026-12-21",
-    "returns": "2026-12-26"
+    "returns": "2026-12-29"
    },
    {
     "id": "4278078",
@@ -228,7 +219,7 @@
     "status": "Out",
     "detail": "Finger Sprain",
     "date": "2026-12-16",
-    "returns": "2026-12-26"
+    "returns": "2026-12-29"
    }
   ],
   "DEN": [
@@ -337,24 +328,6 @@
    }
   ],
   "HOU": [
-   {
-    "id": "2990992",
-    "name": "Marcus Smart",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Back",
-    "date": "2026-12-22",
-    "returns": "2026-12-23"
-   },
-   {
-    "id": "4433192",
-    "name": "Tari Eason",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Toe",
-    "date": "2026-12-22",
-    "returns": "2026-12-23"
-   },
    {
     "id": "4432639",
     "name": "Jabari Smith Jr.",
@@ -705,15 +678,6 @@
     "returns": "2026-12-25"
    },
    {
-    "id": "3934672",
-    "name": "Jalen Brunson",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Wrist Soreness",
-    "date": "2026-12-22",
-    "returns": "2026-12-23"
-   },
-   {
     "id": "5289900",
     "name": "Mohamed Diawara",
     "pos": "F",
@@ -864,15 +828,6 @@
   ],
   "PHI": [
    {
-    "id": "5099752",
-    "name": "Rayan Rupert",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Personal",
-    "date": "2026-12-23",
-    "returns": "2026-12-23"
-   },
-   {
     "id": "1966",
     "name": "LeBron James",
     "pos": "F",
@@ -958,15 +913,6 @@
     "returns": "2026-12-26"
    },
    {
-    "id": "4066211",
-    "name": "Robert Williams III",
-    "pos": "C",
-    "status": "Day-To-Day",
-    "detail": "Knee",
-    "date": "2026-12-22",
-    "returns": "2026-12-23"
-   },
-   {
     "id": "6606",
     "name": "Damian Lillard",
     "pos": "G",
@@ -999,19 +945,10 @@
     "id": "4395650",
     "name": "Leaky Black",
     "pos": "F",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Ankle Soreness",
     "date": "2026-12-23",
-    "returns": "2026-12-23"
-   },
-   {
-    "id": "3155942",
-    "name": "Domantas Sabonis",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Thigh Soreness",
-    "date": "2026-12-23",
-    "returns": "2026-12-23"
+    "returns": "2026-12-27"
    },
    {
     "id": "4594327",
@@ -1021,15 +958,6 @@
     "detail": "Ankle",
     "date": "2026-12-23",
     "returns": "2026-12-27"
-   },
-   {
-    "id": "4279318",
-    "name": "Daeqwon Plowden",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Shoulder Soreness",
-    "date": "2026-12-23",
-    "returns": "2026-12-23"
    },
    {
     "id": "3907387",
@@ -1081,20 +1009,20 @@
   ],
   "TOR": [
    {
+    "id": "3134908",
+    "name": "Jakob Poeltl",
+    "pos": "C",
+    "status": "Out",
+    "detail": "Oblique Strain",
+    "date": "2026-12-23",
+    "returns": "2026-12-26"
+   },
+   {
     "id": "4431893",
     "name": "Jamison Battle",
     "pos": "F",
     "status": "Day-To-Day",
     "detail": "Ankle",
-    "date": "2026-12-23",
-    "returns": "2026-12-23"
-   },
-   {
-    "id": "3134908",
-    "name": "Jakob Poeltl",
-    "pos": "C",
-    "status": "Day-To-Day",
-    "detail": "Oblique Strain",
     "date": "2026-12-23",
     "returns": "2026-12-23"
    },
@@ -1151,10 +1079,10 @@
     "id": "6583",
     "name": "Anthony Davis",
     "pos": "F",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Back Soreness",
     "date": "2026-12-23",
-    "returns": "2026-12-23"
+    "returns": "2026-12-26"
    },
    {
     "id": "4997537",

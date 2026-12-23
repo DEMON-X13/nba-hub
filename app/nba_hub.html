@@ -546,6 +546,28 @@ function normMine(v) {
     sp: v.sp && typeof v.sp === 'object' && !Array.isArray(v.sp) ? v.sp : null, stake,
     bookPrice: typeof v.bookPrice === 'number' && Number.isFinite(v.bookPrice) && v.bookPrice !== 0 ? v.bookPrice : null };
 }
+/* Pull from DraftKings' key (README "Pull from DraftKings"): the site owner's Odds API key, as the NFL Hub's admin link
+   keeps it in this browser (nflhub_admin_v1: the two hubs share demon-x13.github.io's storage). Read only, never written;
+   a record The Odds API refused (ok false), or a key not of its shape, is no key. The one code on this page that holds
+   the key or sends it, and only to The Odds API's NBA events and an event's odds; the parlay card asks through it */
+window.NBA_ADMIN = (function () {
+  const REC = 'nflhub_admin_v1', BASE = 'https://api.the-odds-api.com/v4/';
+  const rec = () => { try { const r = JSON.parse(localStorage.getItem(REC) || 'null'); return r && typeof r.k === 'string' && /^[A-Za-z0-9]{16,64}$/.test(r.k) && r.ok !== false ? r : null; } catch (e) { return null; } };
+  async function odds(p, params, ms) {
+    const r = rec(); if (!r) return { status: 0, ok: false, code: 'NO_KEY' };
+    if (!/^sports\/basketball_nba\/events(\/[0-9a-f]{32}\/odds)?$/.test(String(p))) return { status: 0, ok: false, code: 'BAD_PATH' };
+    const q = new URLSearchParams(); for (const [k, v] of Object.entries(params || {})) if (k !== 'apiKey') q.set(k, String(v)); q.set('apiKey', r.k);
+    const ac = typeof AbortController === 'function' ? new AbortController() : null, t = setTimeout(() => { if (ac) ac.abort(); }, ms || 15000);
+    try {
+      const res = await fetch(BASE + p + '?' + q, { cache: 'no-store', referrerPolicy: 'no-referrer', signal: ac ? ac.signal : undefined });
+      let json = null; try { json = await res.json(); } catch (e) {}
+      const hd = k => { try { const v = res.headers && res.headers.get(k); return v == null || v === '' || !isFinite(+v) ? null : +v; } catch (e) { return null; } };
+      return { status: res.status, ok: !!res.ok, json, code: json && typeof json.error_code === 'string' ? json.error_code : null, left: hd('x-requests-remaining'), used: hd('x-requests-used'), last: hd('x-requests-last') };
+    } catch (e) { return { status: 0, ok: false, code: e && e.name === 'AbortError' ? 'TIMEOUT' : 'NETWORK' }; }
+    finally { clearTimeout(t); }
+  }
+  return { on: () => !!rec(), odds };
+})();
 function loadMine() { try { M = normMine(JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { M = normMine({}); } }
 function saveMine() { try { localStorage.setItem(KEY, JSON.stringify(M)); } catch (e) {} }
 let toastT; function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on'), 1600); }

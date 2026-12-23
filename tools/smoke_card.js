@@ -59,10 +59,12 @@ module.exports = async function parlayCard({ check, pageFile, ROOT }) {
           if (/espn\.com/.test(url)) return { ok: false, status: 404, json: async () => ({}) };
           if (/lines\.json/.test(url)) return o.lines ? { ok: true, status: 200, json: async () => clone(o.lines) } : { ok: false, status: 404, json: async () => ({}) };
           if (/state\.json/.test(url)) return { ok: true, status: 200, json: async () => clone(st) };
+          if (/api\.the-odds-api\.com/.test(url) && o.odds) return o.odds(url, opt);
           return { ok: false, status: 404, json: async () => ({}), text: async () => '' }; };
         w.scrollTo = () => {}; w.confirm = () => true;
         if (!w.CSS) w.CSS = { escape: v => String(v).replace(/[^\w-]/g, c => '\\' + c) };
         if (o.mine) w.localStorage.setItem('nba_hub_2027', JSON.stringify(o.mine));
+        if (o.admin) w.localStorage.setItem('nflhub_admin_v1', JSON.stringify(o.admin));
         w.localStorage.setItem('nba_hub_2027:tab', 'parlay');
         w.addEventListener('error', e => errors.push(e.message));
       } });
@@ -537,4 +539,101 @@ module.exports = async function parlayCard({ check, pageFile, ROOT }) {
     check(wrapped >= 3, `the FAIL's words wrap the model's line onto a row of its own on ${wrapped} of the ${cases.length} parlays (the cases bite)`);
     check(q6.errors.length === 0, 'no script errors: ' + q6.errors.join(' | '));
   }
+  /* ---------- Pull from DraftKings (README "Pull from DraftKings") ----------
+     On the site owner's device (the NFL Hub's admin record in this browser, nflhub_admin_v1) the card buys the parlay's
+     player markets from The Odds API, stubbed here: a visitor's card has no button and asks nothing; the owner's says what
+     it may cost, looks the games up for free, asks, spends nothing on Cancel, then one call a game with exactly its
+     markets; DraftKings' sids go on the slip in the card's order (his main line at its own number, a milestone on the
+     ladder's Over k-0.5, a line DraftKings has at another number converted and said, a name with a suffix placed), a price
+     not the card's said, the spend and the balance the headers', nothing stored and the key in no request but The Odds
+     API's and nowhere on the page; then the errors */
+  {
+    const KEYX = 'abcdef0123456789ABCDEF0123456789';
+    const ADMIN = { k: KEYX, at: at(now - H), ok: true, checked: at(now - H), left: 212 };
+    const L_MI = { ...base(G1), kind: 'prop', pid: '9100002', name: 'Bo Wing', team: 'DET', at: RD, stat: 'reb', mk: 'mile', k: 8, side: 'yes', odds: 100, other: null };
+    const L_P4 = { ...base(G4), kind: 'prop', pid: '9100004', name: 'Dee Forward', team: 'CHI', at: RD3, stat: 'pts', mk: 'main', line: 17.5, side: 'under', odds: -110, other: -110 };
+    const E1 = 'a'.repeat(32), E4 = 'b'.repeat(32);
+    const EVENTS = [{ id: E1, home_team: 'Detroit Pistons', away_team: 'Boston Celtics', commence_time: G1.tip }, { id: E4, home_team: 'Toronto Raptors', away_team: 'Chicago Bulls', commence_time: G4.tip },
+      { id: 'c'.repeat(32), home_team: 'Golden State Warriors', away_team: 'Los Angeles Lakers', commence_time: G2.tip }];
+    const mk = (key, outcomes) => ({ key, outcomes });
+    const ODDS = { [E1]: [mk('player_points', [{ name: 'Over', description: 'Ace Guard Jr.', point: 24.5, price: -120, sid: 'DKS_AG_O245' }, { name: 'Under', description: 'Ace Guard Jr.', point: 24.5, price: 100, sid: 'DKS_AG_U245' }]),
+      mk('player_rebounds_alternate', [{ name: 'Over', description: 'Bo Wing', point: 6.5, price: -200, sid: 'DKS_BW_7' }, { name: 'Over', description: 'Bo Wing', point: 7.5, price: 105, sid: 'DKS_BW_8' }])],
+      [E4]: [mk('player_points', [{ name: 'Over', description: 'Dee Forward', point: 18.5, price: -110, sid: 'DKS_DF_O185' }, { name: 'Under', description: 'Dee Forward', point: 18.5, price: -110, sid: 'DKS_DF_U185' }])] };
+    const hdr = o => ({ get: k => o[k.toLowerCase()] == null ? null : String(o[k.toLowerCase()]) });
+    let left = 212, mode = 'ok';
+    const oddsStub = url => { const u = new URL(url);
+      if (mode === '401') return { ok: false, status: 401, headers: hdr({}), json: async () => ({ message: 'bad', error_code: 'INVALID_KEY' }) };
+      if (/\/events$/.test(u.pathname)) return { ok: true, status: 200, headers: hdr({ 'x-requests-remaining': left, 'x-requests-last': 0 }), json: async () => clone(EVENTS) };
+      const eid = u.pathname.split('/')[5], ms = u.searchParams.get('markets').split(','), last = ms.filter(x => (ODDS[eid] || []).some(m => m.key === x)).length; left -= last;
+      return { ok: true, status: 200, headers: hdr({ 'x-requests-remaining': left, 'x-requests-last': last }), json: async () => ({ id: eid, bookmakers: [{ key: 'draftkings', markets: clone((ODDS[eid] || []).filter(m => ms.includes(m.key))) }] }) }; };
+    const odds = q => q.requests.filter(r => /the-odds-api/.test(r.url));
+
+    /* a visitor: no button, nothing asked */
+    const v = load(ST(), { lines: LINES, mine: MINE([L_PL, L_ML]), odds: oddsStub }); await sleep(400);
+    v.d.getElementById('pFinish').click(); await sleep(30);
+    const vm = v.w.PARLAY_CARD.current();
+    check(!v.d.querySelector('[data-pc-pull]') && v.d.getElementById('pcPullAsk').hidden && !odds(v).length && vm.dk.miss.some(x => x.why === 'DraftKings’ player lines carry no betslip id in ESPN’s feed'),
+      'a visitor\'s card has no Pull from DraftKings, asks The Odds API nothing, and its player leg says ESPN\'s feed carries no betslip id');
+    v.w.PARLAY_CARD.close();
+
+    /* the owner */
+    const q = load(ST(), { lines: LINES, mine: MINE([L_PL, L_ML, L_MI, L_P4]), odds: oddsStub, admin: ADMIN }); await sleep(400);
+    const before = stored(q.w);
+    q.d.getElementById('pFinish').click(); await sleep(30);
+    const pb = () => q.d.querySelector('[data-pc-pull]'), ask = q.d.getElementById('pcPullAsk'), msg = () => txt(q.d.getElementById('pcMsg'));
+    check(!!pb() && txt(pb()) === 'Pull from DraftKings · up to 3 credits' && pb().getAttribute('aria-disabled') === 'false' && pb().nextElementSibling === null && pb().parentElement.nextElementSibling === q.d.getElementById('pcDk') && !odds(q).length,
+      `the owner's card has Pull from DraftKings before Open in DraftKings, up to 3 credits (two markets of one game, one of another), nothing asked yet ("${pb() && txt(pb())}")`);
+    const m0 = q.w.PARLAY_CARD.current();
+    check(m0.dk.miss.filter(x => /\(Pull from DraftKings puts it on the slip\)$/.test(x.why)).length === 3, 'each player leg says Pull from DraftKings puts it on the slip');
+    pb().click(); await sleep(30);
+    const ev = odds(q);
+    check(ev.length === 1 && /^https:\/\/api\.the-odds-api\.com\/v4\/sports\/basketball_nba\/events\?/.test(ev[0].url) && new URL(ev[0].url).searchParams.get('apiKey') === KEYX && ev[0].opt.cache === 'no-store' && ev[0].opt.referrerPolicy === 'no-referrer',
+      `a press makes one free look-up of the NBA's events, no-store and with no referrer (${ev[0] && ev[0].url.replace(KEYX, 'KEY')})`);
+    check(!ask.hidden && txt(ask.querySelector('p')) === 'Pull now: up to 3 credits of your 212 left.' && q.d.activeElement === ask.querySelector('[data-pc-pullgo]'),
+      `the card asks before spending, the focus on Pull ("${txt(ask)}")`);
+    ask.querySelector('[data-pc-pullno]').click(); await sleep(10);
+    check(ask.hidden && odds(q).length === 1 && msg() === 'Nothing pulled (no credit spent).' && q.d.activeElement === pb(), 'Cancel spends nothing and puts the focus back on the button');
+    pb().click(); await sleep(30); ask.querySelector('[data-pc-pullgo]').click(); await sleep(60);
+    const paid = odds(q).slice(2), P = paid.map(r => new URL(r.url));
+    check(paid.length === 2 && P.every(u => u.searchParams.get('bookmakers') === 'draftkings' && u.searchParams.get('oddsFormat') === 'american' && u.searchParams.get('includeSids') === 'true' && u.searchParams.get('apiKey') === KEYX)
+      && P[0].pathname === `/v4/sports/basketball_nba/events/${E1}/odds` && P[0].searchParams.get('markets') === 'player_points,player_rebounds_alternate' && P[1].pathname === `/v4/sports/basketball_nba/events/${E4}/odds` && P[1].searchParams.get('markets') === 'player_points',
+      `the pull is one call a game, DraftKings' alone, with exactly its legs' markets (${P.map(u => u.pathname.split('/')[5].slice(0, 2) + ' ' + u.searchParams.get('markets')).join('; ')})`);
+    const m1 = q.w.PARLAY_CARD.current(), ord = q.w.pbQuote().legs, idOf = l => l.kind === 'ml' ? 'SMOKE#ML_DET' : l.pid === '9100001' ? 'DKS_AG_O245' : l.pid === '9100002' ? 'DKS_BW_8' : 'DKS_DF_U185';
+    const dkA = q.d.getElementById('pcDk'), URLP = DKU(ord.map(idOf));
+    check(dkA.getAttribute('href') === URLP && txt(dkA) === 'Open in DraftKings' && !m1.dk.miss.length,
+      `Open in DraftKings now opens every leg, the pulled sids in the card's order (a name with Jr. placed, the 8+ on the ladder's Over 7.5) (${dkA.getAttribute('href')})`);
+    const nP4 = ord.findIndex(l => l.pid === '9100004') + 1, nPL = ord.findIndex(l => l.pid === '9100001') + 1, note = q.d.getElementById('pcDkNote');
+    check(txt(note.querySelector(`[data-pc-dkswap="${nP4}"]`)) === `${nP4}. Dee Forward, Under 17.5 points: goes on as Under 18.5 points`,
+      'a line DraftKings has at another number goes on at DraftKings\' number, and says so');
+    check(txt(note.querySelector('[data-pc-pulled]')).includes(`leg ${nPL} is −120 there (this card says −115)`) && txt(note.querySelector('[data-pc-pulled]')).endsWith(', and DraftKings’ slip pays its own price.') && /^Player legs pulled from DraftKings /.test(txt(note.querySelector('[data-pc-pulled]'))),
+      `a pulled price that is not the card's is said ("${txt(note.querySelector('[data-pc-pulled]'))}")`);
+    check(/^Pulled DraftKings’ prices at .+ ET: 3 credits spent, 209 left\.$/.test(msg()) && txt(pb()) === 'Pulled just now' && pb().getAttribute('aria-disabled') === 'true' && q.d.activeElement === pb(),
+      `the status says what it spent and what is left, the button "Pulled just now", the focus kept on it ("${msg()}")`);
+    const lt = q.w.PARLAY_CARD.linkText(m1);
+    check(lt.text.split('\n').includes(URLP), 'Share link sends the pulled betslip link');
+    pb().click(); await sleep(20);
+    check(odds(q).length === 4, 'pressing again within 5 minutes asks nothing');
+    q.w.PARLAY_CARD.close(); q.d.getElementById('pFinish').click(); await sleep(30);
+    check(q.d.getElementById('pcDk').getAttribute('href') === URLP && txt(pb()) === 'Pulled just now', 'a card opened again in this page load keeps what was pulled');
+    check(stored(q.w) === before && !q.d.documentElement.outerHTML.includes(KEYX) && q.requests.filter(r => r.url.includes(KEYX)).every(r => /^https:\/\/api\.the-odds-api\.com\//.test(r.url)),
+      'nothing stored, the key nowhere on the page and in no request but The Odds API\'s');
+    check(q.errors.length === 0, 'no script errors: ' + q.errors.join(' | '));
+    q.w.PARLAY_CARD.close();
+
+    /* a refused key: said, nothing kept */
+    mode = '401';
+    const r = load(ST(), { lines: LINES, mine: MINE([L_PL]), odds: oddsStub, admin: ADMIN }); await sleep(400);
+    r.d.getElementById('pFinish').click(); await sleep(30);
+    r.d.querySelector('[data-pc-pull]').click(); await sleep(30);
+    check(txt(r.d.getElementById('pcMsg')) === 'The Odds API did not accept your key: open your NFL Hub admin link again.' && r.d.getElementById('pcPullAsk').hidden && odds(r).length === 1,
+      'a key The Odds API refuses is said, with no question and no paid call');
+    /* a record the NFL Hub marked refused, or a key not of its shape, is no key */
+    const z = load(ST(), { lines: LINES, mine: MINE([L_PL]), odds: oddsStub, admin: { ...ADMIN, ok: false } }); await sleep(400);
+    z.d.getElementById('pFinish').click(); await sleep(30);
+    const z2 = load(ST(), { lines: LINES, mine: MINE([L_PL]), odds: oddsStub, admin: { ...ADMIN, k: 'short' } }); await sleep(400);
+    z2.d.getElementById('pFinish').click(); await sleep(30);
+    check(!z.d.querySelector('[data-pc-pull]') && !z2.d.querySelector('[data-pc-pull]'), 'a record marked refused, or a key not of its shape, shows no Pull');
+    check(r.errors.length === 0 && z.errors.length === 0, 'no script errors');
+  }
+
 };

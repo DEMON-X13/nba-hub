@@ -1216,6 +1216,12 @@ foot();
 .pc-dk a[data-pc-dkleg]:hover{border-color:var(--ink-2)}
 .pc-msg{min-height:1.4em;font-size:12.5px;color:var(--ink-2);margin:8px 0 0}
 .pc-note{font-size:12px;color:var(--ink-2);margin:2px 0 0;line-height:1.5}
+/* Pull from DraftKings (the site owner's devices alone): its place before Open in DraftKings, and its question */
+.pc-pullslot{display:contents}
+#pcSheet .pc-actions [data-pc-pull][aria-disabled="true"]:not([aria-busy="true"]){cursor:not-allowed;opacity:.75}
+.pc-pullask{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 0;padding:10px 12px;border:1px solid var(--line-2);border-radius:10px;font-size:13px;line-height:1.45;color:var(--ink)}
+.pc-pullask p{margin:0;flex:1 1 100%}
+.pc-pullask .btn{min-height:44px}
 @media(max-width:620px){.pc-sheet{padding:12px 12px 22px}}
 @media(max-width:430px){
   .pc-head{padding:14px 15px 13px} .pc-legs{padding:2px 15px} .pc-money{padding:6px 15px 0;gap:6px} .pc-chance{padding:11px 15px 0} .pc-foot{padding:10px 15px 12px}
@@ -1227,12 +1233,14 @@ foot();
   <div class="pc-top"><h2 id="pcTitle">Your parlay card</h2><span class="pc-grow"></span><button type="button" class="btn ghost" id="pcClose">Close</button></div>
   <div id="pcView"></div>
   <div class="pc-actions">
+    <span class="pc-pullslot" id="pcPullSlot"></span>
     <a class="btn pc-dkbtn" id="pcDk" href="https://sportsbook.draftkings.com/leagues/basketball/nba" target="_blank" rel="noopener" hidden>Open in DraftKings</a>
     <button type="button" class="btn" id="pcLink" title="Send this parlay and its DraftKings link to someone">Share link</button>
     <button type="button" class="btn hot" id="pcDownload">Download image</button>
     <button type="button" class="btn" id="pcShare" hidden>Share or save to Photos</button>
     <button type="button" class="btn ghost" id="pcAgain" title="Clear the Parlay Builder and start a new parlay">Start over</button>
   </div>
+  <div class="pc-pullask" id="pcPullAsk" role="group" aria-label="Pull from DraftKings" hidden></div>
   <div class="pc-dk" id="pcDkNote"></div>
   <p class="pc-msg" id="pcMsg" role="status" aria-live="polite"></p>
   <p class="pc-note">Yours alone: this card is not saved anywhere, on this site or in X&#8217;s parlays. Change the builder and finish again for a new one.</p>
@@ -1309,7 +1317,8 @@ window.PARLAY_CARD = (function () {
      has no number: the newer id for that team, or nothing */
   function dkLeg(l) {
     if (tipped(l)) return { why: 'its game has tipped off', brief: 'its game has tipped off' };
-    if (l.kind === 'prop') return Object.assign({}, PLAYER_WHY);
+    if (l.kind === 'prop') { const P = pullFor(l); if (P) return P;
+      return admin() && mktOf(l) ? { why: PLAYER_WHY.why + ' (Pull from DraftKings puts it on the slip)', brief: PLAYER_WHY.brief } : Object.assign({}, PLAYER_WHY); }
     const G = lines(l.id), s = l.kind === 'total' ? (l.side === 'under' ? 'under' : 'over') : (l.side === l.home ? 'home' : 'away');
     const ownP = l.kind === 'ml' ? null : +l.line, own = l.dk ? { id: String(l.dk), at: dt(l.at), p: ownP } : null;
     let cur = null;
@@ -1329,7 +1338,7 @@ window.PARLAY_CARD = (function () {
      game's own page where every leg is in one game to come */
   function dkPlan(legs) {
     legs = legs || [];
-    const each = legs.map((l, i) => Object.assign({ n: i + 1, who: (l.card && l.card.who) || l.name || '', what: (l.card && l.card.what) || l.label || '' }, dkLeg(l)));
+    const each = legs.map((l, i) => Object.assign({ n: i + 1, who: (l.card && l.card.who) || l.name || '', what: (l.card && l.card.what) || l.label || '', price: l.price != null ? l.price : l.odds }, dkLeg(l)));
     const ok = each.filter(x => x.id), miss = each.filter(x => !x.id);
     let event = null;
     if (legs.length && legs.every(l => l.id === legs[0].id) && !tipped(legs[0])) { const G = lines(legs[0].id); if (G && G.event) event = DKS + 'event/' + encodeURIComponent(G.event); }
@@ -1349,7 +1358,7 @@ window.PARLAY_CARD = (function () {
       fair: fair && fair.p != null && isFinite(fair.p) ? pct(fair.p) : null, fairEst: !!(fair && fair.p != null && fair.est), sg: !!sg,
       oneSided: legs.some(l => l.kind === 'prop' && l.mk !== 'main'), props: legs.filter(l => l.kind === 'prop').length,
       made: new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }), site: SITE,
-      file: 'parlay-' + (first ? first + '-' : '') + n + (n === 1 ? 'leg' : 'legs') + '.png', dk: dkPlan(legs) };
+      file: 'parlay-' + (first ? first + '-' : '') + n + (n === 1 ? 'leg' : 'legs') + '.png', dk: dkPlan(legs), raw: legs };
   }
   /* from the builder: its legs as they stand, in its order, priced as the builder prices them */
   function fromBuilder() {
@@ -1456,7 +1465,16 @@ window.PARLAY_CARD = (function () {
        moved or pulled since is not on the slip */
     const when = `<span data-pc-dkread="${dk.read ? h(dk.read.toISOString()) : ''}">${dk.read ? 'DraftKings’ lines as read ' + h(readOf(dk.read)) : 'When DraftKings’ lines were read is not recorded'}</span>: `;
     const opens = `Open in DraftKings opens ${dkWhich(dk)} as DraftKings had ${dk.ok.length === 1 ? 'it' : 'them'} ${dk.read ? 'then' : 'when last read'}; a leg whose line DraftKings has moved or pulled since will not be on the slip, so check it before you bet.`;
-    return `<p>${when}${opens}</p>${one}${dk.miss.length ? '<p>Add by hand:</p>' : ''}${hand}${dkSwapHtml(dk)}`;
+    return `<p>${when}${opens}</p>${one}${dk.miss.length ? '<p>Add by hand:</p>' : ''}${hand}${dkSwapHtml(dk)}${dkPulledHtml(dk)}`;
+  }
+  /* the player legs Pull from DraftKings put on the slip, each at DraftKings' price when pulled, said where it is not
+     the card's (a price is money: DraftKings' slip pays its own) */
+  function dkPulledHtml(dk) {
+    const P = ((dk && dk.ok) || []).filter(x => x.pulled); if (!P.length) return '';
+    const off = P.filter(x => x.px != null && x.price != null && +x.px !== +x.price && !x.swap);
+    const at = new Date(Math.min(...P.map(x => +x.at)));
+    return `<p data-pc-pulled="${P.map(x => x.n).join(',')}">Player ${P.length === 1 ? 'leg' : 'legs'} pulled from DraftKings ${h(readOf(at))}${off.length
+      ? `: ${off.map(x => `leg ${x.n} is ${ml(x.px)} there (this card says ${ml(x.price)})`).join('; ')}, and DraftKings’ slip pays its own price.` : '.'}</p>`;
   }
   /* the legs that go on the slip at DraftKings' own line, and that DraftKings prices them there */
   function dkSwapHtml(dk) {
@@ -1464,6 +1482,183 @@ window.PARLAY_CARD = (function () {
     const name = x => `${x.n}. ${h(x.who)}${x.what ? ', ' + h(x.what) : ''}`;
     return `<p>On DraftKings’ slip at its own line:</p><ul>${sw.map(x => `<li data-pc-dkswap="${x.n}">${name(x)}: goes on as ${h(x.swap)}</li>`).join('')}</ul>`
       + `<p>DraftKings prices ${sw.length === 1 ? 'a changed leg at its own line' : 'changed legs at its own lines'}, so its slip’s payout can differ from this card’s.</p>`;
+  }
+
+  /* ---- Pull from DraftKings (README "Pull from DraftKings"), on the site owner's devices alone ----
+     ESPN's feed gives no betslip id for a player's line, so on the owner's device (window.NBA_ADMIN: the Odds API key the
+     NFL Hub's admin link keeps in this browser) the card can buy that one parlay's player markets from The Odds API, for
+     DraftKings' own betslip ids (includeSids) and prices. One free look-up of the NBA's events finds each game's event (by
+     its two clubs, within 36 hours of its tip-off), the card asks before spending ("up to N credits": one a game and market
+     DraftKings has posted), then one call a game, never tried again by itself. What it read is kept here, in memory, for
+     this page load (never stored): a game and market pulled under 5 minutes ago is not asked again. Nothing on a
+     visitor's card: no button, no request */
+  const admin = () => { try { return !!(window.NBA_ADMIN && window.NBA_ADMIN.on()); } catch (e) { return false; } };
+  const PMKT = { pts: 'player_points', reb: 'player_rebounds', ast: 'player_assists', tpm: 'player_threes', stl: 'player_steals', blk: 'player_blocks',
+    pra: 'player_points_rebounds_assists', pr: 'player_points_rebounds', pa: 'player_points_assists', ar: 'player_rebounds_assists', sb: 'player_blocks_steals',
+    dd: 'player_double_double', td: 'player_triple_double' };
+  const PALT = { pts: 1, reb: 1, ast: 1, tpm: 1, stl: 1, blk: 1, pra: 1, pr: 1, pa: 1, ar: 1 };
+  /* the market a leg asks: a main line its stat's, a milestone k+ its stat's ladder (DraftKings' Over k-0.5), a double- or
+     triple-double its own */
+  const mktOf = l => !l || l.kind !== 'prop' || !PMKT[l.stat] ? null : l.mk === 'mile' && PALT[l.stat] ? PMKT[l.stat] + '_alternate' : PMKT[l.stat];
+  const PULL_FRESH_MS = 5 * 60 * 1000, HR = 3600 * 1000;
+  const PULL = { rows: {}, noev: {} };
+  let PULLING = '', ASK = null, PULL_SEQ = 0;
+  const freshB = (gid, mk) => { const B = PULL.rows[gid + '|' + mk]; return !!B && Date.now() - +B.at < PULL_FRESH_MS; };
+  /* a name as DraftKings and the page each write it, compared plainly: accents, dots, apostrophes and suffixes out */
+  const nrm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[.'’`]/g, '').replace(/-/g, ' ')
+    .replace(/\b(jr|sr|ii|iii|iv)\b/g, '').replace(/\s+/g, ' ').trim();
+  /* his rows: by his name exactly, else the one player of the market with his surname and first initial */
+  function rowsOf(list, name) {
+    const n = nrm(name); if (!n) return [];
+    const ex = list.filter(r => r.norm === n); if (ex.length) return ex;
+    const pt = n.split(' '); if (pt.length < 2) return [];
+    const last = pt.slice(1).join(' '), fi = pt[0][0];
+    const who = [...new Set(list.map(r => r.norm).filter(x => x.endsWith(' ' + last) && x[0] === fi))];
+    return who.length === 1 ? list.filter(r => r.norm === who[0]) : [];
+  }
+  const statOf = l => (typeof PP_NAMES === 'object' && PP_NAMES && PP_NAMES[l.stat] ? PP_NAMES[l.stat] : String(l.stat || '')).toLowerCase();
+  const num = x => String(+x);
+  /* what the pull read for a leg, as dkLeg answers ({id, at, pulled, px} on the slip, {.., swap, now} at DraftKings' own
+     number, {why, brief} where it cannot), or null where nothing was pulled for it */
+  function pullFor(l) {
+    const mk = mktOf(l); if (!mk) return null;
+    if (PULL.noev[l.id] && !PULL.rows[l.id + '|' + mk]) return { why: 'DraftKings had no event for its game when Pull from DraftKings looked', brief: 'no DraftKings event for its game' };
+    const B = PULL.rows[l.id + '|' + mk]; if (!B) return null;
+    const at = B.at, s = statOf(l), on = r => ({ id: r.sid, at, pulled: true, px: r.price });
+    if (B.none) return { why: `DraftKings had no ${s} lines posted for its game when pulled (no credit spent)`, brief: `${s} not posted on DraftKings when pulled` };
+    const mine = rowsOf(B.list, l.name).filter(r => r.sid);
+    if (l.mk === 'yes') { const r = mine.find(r => r.side === 'Yes'); return r ? on(r) : { why: `DraftKings had no ${s} of his when pulled`, brief: `no ${s} of his on DraftKings when pulled` }; }
+    if (l.mk === 'mile') {
+      const want = +l.k - 0.5, B2 = PULL.rows[l.id + '|' + PMKT[l.stat]];
+      const r = mine.find(r => r.side === 'Over' && r.point === want) || (B2 && !B2.none ? rowsOf(B2.list, l.name).find(r => r.sid && r.side === 'Over' && r.point === want) : null);
+      return r ? on(r) : { why: `DraftKings listed no ${l.k}+ ${s} for him when pulled`, brief: `no ${l.k}+ ${s} on DraftKings when pulled` };
+    }
+    const side = l.side === 'under' ? 'Under' : 'Over', same = mine.filter(r => r.side === side && isFinite(r.point));
+    if (!same.length) return { why: `no ${s} line of his on DraftKings when pulled`, brief: `no ${s} line of his on DraftKings when pulled` };
+    const r = same.find(r => r.point === +l.line); if (r) return on(r);
+    const near = same.slice().sort((a, b) => Math.abs(a.point - l.line) - Math.abs(b.point - l.line) || a.point - b.point)[0];
+    return Object.assign(on(near), { swap: `${side} ${num(near.point)} ${s}`, now: near.point });
+  }
+  /* the parlay's player legs to pull: each game still to tip off and the markets its legs ask, and the credits it may
+     cost (a game and market pulled under 5 minutes ago is free) */
+  function pullPlan(legs) {
+    const need = {}; let props = 0;
+    for (const l of legs || []) { if (!l || l.kind !== 'prop') continue; props++; if (tipped(l)) continue;
+      const mk = mktOf(l); if (mk) (need[l.id] = need[l.id] || new Set()).add(mk); }
+    const games = Object.keys(need).map(gid => ({ gid, mkts: [...need[gid]], ask: [...need[gid]].filter(mk => !freshB(gid, mk)) }));
+    const pulledAt = Math.max(0, ...games.flatMap(g => g.mkts.map(mk => { const B = PULL.rows[g.gid + '|' + mk]; return B ? +B.at : 0; })));
+    return { props, games, cost: games.reduce((a, g) => a + g.ask.length, 0), pulledAt };
+  }
+  const credits = n => `${n} credit${n === 1 ? '' : 's'}`;
+  /* The Odds API's answer, in a few words; paid: whether a paid call may have gone out */
+  function errWords(r, paid) {
+    if (!r) return 'Could not reach The Odds API.';
+    if (r.code === 'NO_KEY') return 'No Odds API key on this device: open your NFL Hub admin link in this browser first.';
+    if (r.status === 401 && r.code === 'OUT_OF_USAGE_CREDITS') return 'Out of credits until your plan resets (0 left).';
+    if (r.status === 401) return 'The Odds API did not accept your key: open your NFL Hub admin link again.';
+    if (r.status === 429) return 'The Odds API is busy: try again in a few seconds.';
+    if (r.code === 'TIMEOUT' || r.code === 'NETWORK' || !r.status) return paid ? 'Could not reach The Odds API: it may have spent credits.' : 'Could not reach The Odds API (no credit spent).';
+    return `The Odds API answered ${r.status}${r.code ? ' (' + r.code + ')' : ''}.`;
+  }
+  /* the button, before Open in DraftKings; nothing on a visitor's card or one with no player leg */
+  function drawPull() {
+    const slot = el('pcPullSlot'), ask = el('pcPullAsk'); if (!slot || !ask) return;
+    const m = cur, plan = m && admin() ? pullPlan(m.raw) : null;
+    const keep = document.activeElement && slot.contains(document.activeElement);
+    if (!plan || !plan.props) { slot.innerHTML = ''; ask.hidden = true; ask.innerHTML = ''; return; }
+    let t, why = '', off = false;
+    if (PULLING) { t = PULLING; off = true; }
+    else if (!plan.games.length) { t = 'Pull from DraftKings'; off = true; why = 'Nothing to pull: the player legs’ games have tipped off'; }
+    else if (!plan.cost) { const mins = Math.floor((Date.now() - plan.pulledAt) / 60000); t = mins < 1 ? 'Pulled just now' : `Pulled ${mins} min ago`; off = true; why = 'Pulled under 5 minutes ago: nothing new to pull'; }
+    else t = `${plan.pulledAt ? 'Pull again' : 'Pull from DraftKings'} · up to ${credits(plan.cost)}`;
+    slot.innerHTML = `<button type="button" class="btn" data-pc-pull aria-disabled="${off}"${PULLING ? ' aria-busy="true"' : ''} title="${h(why || 'Buys DraftKings’ current prices and betslip ids for this parlay’s player legs from The Odds API, with your credits')}">${h(t)}</button>`;
+    if (keep) { const b = slot.querySelector('button'); try { b.focus({ preventScroll: true }); } catch (e) {} }
+    if (ASK && ASK.m === m) {
+      const miss = plan.games.filter(g => !ASK.ev[g.gid]).length;
+      ask.innerHTML = `<p>Pull now: up to ${credits(ASK.cost)}${ASK.left != null ? ` of your ${ASK.left} left` : ''}.${miss ? ` DraftKings has no event for ${miss === 1 ? 'one game' : miss + ' games'} of it.` : ''}</p>`
+        + `<button type="button" class="btn hot" data-pc-pullgo>Pull</button><button type="button" class="btn ghost" data-pc-pullno>Cancel</button>`;
+      ask.hidden = false;
+    } else { ask.hidden = true; ask.innerHTML = ''; }
+  }
+  /* DraftKings' current plan for the card, after a pull: the button, the note and Share link's text all follow cur.dk */
+  function drawDk() {
+    const m = cur; if (!m) return;
+    const dk = m.dk || {}, a = el('pcDk'), them = dk.n === 1 ? 'the leg' : 'the legs';
+    a.hidden = !dk.n; a.href = dk.url || dk.home || DKNBA;
+    a.textContent = dk.url ? (dk.miss && dk.miss.length ? `Open ${dk.ok.length} of ${dk.n} legs in DraftKings` : 'Open in DraftKings') : dk.event ? 'Open game in DraftKings' : 'Open DraftKings';
+    a.title = !dk.url ? (dk.event ? `Opens the game’s page in DraftKings, in a new tab, to add ${them} by hand` : `Opens DraftKings’ NBA page, in a new tab, to add ${them} by hand`)
+      : `Opens ${dkWhich(dk)} on DraftKings’ betslip, in a new tab, as DraftKings’ lines were ${dk.read ? 'read ' + readOf(dk.read) : 'last read'}: a line moved or pulled since will not be on it, so check each leg is there`;
+    el('pcDkNote').innerHTML = dkHtml(dk);
+    drawPull();
+  }
+  const isoS = t => new Date(t).toISOString().slice(0, 19) + 'Z';
+  const nickOf = t => (typeof TEAMS === 'object' && TEAMS && TEAMS[t]) ? TEAMS[t][1] : null;
+  /* a press: the free look-up, then the question */
+  async function pullPress() {
+    const m = cur; if (!m || PULLING || !admin()) return false;
+    const plan = pullPlan(m.raw); if (!plan.cost) return false;
+    const tips = plan.games.map(g => Date.parse((game(g.gid) || {}).tip)).filter(isFinite);
+    const seq = ++PULL_SEQ; PULLING = 'Looking up DraftKings’ games…'; ASK = null; drawPull(); say(PULLING);
+    const r = await window.NBA_ADMIN.odds('sports/basketball_nba/events', tips.length ? { commenceTimeFrom: isoS(Math.min(...tips) - 12 * HR), commenceTimeTo: isoS(Math.max(...tips) + 12 * HR) } : {}, 10000);
+    if (seq !== PULL_SEQ) return false;
+    PULLING = '';
+    if (cur !== m) { drawPull(); return false; }
+    if (!r.ok || !Array.isArray(r.json)) { say(errWords(r, false)); drawPull(); return false; }
+    const ev = {};
+    for (const g of plan.games) { const G = game(g.gid); if (!G) continue;
+      const hn = nickOf(G.home), an = nickOf(G.away), tip = Date.parse(G.tip);
+      const e = r.json.find(e => e && typeof e.id === 'string' && /^[0-9a-f]{32}$/.test(e.id)
+        && [[e.home_team, hn, e.away_team, an], [e.home_team, an, e.away_team, hn]].some(([a, x, b, y]) => x && y && String(a || '').endsWith(x) && String(b || '').endsWith(y))
+        && (!isFinite(tip) || Math.abs(Date.parse(e.commence_time) - tip) <= 36 * HR));
+      if (e) ev[g.gid] = e.id; else PULL.noev[g.gid] = true; }
+    const cost = plan.games.filter(g => ev[g.gid]).reduce((a, g) => a + g.ask.length, 0);
+    if (!cost) { say('DraftKings has no event for these games now (no credit spent).'); m.dk = dkPlan(m.raw); drawDk(); return false; }
+    ASK = { m, plan, ev, cost, left: r.left };
+    say(''); drawPull();
+    try { el('pcPullAsk').querySelector('[data-pc-pullgo]').focus(); } catch (e) {}
+    return true;
+  }
+  function pullCancel() { ASK = null; drawPull(); say('Nothing pulled (no credit spent).'); try { el('pcPullSlot').querySelector('button').focus(); } catch (e) {} }
+  /* DraftKings' rows of each market the call returned; a market it did not return is one DraftKings has not posted */
+  function absorb(gid, mkts, json, at) {
+    const bm = json && Array.isArray(json.bookmakers) ? json.bookmakers.find(b => b && b.key === 'draftkings') : null;
+    for (const mk of mkts) {
+      const M = bm && Array.isArray(bm.markets) ? bm.markets.find(x => x && x.key === mk) : null;
+      if (!M) { PULL.rows[gid + '|' + mk] = { at, none: true }; continue; }
+      const list = [];
+      for (const o of Array.isArray(M.outcomes) ? M.outcomes : []) { if (!o || !isFinite(+o.price)) continue;
+        const desc = String(o.description || '');
+        list.push({ desc, norm: nrm(desc), side: String(o.name || ''), point: o.point == null ? null : +o.point, price: Math.round(+o.price), sid: typeof o.sid === 'string' && o.sid ? o.sid : null }); }
+      PULL.rows[gid + '|' + mk] = { at, list };
+    }
+  }
+  /* Pull: one call a game, in turn; never a paid call tried again by itself */
+  async function pullGo() {
+    const A = ASK; ASK = null; if (!A || cur !== A.m || PULLING) { drawPull(); return false; }
+    const seq = ++PULL_SEQ; PULLING = 'Pulling DraftKings’ prices…'; drawPull(); say(PULLING);
+    try { el('pcPullSlot').querySelector('button').focus({ preventScroll: true }); } catch (e) {}
+    let spent = 0, left = A.left, err = null, paid = false;
+    const call = async (eid, mkts) => { paid = true;
+      const r = await window.NBA_ADMIN.odds(`sports/basketball_nba/events/${eid}/odds`, { bookmakers: 'draftkings', markets: mkts.join(','), oddsFormat: 'american', includeSids: 'true' });
+      if (r.last != null) spent += r.last; if (r.left != null) left = r.left; return r; };
+    for (const g of A.plan.games) {
+      const eid = A.ev[g.gid], mk = g.ask.filter(x => !freshB(g.gid, x)); if (!eid || !mk.length) continue;
+      if (tipped({ id: g.gid })) continue;
+      const r = await call(eid, mk);
+      if (r.ok) { absorb(g.gid, mk, r.json, new Date()); continue; }
+      if (r.status === 422 && r.code === 'INVALID_MARKET' && mk.length > 1) {
+        for (const x of mk) { const r1 = await call(eid, [x]); if (r1.ok) absorb(g.gid, [x], r1.json, new Date()); else if (r1.status === 422) PULL.rows[g.gid + '|' + x] = { at: new Date(), none: true }; else { err = r1; break; } }
+        if (err) break; continue; }
+      if (r.code === 'EVENT_NOT_FOUND' || r.status === 404) { PULL.noev[g.gid] = true; continue; }
+      err = r; break;
+    }
+    if (seq !== PULL_SEQ) return false;
+    PULLING = '';
+    if (cur === A.m) { cur.dk = dkPlan(cur.raw); drawDk(); }
+    if (err) say(errWords(err, paid) + (left != null ? ` (${left} left)` : ''));
+    else say(`Pulled DraftKings’ prices at ${new Date().toLocaleString('en-US', Object.assign({ hour: 'numeric', minute: '2-digit' }, ET))} ET: ${credits(spent)} spent${left != null ? `, ${left} left` : ''}.`);
+    try { el('pcPullSlot').querySelector('button').focus({ preventScroll: true }); } catch (e) {}
+    return !err;
   }
   let cur = null, opener = null, flashT = null, keyOn = false;
   const isOpen = () => { const b = el('pcBack'); return !!b && !b.hidden; };
@@ -1482,13 +1677,8 @@ window.PARLAY_CARD = (function () {
     el('pcView').innerHTML = html(m);
     el('pcAgain').hidden = m.source !== 'builder';
     /* DraftKings: the betslip link where any leg has an id there, and what it opens; where none has, the game's page (or
-       DraftKings' NBA page) to add the legs by hand */
-    { const dk = m.dk || {}, a = el('pcDk'), them = dk.n === 1 ? 'the leg' : 'the legs';
-      a.hidden = !dk.n; a.href = dk.url || dk.home || DKNBA;
-      a.textContent = dk.url ? (dk.miss && dk.miss.length ? `Open ${dk.ok.length} of ${dk.n} legs in DraftKings` : 'Open in DraftKings') : dk.event ? 'Open game in DraftKings' : 'Open DraftKings';
-      a.title = !dk.url ? (dk.event ? `Opens the game’s page in DraftKings, in a new tab, to add ${them} by hand` : `Opens DraftKings’ NBA page, in a new tab, to add ${them} by hand`)
-        : `Opens ${dkWhich(dk)} on DraftKings’ betslip, in a new tab, as DraftKings’ lines were ${dk.read ? 'read ' + readOf(dk.read) : 'last read'}: a line moved or pulled since will not be on it, so check each leg is there`;
-      el('pcDkNote').innerHTML = dkHtml(dk); }
+       DraftKings' NBA page) to add the legs by hand; on the owner's device, Pull from DraftKings before it */
+    ASK = null; drawDk();
     /* on a phone the share sheet is the way to Photos, so it leads; the download stays beside it */
     const share = canShareFiles();
     el('pcShare').hidden = !share;
@@ -1504,7 +1694,7 @@ window.PARLAY_CARD = (function () {
   }
   function close() {
     const back = el('pcBack'); if (!back || back.hidden) return;
-    back.hidden = true; cur = null;
+    back.hidden = true; cur = null; ASK = null;
     if (!document.querySelector('.pp-back:not([hidden])')) document.body.classList.remove('pp-lock');
     /* the focus goes back where it came from: the button that opened it; where a redraw has replaced it, the same Finish
        as drawn now (by its data-pc-finish); else the builder's Finish or title where it is on the screen; else the tab's
@@ -1758,11 +1948,13 @@ window.PARLAY_CARD = (function () {
     el('pcShare').addEventListener('click', share);
     el('pcLink').addEventListener('click', shareLink);
     el('pcAgain').addEventListener('click', again);
+    el('pcPullSlot').addEventListener('click', e => { const b = e.target.closest('[data-pc-pull]'); if (b && b.getAttribute('aria-disabled') !== 'true') pullPress(); });
+    el('pcPullAsk').addEventListener('click', e => { if (e.target.closest('[data-pc-pullgo]')) pullGo(); else if (e.target.closest('[data-pc-pullno]')) pullCancel(); });
     back.addEventListener('click', e => { if (e.target === back) close(); });
     if (!keyOn) { keyOn = true;
       window.addEventListener('keydown', e => {
         if (!isOpen()) return;
-        if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); close(); return; }
+        if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); if (ASK) pullCancel(); else close(); return; }
         if (e.key !== 'Tab') return;
         const sh = el('pcSheet'), f = [...sh.querySelectorAll('button,a[href],input,select,[tabindex]:not([tabindex="-1"])')].filter(x => !x.disabled && !x.hidden && !x.closest('[hidden]'));
         if (!f.length) return;
@@ -1774,7 +1966,7 @@ window.PARLAY_CARD = (function () {
         if (b && !b.disabled && !el('pcBack').contains(b)) finishFrom(b); }); }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wire); else wire();
-  const api = { quote, fromBuilder, fromTier, from, open, close, isOpen, draw, png, download, share, shareLink, linkText, chanceLines, dkLeg, dkPlan, openBuilder, finishFrom, again, current: () => cur };
+  const api = { quote, fromBuilder, fromTier, from, open, close, isOpen, draw, png, download, share, shareLink, linkText, chanceLines, dkLeg, dkPlan, pullPlan, pullPress, pullGo, pullFor, pullState: () => ({ busy: PULLING, ask: !!ASK, rows: Object.keys(PULL.rows) }), openBuilder, finishFrom, again, current: () => cur };
   return api;
 })();
 /* the names the page had before the card came from the NFL hub (README "Same-game parlays"), kept for any caller */
@@ -2396,6 +2588,28 @@ function normMine(v) {
     sp: v.sp && typeof v.sp === 'object' && !Array.isArray(v.sp) ? v.sp : null, stake,
     bookPrice: typeof v.bookPrice === 'number' && Number.isFinite(v.bookPrice) && v.bookPrice !== 0 ? v.bookPrice : null };
 }
+/* Pull from DraftKings' key (README "Pull from DraftKings"): the site owner's Odds API key, as the NFL Hub's admin link
+   keeps it in this browser (nflhub_admin_v1: the two hubs share demon-x13.github.io's storage). Read only, never written;
+   a record The Odds API refused (ok false), or a key not of its shape, is no key. The one code on this page that holds
+   the key or sends it, and only to The Odds API's NBA events and an event's odds; the parlay card asks through it */
+window.NBA_ADMIN = (function () {
+  const REC = 'nflhub_admin_v1', BASE = 'https://api.the-odds-api.com/v4/';
+  const rec = () => { try { const r = JSON.parse(localStorage.getItem(REC) || 'null'); return r && typeof r.k === 'string' && /^[A-Za-z0-9]{16,64}$/.test(r.k) && r.ok !== false ? r : null; } catch (e) { return null; } };
+  async function odds(p, params, ms) {
+    const r = rec(); if (!r) return { status: 0, ok: false, code: 'NO_KEY' };
+    if (!/^sports\/basketball_nba\/events(\/[0-9a-f]{32}\/odds)?$/.test(String(p))) return { status: 0, ok: false, code: 'BAD_PATH' };
+    const q = new URLSearchParams(); for (const [k, v] of Object.entries(params || {})) if (k !== 'apiKey') q.set(k, String(v)); q.set('apiKey', r.k);
+    const ac = typeof AbortController === 'function' ? new AbortController() : null, t = setTimeout(() => { if (ac) ac.abort(); }, ms || 15000);
+    try {
+      const res = await fetch(BASE + p + '?' + q, { cache: 'no-store', referrerPolicy: 'no-referrer', signal: ac ? ac.signal : undefined });
+      let json = null; try { json = await res.json(); } catch (e) {}
+      const hd = k => { try { const v = res.headers && res.headers.get(k); return v == null || v === '' || !isFinite(+v) ? null : +v; } catch (e) { return null; } };
+      return { status: res.status, ok: !!res.ok, json, code: json && typeof json.error_code === 'string' ? json.error_code : null, left: hd('x-requests-remaining'), used: hd('x-requests-used'), last: hd('x-requests-last') };
+    } catch (e) { return { status: 0, ok: false, code: e && e.name === 'AbortError' ? 'TIMEOUT' : 'NETWORK' }; }
+    finally { clearTimeout(t); }
+  }
+  return { on: () => !!rec(), odds };
+})();
 function loadMine() { try { M = normMine(JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { M = normMine({}); } }
 function saveMine() { try { localStorage.setItem(KEY, JSON.stringify(M)); } catch (e) {} }
 let toastT; function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on'), 1600); }

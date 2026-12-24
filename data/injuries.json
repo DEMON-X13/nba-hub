@@ -530,22 +530,22 @@
   ],
   "MIN": [
    {
-    "id": "4594268",
-    "name": "Anthony Edwards",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Knee Surgery",
-    "date": "2026-12-24",
-    "returns": "2027-01-18"
-   },
-   {
     "id": "4432847",
     "name": "Terrence Shannon Jr.",
     "pos": "G",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Wrist Bruise",
     "date": "2026-12-24",
-    "returns": "2026-12-25"
+    "returns": "2026-12-27"
+   },
+   {
+    "id": "4592492",
+    "name": "Bones Hyland",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Ankle Sprain",
+    "date": "2026-12-24",
+    "returns": "2026-12-27"
    },
    {
     "id": "5279133",
@@ -553,8 +553,35 @@
     "pos": "F",
     "status": "Out",
     "detail": "Knee Sprain",
-    "date": "2026-12-16",
+    "date": "2026-12-24",
     "returns": "2026-12-27"
+   },
+   {
+    "id": "4433247",
+    "name": "Jonathan Kuminga",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Foot",
+    "date": "2026-12-24",
+    "returns": "2026-12-25"
+   },
+   {
+    "id": "3934673",
+    "name": "Donte DiVincenzo",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Achilles Surgery",
+    "date": "2026-12-24",
+    "returns": "2026-12-25"
+   },
+   {
+    "id": "4594268",
+    "name": "Anthony Edwards",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Knee Surgery",
+    "date": "2026-12-24",
+    "returns": "2027-01-18"
    }
   ],
   "NOP": [
@@ -593,8 +620,8 @@
     "pos": "G",
     "status": "Out",
     "detail": "Groin",
-    "date": "2026-12-22",
-    "returns": "2026-12-25"
+    "date": "2026-12-24",
+    "returns": "2026-12-27"
    },
    {
     "id": "3914044",
@@ -602,7 +629,16 @@
     "pos": "G",
     "status": "Out",
     "detail": "Calf",
-    "date": "2026-12-22",
+    "date": "2026-12-24",
+    "returns": "2026-12-27"
+   },
+   {
+    "id": "2528426",
+    "name": "Jordan Clarkson",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Foot Plantar Fasciitis",
+    "date": "2026-12-24",
     "returns": "2026-12-25"
    },
    {
@@ -613,15 +649,6 @@
     "detail": "Calf Strain",
     "date": "2026-12-18",
     "returns": "2026-12-27"
-   },
-   {
-    "id": "2528426",
-    "name": "Jordan Clarkson",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Foot Plantar Fasciitis",
-    "date": "2026-12-16",
-    "returns": "2026-12-27"
    }
   ],
   "OKC": [
@@ -631,16 +658,7 @@
     "pos": "F",
     "status": "Out",
     "detail": "Illness",
-    "date": "2026-12-23",
-    "returns": "2026-12-25"
-   },
-   {
-    "id": "2991350",
-    "name": "Alex Caruso",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Ankle Sprain",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "returns": "2026-12-27"
    },
    {

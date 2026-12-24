@@ -2190,7 +2190,7 @@
     "name": "Donte DiVincenzo",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4397002",
@@ -2225,14 +2225,14 @@
     "name": "Bones Hyland",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4433247",
     "name": "Jonathan Kuminga",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3136196",
@@ -2539,7 +2539,7 @@
     "name": "Alex Caruso",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4702384",

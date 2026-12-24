@@ -2806,16 +2806,16 @@
    "spread": -7.5
   },
   "2027_20261225_OKC_MIN": {
-   "pHome": 0.7077,
-   "spread": -6.8
+   "pHome": 0.7049,
+   "spread": -6.7
   },
   "2027_20261225_PHI_LAL": {
    "pHome": 0.7694,
    "spread": -9.2
   },
   "2027_20261225_SAS_NYK": {
-   "pHome": 0.4157,
-   "spread": 2.6
+   "pHome": 0.3189,
+   "spread": 5.8
   },
   "2027_20261226_CHA_ATL": {
    "pHome": 0.5827,
@@ -3713,5 +3713,5 @@
  "status": {
   "ok": true
  },
- "generated": "2026-12-24T19:31Z"
+ "generated": "2026-12-24T23:28Z"
 }

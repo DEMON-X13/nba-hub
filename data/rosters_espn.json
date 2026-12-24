@@ -1543,7 +1543,7 @@
     "name": "Darius Garland",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3064290",
@@ -2190,7 +2190,7 @@
     "name": "Donte DiVincenzo",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4397002",

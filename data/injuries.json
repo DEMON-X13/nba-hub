@@ -530,22 +530,22 @@
   ],
   "MIN": [
    {
-    "id": "4432847",
-    "name": "Terrence Shannon Jr.",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Wrist Bruise",
-    "date": "2026-12-23",
-    "returns": "2026-12-25"
-   },
-   {
     "id": "4594268",
     "name": "Anthony Edwards",
     "pos": "G",
     "status": "Out",
     "detail": "Knee Surgery",
-    "date": "2026-12-20",
-    "returns": "2026-12-28"
+    "date": "2026-12-24",
+    "returns": "2027-01-18"
+   },
+   {
+    "id": "4432847",
+    "name": "Terrence Shannon Jr.",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Wrist Bruise",
+    "date": "2026-12-24",
+    "returns": "2026-12-25"
    },
    {
     "id": "5279133",
@@ -621,7 +621,7 @@
     "status": "Out",
     "detail": "Foot Plantar Fasciitis",
     "date": "2026-12-16",
-    "returns": "2026-12-25"
+    "returns": "2026-12-27"
    }
   ],
   "OKC": [
@@ -641,7 +641,7 @@
     "status": "Out",
     "detail": "Ankle Sprain",
     "date": "2026-12-23",
-    "returns": "2026-12-25"
+    "returns": "2026-12-27"
    },
    {
     "id": "4900671",
@@ -759,9 +759,9 @@
     "id": "1966",
     "name": "LeBron James",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Back",
-    "date": "2026-12-22",
+    "date": "2026-12-24",
     "returns": "2026-12-25"
    },
    {

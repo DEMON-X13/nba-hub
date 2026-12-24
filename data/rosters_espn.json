@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "teams": {
   "ATL": [
    {
@@ -391,7 +391,7 @@
     "name": "Grayson Allen",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5060701",
@@ -496,7 +496,7 @@
     "name": "Coby White",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4066218",
@@ -1145,7 +1145,7 @@
     "name": "Charles Bassey",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "6430",
@@ -1166,14 +1166,14 @@
     "name": "Stephen Curry",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "6589",
     "name": "Draymond Green",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3213",
@@ -1401,7 +1401,7 @@
     "name": "Johnny Furphy",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4396993",
@@ -1429,7 +1429,7 @@
     "name": "T.J. McConnell",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "2580365",
@@ -1457,7 +1457,7 @@
     "name": "Kelly Oubre Jr.",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4433076",
@@ -1513,7 +1513,7 @@
     "name": "Ivica Zubac",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    }
   ],
   "LAC": [
@@ -1657,7 +1657,7 @@
     "name": "Luka Doncic",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4397014",
@@ -1748,7 +1748,7 @@
     "name": "Adou Thiero",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3907498",
@@ -1785,7 +1785,7 @@
     "name": "Cedric Coward",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4600663",
@@ -1904,7 +1904,7 @@
     "name": "Jaylen Wells",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    }
   ],
   "MIA": [
@@ -2225,7 +2225,7 @@
     "name": "Bones Hyland",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4433247",
@@ -2923,7 +2923,7 @@
     "name": "Miles Bridges",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3155526",
@@ -3773,35 +3773,35 @@
   ]
  },
  "asOf": {
-  "ATL": "2026-12-23",
-  "BOS": "2026-12-23",
-  "BKN": "2026-12-23",
-  "CHA": "2026-12-23",
-  "CHI": "2026-12-23",
-  "CLE": "2026-12-23",
-  "DAL": "2026-12-23",
-  "DEN": "2026-12-23",
-  "DET": "2026-12-23",
-  "GSW": "2026-12-23",
-  "HOU": "2026-12-23",
-  "IND": "2026-12-23",
-  "LAC": "2026-12-23",
-  "LAL": "2026-12-23",
-  "MEM": "2026-12-23",
-  "MIA": "2026-12-23",
-  "MIL": "2026-12-23",
-  "MIN": "2026-12-23",
-  "NOP": "2026-12-23",
-  "NYK": "2026-12-23",
-  "OKC": "2026-12-23",
-  "ORL": "2026-12-23",
-  "PHI": "2026-12-23",
-  "PHX": "2026-12-23",
-  "POR": "2026-12-23",
-  "SAC": "2026-12-23",
-  "SAS": "2026-12-23",
-  "TOR": "2026-12-23",
-  "UTA": "2026-12-23",
-  "WAS": "2026-12-23"
+  "ATL": "2026-12-24",
+  "BOS": "2026-12-24",
+  "BKN": "2026-12-24",
+  "CHA": "2026-12-24",
+  "CHI": "2026-12-24",
+  "CLE": "2026-12-24",
+  "DAL": "2026-12-24",
+  "DEN": "2026-12-24",
+  "DET": "2026-12-24",
+  "GSW": "2026-12-24",
+  "HOU": "2026-12-24",
+  "IND": "2026-12-24",
+  "LAC": "2026-12-24",
+  "LAL": "2026-12-24",
+  "MEM": "2026-12-24",
+  "MIA": "2026-12-24",
+  "MIL": "2026-12-24",
+  "MIN": "2026-12-24",
+  "NOP": "2026-12-24",
+  "NYK": "2026-12-24",
+  "OKC": "2026-12-24",
+  "ORL": "2026-12-24",
+  "PHI": "2026-12-24",
+  "PHX": "2026-12-24",
+  "POR": "2026-12-24",
+  "SAC": "2026-12-24",
+  "SAS": "2026-12-24",
+  "TOR": "2026-12-24",
+  "UTA": "2026-12-24",
+  "WAS": "2026-12-24"
  }
 }

@@ -81,6 +81,15 @@
   ],
   "CHA": [
    {
+    "id": "4433249",
+    "name": "Moussa Diabate",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Concussion",
+    "date": "2026-12-25",
+    "returns": "2026-12-26"
+   },
+   {
     "id": "4395651",
     "name": "Coby White",
     "pos": "G",
@@ -99,15 +108,6 @@
     "returns": "2026-12-26"
    },
    {
-    "id": "4433249",
-    "name": "Moussa Diabate",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Concussion",
-    "date": "2026-12-22",
-    "returns": "2026-12-26"
-   },
-   {
     "id": "5061575",
     "name": "Kon Knueppel",
     "pos": "G",
@@ -119,21 +119,21 @@
   ],
   "CHI": [
    {
-    "id": "4431687",
-    "name": "Patrick Williams",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Hamstring Soreness",
-    "date": "2026-12-23",
-    "returns": "2026-12-26"
-   },
-   {
     "id": "5242496",
     "name": "Noa Essengue",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Hip Bruise",
-    "date": "2026-12-23",
+    "date": "2026-12-25",
+    "returns": "2026-12-26"
+   },
+   {
+    "id": "4431687",
+    "name": "Patrick Williams",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Hamstring Soreness",
+    "date": "2026-12-25",
     "returns": "2026-12-26"
    },
    {
@@ -177,30 +177,30 @@
   ],
   "DAL": [
    {
-    "id": "5148538",
-    "name": "Tarik Biberovic",
+    "id": "5106040",
+    "name": "Tobi Lawal",
     "pos": "F",
-    "status": "Out",
-    "detail": "Heel Inflammation",
-    "date": "2026-12-24",
+    "status": "Day-To-Day",
+    "detail": "Ankle",
+    "date": "2026-12-25",
     "returns": "2026-12-26"
    },
    {
     "id": "4278594",
     "name": "Naji Marshall",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Shoulder Stinger",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "returns": "2026-12-26"
    },
    {
-    "id": "5106040",
-    "name": "Tobi Lawal",
+    "id": "5148538",
+    "name": "Tarik Biberovic",
     "pos": "F",
     "status": "Out",
-    "detail": "Ankle",
-    "date": "2026-12-23",
+    "detail": "Heel Inflammation",
+    "date": "2026-12-24",
     "returns": "2026-12-26"
    },
    {
@@ -370,9 +370,9 @@
     "id": "5105854",
     "name": "Braden Smith",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Illness",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "returns": "2026-12-26"
    },
    {
@@ -405,30 +405,30 @@
   ],
   "LAC": [
    {
-    "id": "4396907",
-    "name": "Darius Garland",
-    "pos": "G",
+    "id": "4432170",
+    "name": "Isaiah Jackson",
+    "pos": "F",
     "status": "Day-To-Day",
-    "detail": "Ankle Not Specified",
-    "date": "2026-12-24",
+    "detail": "Illness",
+    "date": "2026-12-25",
     "returns": "2026-12-26"
    },
    {
     "id": "5254165",
     "name": "Keaton Wagler",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Groin Soreness",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "returns": "2026-12-26"
    },
    {
-    "id": "4432170",
-    "name": "Isaiah Jackson",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Illness",
-    "date": "2026-12-23",
+    "id": "4396907",
+    "name": "Darius Garland",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Ankle Not Specified",
+    "date": "2026-12-24",
     "returns": "2026-12-26"
    },
    {
@@ -625,9 +625,9 @@
     "id": "4395628",
     "name": "Zion Williamson",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Personal",
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "returns": "2026-12-26"
    },
    {
@@ -667,15 +667,6 @@
     "detail": "Calf",
     "date": "2026-12-24",
     "returns": "2026-12-27"
-   },
-   {
-    "id": "2528426",
-    "name": "Jordan Clarkson",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Foot Plantar Fasciitis",
-    "date": "2026-12-24",
-    "returns": "2026-12-25"
    },
    {
     "id": "5289900",
@@ -748,9 +739,9 @@
     "id": "5239561",
     "name": "Jase Richardson",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Concussion",
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "returns": "2026-12-26"
    },
    {
@@ -810,6 +801,15 @@
   ],
   "PHI": [
    {
+    "id": "3059318",
+    "name": "Joel Embiid",
+    "pos": "C",
+    "status": "Out",
+    "detail": "Ankle Sprain",
+    "date": "2026-12-25",
+    "returns": "2026-12-29"
+   },
+   {
     "id": "5105637",
     "name": "Adem Bona",
     "pos": "C",
@@ -826,15 +826,6 @@
     "detail": "Back",
     "date": "2026-12-25",
     "returns": "2026-12-25"
-   },
-   {
-    "id": "3059318",
-    "name": "Joel Embiid",
-    "pos": "C",
-    "status": "Out",
-    "detail": "Ankle Sprain",
-    "date": "2026-12-20",
-    "returns": "2026-12-29"
    },
    {
     "id": "4871141",
@@ -889,9 +880,9 @@
     "id": "4279888",
     "name": "Ja Morant",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Nose Bruise",
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "returns": "2026-12-26"
    },
    {
@@ -994,9 +985,9 @@
     "id": "4431893",
     "name": "Jamison Battle",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Ankle",
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "returns": "2026-12-26"
    },
    {
@@ -1061,9 +1052,9 @@
     "id": "6583",
     "name": "Anthony Davis",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Back Soreness",
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "returns": "2026-12-26"
    },
    {

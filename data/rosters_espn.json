@@ -931,7 +931,7 @@
     "name": "Rui Hachimura",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4433607",
@@ -2795,7 +2795,7 @@
     "name": "Adem Bona",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3917376",

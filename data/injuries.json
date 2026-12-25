@@ -566,6 +566,15 @@
   ],
   "MIN": [
    {
+    "id": "4433247",
+    "name": "Jonathan Kuminga",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Foot",
+    "date": "2026-12-25",
+    "returns": "2026-12-27"
+   },
+   {
     "id": "3934673",
     "name": "Donte DiVincenzo",
     "pos": "G",
@@ -600,15 +609,6 @@
     "detail": "Knee Sprain",
     "date": "2026-12-24",
     "returns": "2026-12-27"
-   },
-   {
-    "id": "4433247",
-    "name": "Jonathan Kuminga",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Foot",
-    "date": "2026-12-24",
-    "returns": "2026-12-25"
    },
    {
     "id": "4594268",

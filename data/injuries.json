@@ -81,30 +81,30 @@
   ],
   "CHA": [
    {
-    "id": "4433249",
-    "name": "Moussa Diabate",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Concussion",
-    "date": "2026-12-25",
-    "returns": "2026-12-26"
-   },
-   {
     "id": "4395651",
     "name": "Coby White",
     "pos": "G",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Groin",
-    "date": "2026-12-24",
-    "returns": "2026-12-26"
+    "date": "2026-12-25",
+    "returns": "2026-12-27"
+   },
+   {
+    "id": "4433249",
+    "name": "Moussa Diabate",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Concussion",
+    "date": "2026-12-25",
+    "returns": "2026-12-27"
    },
    {
     "id": "3135045",
     "name": "Grayson Allen",
     "pos": "G",
     "status": "Day-To-Day",
-    "detail": "Knee",
-    "date": "2026-12-24",
+    "detail": "Knee Inflammation",
+    "date": "2026-12-25",
     "returns": "2026-12-26"
    },
    {
@@ -118,6 +118,15 @@
    }
   ],
   "CHI": [
+   {
+    "id": "4397189",
+    "name": "Jalen Smith",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Calf Strain",
+    "date": "2026-12-25",
+    "returns": "2026-12-29"
+   },
    {
     "id": "5242496",
     "name": "Noa Essengue",
@@ -143,15 +152,6 @@
     "status": "Out",
     "detail": "Hand",
     "date": "2026-12-23",
-    "returns": "2026-12-26"
-   },
-   {
-    "id": "4397189",
-    "name": "Jalen Smith",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Calf Strain",
-    "date": "2026-12-22",
     "returns": "2026-12-26"
    }
   ],
@@ -285,8 +285,8 @@
     "pos": "C",
     "status": "Out",
     "detail": "Hamstring",
-    "date": "2026-12-23",
-    "returns": "2026-12-26"
+    "date": "2026-12-25",
+    "returns": "2026-12-27"
    },
    {
     "id": "4432166",
@@ -631,21 +631,12 @@
   ],
   "NOP": [
    {
-    "id": "4395628",
-    "name": "Zion Williamson",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Personal",
-    "date": "2026-12-25",
-    "returns": "2026-12-26"
-   },
-   {
     "id": "4997538",
     "name": "Karlo Matkovic",
     "pos": "F",
     "status": "Out",
     "detail": "Achilles Soreness",
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "returns": "2026-12-26"
    },
    {
@@ -654,8 +645,17 @@
     "pos": "G",
     "status": "Out",
     "detail": "Foot Plantar Fasciitis",
-    "date": "2026-12-19",
-    "returns": "2026-12-28"
+    "date": "2026-12-25",
+    "returns": "2026-12-26"
+   },
+   {
+    "id": "4395628",
+    "name": "Zion Williamson",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Personal",
+    "date": "2026-12-25",
+    "returns": "2026-12-26"
    }
   ],
   "NYK": [
@@ -819,15 +819,6 @@
     "returns": "2026-12-29"
    },
    {
-    "id": "1966",
-    "name": "LeBron James",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Back",
-    "date": "2026-12-25",
-    "returns": "2026-12-25"
-   },
-   {
     "id": "4871141",
     "name": "Ariel Hukporti",
     "pos": "C",
@@ -876,15 +867,6 @@
    }
   ],
   "POR": [
-   {
-    "id": "4279888",
-    "name": "Ja Morant",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Nose Bruise",
-    "date": "2026-12-25",
-    "returns": "2026-12-26"
-   },
    {
     "id": "6606",
     "name": "Damian Lillard",
@@ -996,7 +978,7 @@
     "pos": "C",
     "status": "Out",
     "detail": "Oblique Strain",
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "returns": "2026-12-26"
    },
    {
@@ -1058,13 +1040,22 @@
     "returns": "2026-12-26"
    },
    {
+    "id": "5174563",
+    "name": "Kyshawn George",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Groin Soreness",
+    "date": "2026-12-25",
+    "returns": "2026-12-26"
+   },
+   {
     "id": "4997537",
     "name": "Tristan Vukcevic",
     "pos": "F",
     "status": "Out",
     "detail": "Hip Pinched Nerve",
     "date": "2026-12-02",
-    "returns": "2026-12-26"
+    "returns": "2026-12-27"
    },
    {
     "id": "4432907",

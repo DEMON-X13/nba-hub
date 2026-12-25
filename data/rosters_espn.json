@@ -2851,7 +2851,7 @@
     "name": "LeBron James",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4433144",
@@ -3107,7 +3107,7 @@
     "name": "Ja Morant",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4066399",
@@ -3691,7 +3691,7 @@
     "name": "Kyshawn George",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "2581184",

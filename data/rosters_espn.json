@@ -2332,14 +2332,14 @@
     "name": "Bennedict Mathurin",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4997538",
     "name": "Karlo Matkovic",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4576086",
@@ -3120,6 +3120,13 @@
     "id": "4593043",
     "name": "John Tonje",
     "pos": "F",
+    "status": "active",
+    "injured": false
+   },
+   {
+    "id": "4277843",
+    "name": "Gary Trent Jr.",
+    "pos": "G",
     "status": "active",
     "injured": false
    },

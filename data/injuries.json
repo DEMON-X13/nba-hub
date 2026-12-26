@@ -280,21 +280,21 @@
   ],
   "DET": [
    {
+    "id": "4432166",
+    "name": "Cade Cunningham",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Knee",
+    "date": "2026-12-26",
+    "returns": "2027-01-10"
+   },
+   {
     "id": "4433621",
     "name": "Jalen Duren",
     "pos": "C",
     "status": "Out",
     "detail": "Hamstring",
     "date": "2026-12-25",
-    "returns": "2026-12-27"
-   },
-   {
-    "id": "4432166",
-    "name": "Cade Cunningham",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Knee",
-    "date": "2026-12-10",
     "returns": "2026-12-27"
    },
    {
@@ -492,22 +492,13 @@
   ],
   "MIL": [
    {
-    "id": "5164559",
-    "name": "Nate Ament",
+    "id": "3134907",
+    "name": "Kyle Kuzma",
     "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Back",
-    "date": "2026-12-26",
-    "returns": "2026-12-27"
-   },
-   {
-    "id": "4395725",
-    "name": "Tyler Herro",
-    "pos": "G",
     "status": "Out",
-    "detail": "Back Spasms",
-    "date": "2026-12-23",
-    "returns": "2026-12-27"
+    "detail": "Abdomen Soreness",
+    "date": "2026-12-26",
+    "returns": "2026-12-29"
    },
    {
     "id": "2991043",
@@ -515,7 +506,25 @@
     "pos": "G",
     "status": "Out",
     "detail": "Knee",
-    "date": "2026-12-22",
+    "date": "2026-12-26",
+    "returns": "2026-12-27"
+   },
+   {
+    "id": "4997526",
+    "name": "Ousmane Dieng",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Finger Fracture",
+    "date": "2026-12-26",
+    "returns": "2026-12-29"
+   },
+   {
+    "id": "5105623",
+    "name": "Kel'el Ware",
+    "pos": "C",
+    "status": "Day-To-Day",
+    "detail": "Hamstring Soreness",
+    "date": "2026-12-26",
     "returns": "2026-12-27"
    },
    {
@@ -524,8 +533,8 @@
     "pos": "F",
     "status": "Out",
     "detail": "Ankle Inflammation",
-    "date": "2026-12-22",
-    "returns": "2026-12-27"
+    "date": "2026-12-26",
+    "returns": "2026-12-29"
    },
    {
     "id": "3133628",
@@ -595,31 +604,31 @@
   ],
   "NYK": [
    {
-    "id": "4431823",
-    "name": "Miles McBride",
-    "pos": "G",
+    "id": "5289900",
+    "name": "Mohamed Diawara",
+    "pos": "F",
     "status": "Out",
-    "detail": "Groin",
-    "date": "2026-12-24",
-    "returns": "2026-12-27"
+    "detail": "Calf Strain",
+    "date": "2026-12-26",
+    "returns": "2026-12-30"
    },
    {
     "id": "3914044",
     "name": "Landry Shamet",
     "pos": "G",
     "status": "Out",
-    "detail": "Calf",
-    "date": "2026-12-24",
+    "detail": "Calf Strain",
+    "date": "2026-12-26",
     "returns": "2026-12-27"
    },
    {
-    "id": "5289900",
-    "name": "Mohamed Diawara",
-    "pos": "F",
+    "id": "4431823",
+    "name": "Miles McBride",
+    "pos": "G",
     "status": "Out",
-    "detail": "Calf Strain",
-    "date": "2026-12-18",
-    "returns": "2026-12-27"
+    "detail": "Groin",
+    "date": "2026-12-26",
+    "returns": "2026-12-30"
    }
   ],
   "OKC": [
@@ -835,10 +844,10 @@
     "id": "4395650",
     "name": "Leaky Black",
     "pos": "F",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Ankle Soreness",
     "date": "2026-12-26",
-    "returns": "2026-12-27"
+    "returns": "2026-12-29"
    },
    {
     "id": "4594327",
@@ -860,6 +869,15 @@
    }
   ],
   "SAS": [
+   {
+    "id": "5104157",
+    "name": "Victor Wembanyama",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Ankle Sprain",
+    "date": "2026-12-26",
+    "returns": "2026-12-27"
+   },
    {
     "id": "5105337",
     "name": "Maliq Brown",
@@ -946,22 +964,13 @@
   ],
   "UTA": [
    {
-    "id": "4066336",
-    "name": "Lauri Markkanen",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Calf Bruise",
-    "date": "2026-12-26",
-    "returns": "2026-12-26"
-   },
-   {
     "id": "3102530",
     "name": "Jusuf Nurkic",
     "pos": "C",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Foot",
     "date": "2026-12-26",
-    "returns": "2026-12-26"
+    "returns": "2026-12-27"
    },
    {
     "id": "4432811",
@@ -969,7 +978,7 @@
     "pos": "G",
     "status": "Out",
     "detail": "Ankle Sprain",
-    "date": "2026-12-22",
+    "date": "2026-12-26",
     "returns": "2026-12-30"
    },
    {
@@ -978,8 +987,8 @@
     "pos": "G",
     "status": "Out",
     "detail": "Groin Strain",
-    "date": "2026-12-15",
-    "returns": "2026-12-30"
+    "date": "2026-12-26",
+    "returns": "2027-01-04"
    }
   ],
   "WAS": [

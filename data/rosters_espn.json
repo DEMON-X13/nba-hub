@@ -2034,7 +2034,7 @@
     "name": "Nate Ament",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5082206",
@@ -2048,7 +2048,7 @@
     "name": "Ousmane Dieng",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4397475",
@@ -2062,7 +2062,7 @@
     "name": "Tyler Herro",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5214640",
@@ -2090,7 +2090,7 @@
     "name": "Kyle Kuzma",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "2991043",
@@ -2146,7 +2146,7 @@
     "name": "Kel'el Ware",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    }
   ],
   "MIN": [
@@ -3384,7 +3384,7 @@
     "name": "Victor Wembanyama",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    }
   ],
   "TOR": [
@@ -3598,7 +3598,7 @@
     "name": "Lauri Markkanen",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3133602",

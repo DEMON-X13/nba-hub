@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "teams": {
   "ATL": [
    {
@@ -119,6 +119,24 @@
   ],
   "CHI": [
    {
+    "id": "5095151",
+    "name": "Caleb Wilson",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Hand",
+    "date": "2026-12-25",
+    "returns": "2026-12-26"
+   },
+   {
+    "id": "4431687",
+    "name": "Patrick Williams",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Hamstring Soreness",
+    "date": "2026-12-25",
+    "returns": "2026-12-26"
+   },
+   {
     "id": "4397189",
     "name": "Jalen Smith",
     "pos": "F",
@@ -134,24 +152,6 @@
     "status": "Day-To-Day",
     "detail": "Hip Bruise",
     "date": "2026-12-25",
-    "returns": "2026-12-26"
-   },
-   {
-    "id": "4431687",
-    "name": "Patrick Williams",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Hamstring Soreness",
-    "date": "2026-12-25",
-    "returns": "2026-12-26"
-   },
-   {
-    "id": "5095151",
-    "name": "Caleb Wilson",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Hand",
-    "date": "2026-12-23",
     "returns": "2026-12-26"
    }
   ],
@@ -186,6 +186,15 @@
     "returns": "2026-12-26"
    },
    {
+    "id": "5148538",
+    "name": "Tarik Biberovic",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Heel Inflammation",
+    "date": "2026-12-25",
+    "returns": "2026-12-26"
+   },
+   {
     "id": "4278594",
     "name": "Naji Marshall",
     "pos": "F",
@@ -195,13 +204,13 @@
     "returns": "2026-12-26"
    },
    {
-    "id": "5148538",
-    "name": "Tarik Biberovic",
-    "pos": "F",
+    "id": "6442",
+    "name": "Kyrie Irving",
+    "pos": "G",
     "status": "Out",
-    "detail": "Heel Inflammation",
-    "date": "2026-12-24",
-    "returns": "2026-12-26"
+    "detail": "Knee Not Specified",
+    "date": "2026-12-25",
+    "returns": "2026-12-29"
    },
    {
     "id": "5105806",
@@ -211,15 +220,6 @@
     "detail": "Knee Sprain",
     "date": "2026-12-23",
     "returns": "2026-12-29"
-   },
-   {
-    "id": "6442",
-    "name": "Kyrie Irving",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Knee Not Specified",
-    "date": "2026-12-21",
-    "returns": "2026-12-26"
    },
    {
     "id": "4683688",
@@ -318,24 +318,6 @@
     "returns": "2026-12-27"
    },
    {
-    "id": "6589",
-    "name": "Draymond Green",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Abdomen",
-    "date": "2026-12-25",
-    "returns": "2026-12-25"
-   },
-   {
-    "id": "3975",
-    "name": "Stephen Curry",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Elbow",
-    "date": "2026-12-25",
-    "returns": "2026-12-25"
-   },
-   {
     "id": "4432171",
     "name": "Moses Moody",
     "pos": "G",
@@ -376,15 +358,6 @@
   ],
   "IND": [
    {
-    "id": "5105854",
-    "name": "Braden Smith",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Illness",
-    "date": "2026-12-25",
-    "returns": "2026-12-26"
-   },
-   {
     "id": "4396993",
     "name": "Tyrese Haliburton",
     "pos": "G",
@@ -414,31 +387,22 @@
   ],
   "LAC": [
    {
-    "id": "4432170",
-    "name": "Isaiah Jackson",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Illness",
-    "date": "2026-12-25",
-    "returns": "2026-12-26"
-   },
-   {
-    "id": "5254165",
-    "name": "Keaton Wagler",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Groin Soreness",
-    "date": "2026-12-25",
-    "returns": "2026-12-26"
-   },
-   {
     "id": "4396907",
     "name": "Darius Garland",
     "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Ankle Not Specified",
-    "date": "2026-12-24",
-    "returns": "2026-12-26"
+    "status": "Out",
+    "detail": "Ankle Sprain",
+    "date": "2026-12-26",
+    "returns": "2026-12-27"
+   },
+   {
+    "id": "4432170",
+    "name": "Isaiah Jackson",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Illness",
+    "date": "2026-12-26",
+    "returns": "2026-12-27"
    },
    {
     "id": "6580",
@@ -477,8 +441,8 @@
     "pos": "C",
     "status": "Out",
     "detail": "Ankle Sprain",
-    "date": "2026-12-22",
-    "returns": "2026-12-26"
+    "date": "2026-12-26",
+    "returns": "2026-12-27"
    },
    {
     "id": "5231919",
@@ -578,36 +542,36 @@
     "id": "4433247",
     "name": "Jonathan Kuminga",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Foot",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "returns": "2026-12-27"
    },
    {
-    "id": "3934673",
-    "name": "Donte DiVincenzo",
+    "id": "4432247",
+    "name": "Jaylen Clark",
     "pos": "G",
-    "status": "Out",
-    "detail": "Achilles Surgery",
-    "date": "2026-12-24",
-    "returns": "2026-12-25"
+    "status": "Day-To-Day",
+    "detail": "Hamstring Soreness",
+    "date": "2026-12-26",
+    "returns": "2026-12-27"
    },
    {
     "id": "4432847",
     "name": "Terrence Shannon Jr.",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Wrist Bruise",
-    "date": "2026-12-24",
+    "date": "2026-12-26",
     "returns": "2026-12-27"
    },
    {
     "id": "4592492",
     "name": "Bones Hyland",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Ankle Sprain",
-    "date": "2026-12-24",
+    "date": "2026-12-26",
     "returns": "2026-12-27"
    },
    {
@@ -645,15 +609,6 @@
     "pos": "G",
     "status": "Out",
     "detail": "Foot Plantar Fasciitis",
-    "date": "2026-12-25",
-    "returns": "2026-12-26"
-   },
-   {
-    "id": "4395628",
-    "name": "Zion Williamson",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Personal",
     "date": "2026-12-25",
     "returns": "2026-12-26"
    }
@@ -830,6 +785,15 @@
   ],
   "PHX": [
    {
+    "id": "4278585",
+    "name": "Collin Gillespie",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Ankle Sprain",
+    "date": "2026-12-25",
+    "returns": "2026-12-26"
+   },
+   {
     "id": "3155526",
     "name": "Dillon Brooks",
     "pos": "F",
@@ -846,15 +810,6 @@
     "detail": "Ankle",
     "date": "2026-12-24",
     "returns": "2026-12-30"
-   },
-   {
-    "id": "4278585",
-    "name": "Collin Gillespie",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Ankle Sprain",
-    "date": "2026-12-24",
-    "returns": "2026-12-26"
    },
    {
     "id": "4701232",
@@ -1010,6 +965,24 @@
    }
   ],
   "UTA": [
+   {
+    "id": "4066336",
+    "name": "Lauri Markkanen",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Calf Bruise",
+    "date": "2026-12-26",
+    "returns": "2026-12-26"
+   },
+   {
+    "id": "3102530",
+    "name": "Jusuf Nurkic",
+    "pos": "C",
+    "status": "Day-To-Day",
+    "detail": "Foot",
+    "date": "2026-12-26",
+    "returns": "2026-12-26"
+   },
    {
     "id": "4432811",
     "name": "Josh Green",

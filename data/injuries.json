@@ -85,8 +85,17 @@
     "name": "Coby White",
     "pos": "G",
     "status": "Out",
-    "detail": "Groin",
-    "date": "2026-12-25",
+    "detail": "Groin Strain",
+    "date": "2026-12-26",
+    "returns": "2026-12-29"
+   },
+   {
+    "id": "3135045",
+    "name": "Grayson Allen",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Knee Inflammation",
+    "date": "2026-12-26",
     "returns": "2026-12-27"
    },
    {
@@ -97,15 +106,6 @@
     "detail": "Concussion",
     "date": "2026-12-25",
     "returns": "2026-12-27"
-   },
-   {
-    "id": "3135045",
-    "name": "Grayson Allen",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Knee Inflammation",
-    "date": "2026-12-25",
-    "returns": "2026-12-26"
    },
    {
     "id": "5061575",

@@ -66,17 +66,6 @@
     "returns": "2027-07-01"
    }
   ],
-  "BOS": [
-   {
-    "id": "4702745",
-    "name": "Amari Williams",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Teeth Surgery",
-    "date": "2026-12-26",
-    "returns": "2026-12-28"
-   }
-  ],
   "BKN": [
    {
     "id": "5279130",
@@ -253,6 +242,15 @@
   ],
   "DET": [
    {
+    "id": "4397882",
+    "name": "Tolu Smith",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Knee Sprain",
+    "date": "2026-12-27",
+    "returns": "2026-12-30"
+   },
+   {
     "id": "2990962",
     "name": "Taurean Prince",
     "pos": "F",
@@ -260,15 +258,6 @@
     "detail": "Knee Surgery",
     "date": "2026-12-27",
     "returns": "2027-01-05"
-   },
-   {
-    "id": "4397882",
-    "name": "Tolu Smith",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Knee Sprain",
-    "date": "2026-12-27",
-    "returns": "2026-12-27"
    },
    {
     "id": "3908845",
@@ -412,11 +401,11 @@
   ],
   "LAC": [
    {
-    "id": "4396907",
-    "name": "Darius Garland",
-    "pos": "G",
+    "id": "5075626",
+    "name": "Baba Miller",
+    "pos": "F",
     "status": "Day-To-Day",
-    "detail": "Ankle Sprain",
+    "detail": "Foot Soreness",
     "date": "2026-12-27",
     "returns": "2026-12-27"
    },
@@ -426,8 +415,26 @@
     "pos": "F",
     "status": "Out",
     "detail": "Illness",
-    "date": "2026-12-26",
-    "returns": "2026-12-27"
+    "date": "2026-12-27",
+    "returns": "2026-12-29"
+   },
+   {
+    "id": "3913176",
+    "name": "Brandon Ingram",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Heel",
+    "date": "2026-12-27",
+    "returns": "2026-12-29"
+   },
+   {
+    "id": "4396907",
+    "name": "Darius Garland",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Ankle Sprain",
+    "date": "2026-12-27",
+    "returns": "2026-12-29"
    },
    {
     "id": "6580",
@@ -470,12 +477,30 @@
   ],
   "MEM": [
    {
+    "id": "4431785",
+    "name": "Scotty Pippen Jr.",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Back Soreness",
+    "date": "2026-12-27",
+    "returns": "2026-12-27"
+   },
+   {
     "id": "4593016",
     "name": "Quinten Post",
     "pos": "C",
     "status": "Out",
     "detail": "Ankle Sprain",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
+    "returns": "2026-12-29"
+   },
+   {
+    "id": "4594326",
+    "name": "Kris Murray",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Back Soreness",
+    "date": "2026-12-27",
     "returns": "2026-12-27"
    },
    {
@@ -638,15 +663,6 @@
     "returns": "2026-12-30"
    },
    {
-    "id": "3914044",
-    "name": "Landry Shamet",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Calf Strain",
-    "date": "2026-12-26",
-    "returns": "2026-12-27"
-   },
-   {
     "id": "4431823",
     "name": "Miles McBride",
     "pos": "G",
@@ -750,15 +766,6 @@
     "returns": "2026-12-29"
    },
    {
-    "id": "4397140",
-    "name": "Kevin Porter Jr.",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Hip Soreness",
-    "date": "2026-12-27",
-    "returns": "2026-12-27"
-   },
-   {
     "id": "4566434",
     "name": "Franz Wagner",
     "pos": "F",
@@ -814,6 +821,15 @@
    }
   ],
   "PHI": [
+   {
+    "id": "1966",
+    "name": "LeBron James",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Back",
+    "date": "2026-12-27",
+    "returns": "2026-12-29"
+   },
    {
     "id": "3059318",
     "name": "Joel Embiid",
@@ -934,8 +950,17 @@
     "id": "3134916",
     "name": "Jordan McLaughlin",
     "pos": "G",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Illness",
+    "date": "2026-12-27",
+    "returns": "2026-12-29"
+   },
+   {
+    "id": "4845367",
+    "name": "Stephon Castle",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Biceps Bruise",
     "date": "2026-12-27",
     "returns": "2026-12-27"
    },
@@ -1001,8 +1026,8 @@
     "pos": "F",
     "status": "Out",
     "detail": "Ankle Sprain",
-    "date": "2026-12-21",
-    "returns": "2026-12-28"
+    "date": "2026-12-27",
+    "returns": "2026-12-30"
    },
    {
     "id": "4433134",
@@ -1010,8 +1035,8 @@
     "pos": "F",
     "status": "Out",
     "detail": "Knee",
-    "date": "2026-12-20",
-    "returns": "2026-12-28"
+    "date": "2026-12-27",
+    "returns": "2026-12-30"
    },
    {
     "id": "6450",
@@ -1061,15 +1086,6 @@
     "detail": "Hip Pinched Nerve",
     "date": "2026-12-27",
     "returns": "2027-01-05"
-   },
-   {
-    "id": "5144126",
-    "name": "Will Riley",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Head",
-    "date": "2026-12-27",
-    "returns": "2026-12-27"
    },
    {
     "id": "5174563",

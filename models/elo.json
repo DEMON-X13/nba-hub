@@ -2889,16 +2889,16 @@
  },
  "upcoming": {
   "2027_20261227_ATL_SAS": {
-   "pHome": 0.8537,
-   "spread": -13.6
+   "pHome": 0.7417,
+   "spread": -8.2
   },
   "2027_20261227_BKN_NYK": {
    "pHome": 0.7879,
    "spread": -10.1
   },
   "2027_20261227_CHA_MIA": {
-   "pHome": 0.7569,
-   "spread": -8.8
+   "pHome": 0.8028,
+   "spread": -10.9
   },
   "2027_20261227_IND_DEN": {
    "pHome": 0.771,
@@ -2929,12 +2929,12 @@
    "spread": -2
   },
   "2027_20261227_UTA_SAC": {
-   "pHome": 0.5149,
-   "spread": -0.5
+   "pHome": 0.5218,
+   "spread": -0.7
   },
   "2027_20261227_WAS_CLE": {
-   "pHome": 0.7545,
-   "spread": -8.7
+   "pHome": 0.7625,
+   "spread": -9
   },
   "2027_20261228_CLE_BOS": {
    "pHome": 0.7778,
@@ -3840,5 +3840,5 @@
  "status": {
   "ok": true
  },
- "generated": "2026-12-27T17:24Z"
+ "generated": "2026-12-27T18:29Z"
 }

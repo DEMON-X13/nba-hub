@@ -2097,7 +2097,7 @@
     "name": "Caris LeVert",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5214989",
@@ -2146,7 +2146,7 @@
     "name": "Kel'el Ware",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    }
   ],
   "MIN": [

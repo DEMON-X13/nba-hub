@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "teams": {
   "ATL": [
    {
@@ -540,7 +540,7 @@
     "name": "Noa Essengue",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4871145",
@@ -631,7 +631,7 @@
     "name": "Caleb Wilson",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    }
   ],
   "CLE": [
@@ -768,7 +768,7 @@
     "name": "Tarik Biberovic",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4432582",
@@ -852,7 +852,7 @@
     "name": "Naji Marshall",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3138160",
@@ -1017,7 +1017,7 @@
     "name": "John Collins",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4432166",
@@ -1166,7 +1166,7 @@
     "name": "Stephen Curry",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "6589",
@@ -1643,7 +1643,7 @@
     "name": "Cameron Carr",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5105817",
@@ -2183,7 +2183,7 @@
     "name": "Donte DiVincenzo",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4397002",
@@ -2532,7 +2532,7 @@
     "name": "Alex Caruso",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4702384",
@@ -2553,14 +2553,14 @@
     "name": "Shai Gilgeous-Alexander",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4222252",
     "name": "Isaiah Hartenstein",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4433255",
@@ -2744,7 +2744,7 @@
     "name": "Kevin Porter Jr.",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5239561",
@@ -2944,7 +2944,7 @@
     "name": "Collin Gillespie",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4278402",
@@ -3484,7 +3484,7 @@
     "name": "Jakob Poeltl",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4395724",
@@ -3773,35 +3773,35 @@
   ]
  },
  "asOf": {
-  "ATL": "2026-12-26",
-  "BOS": "2026-12-26",
-  "BKN": "2026-12-26",
-  "CHA": "2026-12-26",
-  "CHI": "2026-12-26",
-  "CLE": "2026-12-26",
-  "DAL": "2026-12-26",
-  "DEN": "2026-12-26",
-  "DET": "2026-12-26",
-  "GSW": "2026-12-26",
-  "HOU": "2026-12-26",
-  "IND": "2026-12-26",
-  "LAC": "2026-12-26",
-  "LAL": "2026-12-26",
-  "MEM": "2026-12-26",
-  "MIA": "2026-12-26",
-  "MIL": "2026-12-26",
-  "MIN": "2026-12-26",
-  "NOP": "2026-12-26",
-  "NYK": "2026-12-26",
-  "OKC": "2026-12-26",
-  "ORL": "2026-12-26",
-  "PHI": "2026-12-26",
-  "PHX": "2026-12-26",
-  "POR": "2026-12-26",
-  "SAC": "2026-12-26",
-  "SAS": "2026-12-26",
-  "TOR": "2026-12-26",
-  "UTA": "2026-12-26",
-  "WAS": "2026-12-26"
+  "ATL": "2026-12-27",
+  "BOS": "2026-12-27",
+  "BKN": "2026-12-27",
+  "CHA": "2026-12-27",
+  "CHI": "2026-12-27",
+  "CLE": "2026-12-27",
+  "DAL": "2026-12-27",
+  "DEN": "2026-12-27",
+  "DET": "2026-12-27",
+  "GSW": "2026-12-27",
+  "HOU": "2026-12-27",
+  "IND": "2026-12-27",
+  "LAC": "2026-12-27",
+  "LAL": "2026-12-27",
+  "MEM": "2026-12-27",
+  "MIA": "2026-12-27",
+  "MIL": "2026-12-27",
+  "MIN": "2026-12-27",
+  "NOP": "2026-12-27",
+  "NYK": "2026-12-27",
+  "OKC": "2026-12-27",
+  "ORL": "2026-12-27",
+  "PHI": "2026-12-27",
+  "PHX": "2026-12-27",
+  "POR": "2026-12-27",
+  "SAC": "2026-12-27",
+  "SAS": "2026-12-27",
+  "TOR": "2026-12-27",
+  "UTA": "2026-12-27",
+  "WAS": "2026-12-27"
  }
 }

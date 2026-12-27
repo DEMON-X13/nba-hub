@@ -3,6 +3,15 @@
  "teams": {
   "ATL": [
    {
+    "id": "4280151",
+    "name": "Corey Kispert",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Personal",
+    "date": "2026-12-27",
+    "returns": "2026-12-29"
+   },
+   {
     "id": "4397183",
     "name": "Aaron Wiggins",
     "pos": "G",
@@ -159,6 +168,15 @@
   ],
   "DAL": [
    {
+    "id": "4683688",
+    "name": "Dereck Lively II",
+    "pos": "C",
+    "status": "Out",
+    "detail": "Foot Surgery",
+    "date": "2026-12-27",
+    "returns": "2026-12-29"
+   },
+   {
     "id": "5106040",
     "name": "Tobi Lawal",
     "pos": "F",
@@ -183,15 +201,6 @@
     "status": "Out",
     "detail": "Knee Sprain",
     "date": "2026-12-23",
-    "returns": "2026-12-29"
-   },
-   {
-    "id": "4683688",
-    "name": "Dereck Lively II",
-    "pos": "C",
-    "status": "Out",
-    "detail": "Foot Surgery",
-    "date": "2026-12-21",
     "returns": "2026-12-29"
    },
    {
@@ -244,13 +253,40 @@
   ],
   "DET": [
    {
+    "id": "2990962",
+    "name": "Taurean Prince",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Knee Surgery",
+    "date": "2026-12-27",
+    "returns": "2027-01-05"
+   },
+   {
+    "id": "4397882",
+    "name": "Tolu Smith",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Knee Sprain",
+    "date": "2026-12-27",
+    "returns": "2026-12-27"
+   },
+   {
     "id": "3908845",
     "name": "John Collins",
     "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Ankle",
+    "status": "Out",
+    "detail": "Ankle Sprain",
     "date": "2026-12-27",
-    "returns": "2026-12-27"
+    "returns": "2026-12-30"
+   },
+   {
+    "id": "4433621",
+    "name": "Jalen Duren",
+    "pos": "C",
+    "status": "Out",
+    "detail": "Hamstring",
+    "date": "2026-12-27",
+    "returns": "2026-12-30"
    },
    {
     "id": "4432166",
@@ -260,24 +296,6 @@
     "detail": "Knee",
     "date": "2026-12-26",
     "returns": "2027-01-10"
-   },
-   {
-    "id": "4433621",
-    "name": "Jalen Duren",
-    "pos": "C",
-    "status": "Out",
-    "detail": "Hamstring",
-    "date": "2026-12-25",
-    "returns": "2026-12-27"
-   },
-   {
-    "id": "2990962",
-    "name": "Taurean Prince",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Knee Surgery",
-    "date": "2026-11-24",
-    "returns": "2026-12-27"
    }
   ],
   "GSW": [
@@ -327,18 +345,43 @@
     "returns": "2027-01-02"
    }
   ],
-  "HOU": [
-   {
-    "id": "4432639",
-    "name": "Jabari Smith Jr.",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Ankle Sprain",
-    "date": "2026-12-26",
-    "returns": "2026-12-27"
-   }
-  ],
   "IND": [
+   {
+    "id": "2530530",
+    "name": "T.J. McConnell",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Hamstring",
+    "date": "2026-12-27",
+    "returns": "2026-12-27"
+   },
+   {
+    "id": "5157066",
+    "name": "Johnny Furphy",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Knee",
+    "date": "2026-12-27",
+    "returns": "2026-12-27"
+   },
+   {
+    "id": "4396909",
+    "name": "Aaron Nesmith",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Ankle Soreness",
+    "date": "2026-12-27",
+    "returns": "2026-12-29"
+   },
+   {
+    "id": "3149673",
+    "name": "Pascal Siakam",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Personal",
+    "date": "2026-12-27",
+    "returns": "2026-12-29"
+   },
    {
     "id": "4396993",
     "name": "Tyrese Haliburton",
@@ -778,7 +821,7 @@
     "status": "Out",
     "detail": "Ankle Sprain",
     "date": "2026-12-27",
-    "returns": "2026-12-29"
+    "returns": "2026-12-27"
    },
    {
     "id": "4871141",
@@ -820,6 +863,15 @@
    }
   ],
   "POR": [
+   {
+    "id": "4066211",
+    "name": "Robert Williams III",
+    "pos": "C",
+    "status": "Out",
+    "detail": "Rest",
+    "date": "2026-12-27",
+    "returns": "2026-12-29"
+   },
    {
     "id": "6606",
     "name": "Damian Lillard",
@@ -878,6 +930,15 @@
    }
   ],
   "SAS": [
+   {
+    "id": "3134916",
+    "name": "Jordan McLaughlin",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Illness",
+    "date": "2026-12-27",
+    "returns": "2026-12-27"
+   },
    {
     "id": "5104157",
     "name": "Victor Wembanyama",

@@ -1394,7 +1394,7 @@
     "name": "Johnny Furphy",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4396993",
@@ -1443,7 +1443,7 @@
     "name": "Aaron Nesmith",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3133603",
@@ -1492,7 +1492,7 @@
     "name": "Jarace Walker",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4683935",
@@ -1550,7 +1550,7 @@
     "name": "Brandon Ingram",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4432170",

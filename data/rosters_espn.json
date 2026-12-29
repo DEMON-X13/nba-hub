@@ -1294,7 +1294,7 @@
     "name": "Tari Eason",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5105553",
@@ -2730,7 +2730,7 @@
     "name": "Jase Richardson",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4432165",

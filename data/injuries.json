@@ -79,6 +79,24 @@
   ],
   "CHA": [
    {
+    "id": "5061575",
+    "name": "Kon Knueppel",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Hamstring Strain",
+    "date": "2026-12-29",
+    "returns": "2027-01-07"
+   },
+   {
+    "id": "4395651",
+    "name": "Coby White",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Groin Strain",
+    "date": "2026-12-29",
+    "returns": "2027-01-07"
+   },
+   {
     "id": "4433249",
     "name": "Moussa Diabate",
     "pos": "F",
@@ -88,15 +106,6 @@
     "returns": "2026-12-29"
    },
    {
-    "id": "4395651",
-    "name": "Coby White",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Groin Strain",
-    "date": "2026-12-28",
-    "returns": "2026-12-31"
-   },
-   {
     "id": "4396971",
     "name": "Naz Reid",
     "pos": "C",
@@ -104,15 +113,6 @@
     "detail": "Knee Tendinitis",
     "date": "2026-12-28",
     "returns": "2026-12-29"
-   },
-   {
-    "id": "5061575",
-    "name": "Kon Knueppel",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Hamstring Strain",
-    "date": "2026-12-20",
-    "returns": "2026-12-31"
    }
   ],
   "CHI": [
@@ -152,7 +152,7 @@
     "status": "Out",
     "detail": "Ankle",
     "date": "2026-12-23",
-    "returns": "2026-12-31"
+    "returns": "2027-01-02"
    },
    {
     "id": "5106268",
@@ -350,6 +350,17 @@
     "detail": "Knee Surgery",
     "date": "2026-12-11",
     "returns": "2027-01-15"
+   }
+  ],
+  "HOU": [
+   {
+    "id": "4433192",
+    "name": "Tari Eason",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Thigh",
+    "date": "2026-12-29",
+    "returns": "2026-12-29"
    }
   ],
   "IND": [
@@ -604,7 +615,7 @@
     "status": "Out",
     "detail": "Wrist Bruise",
     "date": "2026-12-28",
-    "returns": "2026-12-31"
+    "returns": "2027-01-05"
    },
    {
     "id": "4592492",
@@ -642,7 +653,7 @@
     "status": "Out",
     "detail": "Calf Strain",
     "date": "2026-12-26",
-    "returns": "2026-12-30"
+    "returns": "2027-01-02"
    },
    {
     "id": "4431823",
@@ -730,15 +741,6 @@
     "returns": "2027-01-05"
    },
    {
-    "id": "5239561",
-    "name": "Jase Richardson",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Concussion",
-    "date": "2026-12-28",
-    "returns": "2026-12-29"
-   },
-   {
     "id": "4566434",
     "name": "Franz Wagner",
     "pos": "F",
@@ -821,7 +823,7 @@
     "status": "Out",
     "detail": "Knee Strain",
     "date": "2026-12-24",
-    "returns": "2026-12-30"
+    "returns": "2027-01-02"
    },
    {
     "id": "5041953",
@@ -830,7 +832,7 @@
     "status": "Out",
     "detail": "Ankle",
     "date": "2026-12-24",
-    "returns": "2026-12-30"
+    "returns": "2027-01-02"
    },
    {
     "id": "4701232",
@@ -1020,7 +1022,7 @@
     "status": "Out",
     "detail": "Ankle Sprain",
     "date": "2026-12-26",
-    "returns": "2026-12-30"
+    "returns": "2027-01-01"
    },
    {
     "id": "5041955",
@@ -1033,6 +1035,15 @@
    }
   ],
   "WAS": [
+   {
+    "id": "3102531",
+    "name": "Kristaps Porzingis",
+    "pos": "C",
+    "status": "Out",
+    "detail": "Illness",
+    "date": "2026-12-29",
+    "returns": "2027-01-15"
+   },
    {
     "id": "4432171",
     "name": "Moses Moody",

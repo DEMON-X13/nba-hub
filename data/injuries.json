@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "teams": {
   "ATL": [
    {
@@ -204,6 +204,15 @@
   ],
   "DEN": [
    {
+    "id": "3936099",
+    "name": "Derrick Jones Jr.",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Groin Strain",
+    "date": "2026-12-29",
+    "returns": "2026-12-31"
+   },
+   {
     "id": "4066648",
     "name": "Rui Hachimura",
     "pos": "F",
@@ -280,21 +289,39 @@
   ],
   "GSW": [
    {
+    "id": "6589",
+    "name": "Draymond Green",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Rest",
+    "date": "2026-12-29",
+    "returns": "2026-12-30"
+   },
+   {
+    "id": "3213",
+    "name": "Al Horford",
+    "pos": "C",
+    "status": "Day-To-Day",
+    "detail": "Rest",
+    "date": "2026-12-29",
+    "returns": "2026-12-30"
+   },
+   {
     "id": "3975",
     "name": "Stephen Curry",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Knee Bruise",
     "date": "2026-12-29",
     "returns": "2026-12-30"
    },
    {
-    "id": "6589",
-    "name": "Draymond Green",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Rest",
-    "date": "2026-12-28",
+    "id": "4897262",
+    "name": "Will Richard",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Back",
+    "date": "2026-12-29",
     "returns": "2026-12-30"
    },
    {
@@ -303,15 +330,6 @@
     "pos": "G",
     "status": "Out",
     "detail": "Knee Soreness",
-    "date": "2026-12-28",
-    "returns": "2026-12-30"
-   },
-   {
-    "id": "3213",
-    "name": "Al Horford",
-    "pos": "C",
-    "status": "Out",
-    "detail": "Rest",
     "date": "2026-12-28",
     "returns": "2026-12-30"
    },
@@ -492,7 +510,7 @@
     "status": "Day-To-Day",
     "detail": "Toe Sprain",
     "date": "2026-12-15",
-    "returns": "2026-12-28"
+    "returns": "2026-12-30"
    },
    {
     "id": "4065733",
@@ -553,6 +571,15 @@
   ],
   "MIN": [
    {
+    "id": "4432247",
+    "name": "Jaylen Clark",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Hamstring Strain",
+    "date": "2026-12-29",
+    "returns": "2026-12-31"
+   },
+   {
     "id": "4433247",
     "name": "Jonathan Kuminga",
     "pos": "F",
@@ -569,15 +596,6 @@
     "detail": "Knee Sprain",
     "date": "2026-12-28",
     "returns": "2027-01-05"
-   },
-   {
-    "id": "4432247",
-    "name": "Jaylen Clark",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Hamstring Strain",
-    "date": "2026-12-28",
-    "returns": "2026-12-31"
    },
    {
     "id": "4432847",
@@ -955,7 +973,7 @@
     "status": "Out",
     "detail": "Ankle Sprain",
     "date": "2026-12-27",
-    "returns": "2026-12-30"
+    "returns": "2027-01-05"
    },
    {
     "id": "6450",

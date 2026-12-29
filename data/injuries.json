@@ -3,15 +3,6 @@
  "teams": {
   "ATL": [
    {
-    "id": "2490149",
-    "name": "CJ McCollum",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Calf Strain",
-    "date": "2026-12-29",
-    "returns": "2026-12-29"
-   },
-   {
     "id": "4712863",
     "name": "Mouhamed Gueye",
     "pos": "F",
@@ -39,15 +30,6 @@
     "returns": "2027-01-07"
    },
    {
-    "id": "4280151",
-    "name": "Corey Kispert",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Personal",
-    "date": "2026-12-28",
-    "returns": "2026-12-29"
-   },
-   {
     "id": "4873201",
     "name": "Asa Newell",
     "pos": "F",
@@ -64,6 +46,17 @@
     "detail": "Knee",
     "date": "2026-09-21",
     "returns": "2027-07-01"
+   }
+  ],
+  "BOS": [
+   {
+    "id": "4433188",
+    "name": "Devin Carter",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Wrist",
+    "date": "2026-12-29",
+    "returns": "2026-12-30"
    }
   ],
   "BKN": [
@@ -251,6 +244,24 @@
   ],
   "DET": [
    {
+    "id": "4397882",
+    "name": "Tolu Smith",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Knee Sprain",
+    "date": "2026-12-29",
+    "returns": "2026-12-30"
+   },
+   {
+    "id": "4433621",
+    "name": "Jalen Duren",
+    "pos": "C",
+    "status": "Out",
+    "detail": "Hamstring",
+    "date": "2026-12-29",
+    "returns": "2026-12-30"
+   },
+   {
     "id": "3908845",
     "name": "John Collins",
     "pos": "F",
@@ -260,15 +271,6 @@
     "returns": "2027-01-05"
    },
    {
-    "id": "4397882",
-    "name": "Tolu Smith",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Knee Sprain",
-    "date": "2026-12-28",
-    "returns": "2026-12-30"
-   },
-   {
     "id": "2990962",
     "name": "Taurean Prince",
     "pos": "F",
@@ -276,15 +278,6 @@
     "detail": "Knee Surgery",
     "date": "2026-12-27",
     "returns": "2027-01-05"
-   },
-   {
-    "id": "4433621",
-    "name": "Jalen Duren",
-    "pos": "C",
-    "status": "Out",
-    "detail": "Hamstring",
-    "date": "2026-12-27",
-    "returns": "2026-12-30"
    },
    {
     "id": "4432166",
@@ -636,6 +629,17 @@
     "returns": "2027-01-18"
    }
   ],
+  "NOP": [
+   {
+    "id": "4397136",
+    "name": "Saddiq Bey",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Illness",
+    "date": "2026-12-29",
+    "returns": "2026-12-30"
+   }
+  ],
   "NYK": [
    {
     "id": "4838721",
@@ -782,7 +786,7 @@
     "id": "3917376",
     "name": "Jaylen Brown",
     "pos": "G",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Hamstring",
     "date": "2026-12-29",
     "returns": "2026-12-30"
@@ -845,15 +849,6 @@
    }
   ],
   "POR": [
-   {
-    "id": "6606",
-    "name": "Damian Lillard",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Calf Soreness",
-    "date": "2026-12-29",
-    "returns": "2026-12-29"
-   },
    {
     "id": "5105565",
     "name": "Donovan Clingan",
@@ -969,6 +964,24 @@
   ],
   "TOR": [
    {
+    "id": "4432586",
+    "name": "Nate Bittle",
+    "pos": "C",
+    "status": "Day-To-Day",
+    "detail": "Lower Leg Inflammation",
+    "date": "2026-12-29",
+    "returns": "2026-12-30"
+   },
+   {
+    "id": "4395724",
+    "name": "Immanuel Quickley",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Finger",
+    "date": "2026-12-29",
+    "returns": "2026-12-30"
+   },
+   {
     "id": "4433134",
     "name": "Scottie Barnes",
     "pos": "F",
@@ -1036,6 +1049,15 @@
   ],
   "WAS": [
    {
+    "id": "5144126",
+    "name": "Will Riley",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Head",
+    "date": "2026-12-29",
+    "returns": "2026-12-30"
+   },
+   {
     "id": "3102531",
     "name": "Kristaps Porzingis",
     "pos": "C",
@@ -1068,15 +1090,6 @@
     "pos": "F",
     "status": "Day-To-Day",
     "detail": "Groin Soreness",
-    "date": "2026-12-28",
-    "returns": "2026-12-30"
-   },
-   {
-    "id": "5144126",
-    "name": "Will Riley",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Head",
     "date": "2026-12-28",
     "returns": "2026-12-30"
    },

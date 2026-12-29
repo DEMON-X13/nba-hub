@@ -2816,7 +2816,7 @@
     "name": "Joel Embiid",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3904625",
@@ -3128,7 +3128,7 @@
     "name": "Robert Williams III",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4706557",

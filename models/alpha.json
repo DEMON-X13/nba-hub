@@ -2930,16 +2930,16 @@
    "spread": -9.2
   },
   "2027_20261228_MIN_DEN": {
-   "pHome": 0.6473,
-   "spread": -4.6
+   "pHome": 0.6201,
+   "spread": -3.7
   },
   "2027_20261228_NOP_TOR": {
    "pHome": 0.6291,
    "spread": -4
   },
   "2027_20261229_BKN_POR": {
-   "pHome": 0.7007,
-   "spread": -6.5
+   "pHome": 0.7606,
+   "spread": -8.8
   },
   "2027_20261229_CHI_ATL": {
    "pHome": 0.6483,
@@ -2966,8 +2966,8 @@
    "spread": -1.5
   },
   "2027_20261229_PHI_SAC": {
-   "pHome": 0.2319,
-   "spread": 9.2
+   "pHome": 0.2355,
+   "spread": 9
   },
   "2027_20261229_SAS_MEM": {
    "pHome": 0.3607,
@@ -3861,5 +3861,5 @@
  "status": {
   "ok": true
  },
- "generated": "2026-12-29T00:39Z"
+ "generated": "2026-12-29T02:25Z"
 }

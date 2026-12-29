@@ -204,6 +204,15 @@
   ],
   "DEN": [
    {
+    "id": "4066648",
+    "name": "Rui Hachimura",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Illness",
+    "date": "2026-12-29",
+    "returns": "2026-12-31"
+   },
+   {
     "id": "4698719",
     "name": "Trevon Brazile",
     "pos": "F",
@@ -220,15 +229,6 @@
     "detail": "Thumb Sprain",
     "date": "2026-12-28",
     "returns": "2027-01-05"
-   },
-   {
-    "id": "4066648",
-    "name": "Rui Hachimura",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Illness",
-    "date": "2026-12-28",
-    "returns": "2026-12-28"
    }
   ],
   "DET": [
@@ -280,6 +280,15 @@
   ],
   "GSW": [
    {
+    "id": "3975",
+    "name": "Stephen Curry",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Knee Bruise",
+    "date": "2026-12-29",
+    "returns": "2026-12-30"
+   },
+   {
     "id": "6589",
     "name": "Draymond Green",
     "pos": "F",
@@ -303,15 +312,6 @@
     "pos": "C",
     "status": "Out",
     "detail": "Rest",
-    "date": "2026-12-28",
-    "returns": "2026-12-30"
-   },
-   {
-    "id": "3975",
-    "name": "Stephen Curry",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Knee",
     "date": "2026-12-28",
     "returns": "2026-12-30"
    },
@@ -439,22 +439,22 @@
   ],
   "LAL": [
    {
-    "id": "5113969",
-    "name": "Cameron Carr",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Hip Bruise",
-    "date": "2026-12-28",
-    "returns": "2026-12-29"
-   },
-   {
     "id": "3945274",
     "name": "Luka Doncic",
     "pos": "G",
     "status": "Day-To-Day",
     "detail": "Quadriceps Bruise",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "returns": "2026-12-29"
+   },
+   {
+    "id": "5113969",
+    "name": "Cameron Carr",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Hip Bruise",
+    "date": "2026-12-29",
+    "returns": "2026-12-31"
    }
   ],
   "MEM": [
@@ -759,12 +759,21 @@
   ],
   "PHI": [
    {
+    "id": "3059318",
+    "name": "Joel Embiid",
+    "pos": "C",
+    "status": "Day-To-Day",
+    "detail": "Ankle Sprain",
+    "date": "2026-12-29",
+    "returns": "2026-12-29"
+   },
+   {
     "id": "1966",
     "name": "LeBron James",
     "pos": "F",
     "status": "Day-To-Day",
     "detail": "Back",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "returns": "2026-12-29"
    },
    {
@@ -808,21 +817,12 @@
   ],
   "POR": [
    {
-    "id": "4066211",
-    "name": "Robert Williams III",
-    "pos": "C",
-    "status": "Day-To-Day",
-    "detail": "Rest",
-    "date": "2026-12-28",
-    "returns": "2026-12-29"
-   },
-   {
     "id": "5105565",
     "name": "Donovan Clingan",
     "pos": "C",
     "status": "Day-To-Day",
-    "detail": "Ankle",
-    "date": "2026-12-28",
+    "detail": "Ankle Sprain",
+    "date": "2026-12-29",
     "returns": "2026-12-29"
    },
    {
@@ -831,8 +831,8 @@
     "pos": "G",
     "status": "Out",
     "detail": "Calf Soreness",
-    "date": "2026-12-15",
-    "returns": "2027-01-02"
+    "date": "2026-12-29",
+    "returns": "2026-12-29"
    },
    {
     "id": "4578893",
@@ -858,10 +858,10 @@
     "id": "4395650",
     "name": "Leaky Black",
     "pos": "F",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Ankle Soreness",
-    "date": "2026-12-28",
-    "returns": "2026-12-29"
+    "date": "2026-12-29",
+    "returns": "2026-12-31"
    },
    {
     "id": "4594327",

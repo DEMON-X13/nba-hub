@@ -3,6 +3,24 @@
  "teams": {
   "ATL": [
    {
+    "id": "4712863",
+    "name": "Mouhamed Gueye",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Foot Fracture",
+    "date": "2026-12-28",
+    "returns": "2027-01-11"
+   },
+   {
+    "id": "4397183",
+    "name": "Aaron Wiggins",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Achilles Tendinitis",
+    "date": "2026-12-28",
+    "returns": "2027-01-07"
+   },
+   {
     "id": "4701230",
     "name": "Jalen Johnson",
     "pos": "F",
@@ -28,24 +46,6 @@
     "detail": "Calf Strain",
     "date": "2026-12-28",
     "returns": "2026-12-29"
-   },
-   {
-    "id": "4712863",
-    "name": "Mouhamed Gueye",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Foot Fracture",
-    "date": "2026-12-28",
-    "returns": "2027-01-11"
-   },
-   {
-    "id": "4397183",
-    "name": "Aaron Wiggins",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Achilles Tendinitis",
-    "date": "2026-12-19",
-    "returns": "2027-01-07"
    },
    {
     "id": "4873201",
@@ -459,21 +459,21 @@
   ],
   "MEM": [
    {
+    "id": "4593016",
+    "name": "Quinten Post",
+    "pos": "C",
+    "status": "Out",
+    "detail": "Ankle Sprain",
+    "date": "2026-12-28",
+    "returns": "2027-01-03"
+   },
+   {
     "id": "4594326",
     "name": "Kris Murray",
     "pos": "F",
     "status": "Day-To-Day",
     "detail": "Back Soreness",
     "date": "2026-12-28",
-    "returns": "2026-12-29"
-   },
-   {
-    "id": "4593016",
-    "name": "Quinten Post",
-    "pos": "C",
-    "status": "Out",
-    "detail": "Ankle Sprain",
-    "date": "2026-12-27",
     "returns": "2026-12-29"
    },
    {
@@ -638,40 +638,13 @@
   ],
   "OKC": [
    {
-    "id": "4222252",
-    "name": "Isaiah Hartenstein",
-    "pos": "C",
-    "status": "Day-To-Day",
-    "detail": "Back Soreness",
-    "date": "2026-12-27",
-    "returns": "2026-12-29"
-   },
-   {
-    "id": "4278073",
-    "name": "Shai Gilgeous-Alexander",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Ankle Sprain",
-    "date": "2026-12-27",
-    "returns": "2026-12-29"
-   },
-   {
-    "id": "2991350",
-    "name": "Alex Caruso",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness.",
-    "date": "2026-12-27",
-    "returns": ""
-   },
-   {
     "id": "4432823",
     "name": "Jaylin Williams",
     "pos": "F",
     "status": "Out",
     "detail": "Illness",
-    "date": "2026-12-26",
-    "returns": "2026-12-29"
+    "date": "2026-12-28",
+    "returns": "2027-01-06"
    },
    {
     "id": "4900671",
@@ -974,24 +947,6 @@
     "detail": "Knee",
     "date": "2026-12-28",
     "returns": "2027-01-05"
-   },
-   {
-    "id": "4432586",
-    "name": "Nate Bittle",
-    "pos": "C",
-    "status": "Day-To-Day",
-    "detail": "Lower Leg Inflammation",
-    "date": "2026-12-28",
-    "returns": "2026-12-28"
-   },
-   {
-    "id": "4431893",
-    "name": "Jamison Battle",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Ankle",
-    "date": "2026-12-27",
-    "returns": "2026-12-28"
    },
    {
     "id": "4431684",

@@ -2525,7 +2525,7 @@
     "name": "Alex Caruso",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4702384",
@@ -2546,14 +2546,14 @@
     "name": "Shai Gilgeous-Alexander",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4222252",
     "name": "Isaiah Hartenstein",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4433255",
@@ -3407,14 +3407,14 @@
     "name": "Jamison Battle",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4432586",
     "name": "Nate Bittle",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4432737",

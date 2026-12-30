@@ -526,14 +526,14 @@
     "name": "Nic Claxton",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4066650",
     "name": "Zach Collins",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5242496",
@@ -2767,7 +2767,7 @@
     "name": "Jaylen Brown",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "2581018",
@@ -2795,7 +2795,7 @@
     "name": "Joel Embiid",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3904625",
@@ -2816,7 +2816,7 @@
     "name": "LeBron James",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4433144",
@@ -3542,7 +3542,7 @@
     "name": "Jaxson Hayes",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4590360",

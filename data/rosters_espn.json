@@ -412,7 +412,7 @@
     "name": "Moussa Diabate",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4701225",
@@ -468,7 +468,7 @@
     "name": "Naz Reid",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5211176",
@@ -526,14 +526,14 @@
     "name": "Nic Claxton",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4066650",
     "name": "Zach Collins",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5242496",
@@ -1173,7 +1173,7 @@
     "name": "Al Horford",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4703396",
@@ -1450,7 +1450,7 @@
     "name": "Pascal Siakam",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4398207",
@@ -1478,7 +1478,7 @@
     "name": "Jarace Walker",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4683935",
@@ -1543,7 +1543,7 @@
     "name": "Isaiah Jackson",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3448",
@@ -1564,7 +1564,7 @@
     "name": "Baba Miller",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4396818",
@@ -2481,7 +2481,7 @@
     "name": "Landry Shamet",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3136195",
@@ -3335,7 +3335,7 @@
     "name": "Jordan McLaughlin",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5101845",
@@ -3363,7 +3363,7 @@
     "name": "Victor Wembanyama",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    }
   ],
   "TOR": [
@@ -3598,7 +3598,7 @@
     "name": "Josh Okogie",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5041955",

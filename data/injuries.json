@@ -54,7 +54,7 @@
     "name": "Devin Carter",
     "pos": "G",
     "status": "Day-To-Day",
-    "detail": "Wrist",
+    "detail": "Wrist Sprain",
     "date": "2026-12-29",
     "returns": "2026-12-30"
    }
@@ -88,45 +88,9 @@
     "detail": "Groin Strain",
     "date": "2026-12-29",
     "returns": "2027-01-07"
-   },
-   {
-    "id": "4433249",
-    "name": "Moussa Diabate",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Concussion",
-    "date": "2026-12-28",
-    "returns": "2026-12-29"
-   },
-   {
-    "id": "4396971",
-    "name": "Naz Reid",
-    "pos": "C",
-    "status": "Day-To-Day",
-    "detail": "Knee Tendinitis",
-    "date": "2026-12-28",
-    "returns": "2026-12-29"
    }
   ],
   "CHI": [
-   {
-    "id": "4066650",
-    "name": "Zach Collins",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Illness",
-    "date": "2026-12-29",
-    "returns": "2026-12-29"
-   },
-   {
-    "id": "4278067",
-    "name": "Nic Claxton",
-    "pos": "C",
-    "status": "Day-To-Day",
-    "detail": "Foot",
-    "date": "2026-12-29",
-    "returns": "2026-12-29"
-   },
    {
     "id": "4397189",
     "name": "Jalen Smith",
@@ -294,19 +258,19 @@
     "id": "6583",
     "name": "Anthony Davis",
     "pos": "F",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Not Injury Related",
     "date": "2026-12-29",
-    "returns": "2026-12-30"
+    "returns": "2027-01-02"
    },
    {
     "id": "3213",
     "name": "Al Horford",
     "pos": "C",
     "status": "Day-To-Day",
-    "detail": "Rest",
+    "detail": "Horford will not play in Monday's game against the Suns for rest purposes  Nick Friedell of The Athletic reports.",
     "date": "2026-12-29",
-    "returns": "2026-12-30"
+    "returns": ""
    },
    {
     "id": "3975",
@@ -358,24 +322,6 @@
   ],
   "IND": [
    {
-    "id": "5106060",
-    "name": "Jarace Walker",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Illness",
-    "date": "2026-12-28",
-    "returns": "2026-12-29"
-   },
-   {
-    "id": "3149673",
-    "name": "Pascal Siakam",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Personal",
-    "date": "2026-12-28",
-    "returns": "2026-12-29"
-   },
-   {
     "id": "4396993",
     "name": "Tyrese Haliburton",
     "pos": "G",
@@ -405,31 +351,13 @@
   ],
   "LAC": [
    {
-    "id": "5075626",
-    "name": "Baba Miller",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Foot Soreness",
-    "date": "2026-12-29",
-    "returns": "2026-12-29"
-   },
-   {
-    "id": "4432170",
-    "name": "Isaiah Jackson",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Illness",
-    "date": "2026-12-29",
-    "returns": "2026-12-29"
-   },
-   {
     "id": "4396907",
     "name": "Darius Garland",
     "pos": "G",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Ankle Sprain",
     "date": "2026-12-29",
-    "returns": "2026-12-29"
+    "returns": "2026-12-31"
    },
    {
     "id": "6580",
@@ -472,6 +400,15 @@
   ],
   "MEM": [
    {
+    "id": "4594326",
+    "name": "Kris Murray",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Back Soreness",
+    "date": "2026-12-30",
+    "returns": "2027-01-03"
+   },
+   {
     "id": "4593016",
     "name": "Quinten Post",
     "pos": "C",
@@ -479,15 +416,6 @@
     "detail": "Ankle Sprain",
     "date": "2026-12-28",
     "returns": "2027-01-05"
-   },
-   {
-    "id": "4594326",
-    "name": "Kris Murray",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Back Soreness",
-    "date": "2026-12-28",
-    "returns": "2026-12-29"
    },
    {
     "id": "5231919",
@@ -642,6 +570,24 @@
   ],
   "NYK": [
    {
+    "id": "3914044",
+    "name": "Landry Shamet",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Calf Strain",
+    "date": "2026-12-29",
+    "returns": "2026-12-30"
+   },
+   {
+    "id": "4431823",
+    "name": "Miles McBride",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Groin",
+    "date": "2026-12-29",
+    "returns": "2027-01-06"
+   },
+   {
     "id": "4838721",
     "name": "Tyler Nickel",
     "pos": "F",
@@ -658,15 +604,6 @@
     "detail": "Calf Strain",
     "date": "2026-12-26",
     "returns": "2027-01-02"
-   },
-   {
-    "id": "4431823",
-    "name": "Miles McBride",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Groin",
-    "date": "2026-12-26",
-    "returns": "2026-12-30"
    }
   ],
   "OKC": [
@@ -908,24 +845,6 @@
   ],
   "SAS": [
    {
-    "id": "3134916",
-    "name": "Jordan McLaughlin",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Illness",
-    "date": "2026-12-28",
-    "returns": "2026-12-29"
-   },
-   {
-    "id": "5104157",
-    "name": "Victor Wembanyama",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Ankle Sprain",
-    "date": "2026-12-28",
-    "returns": "2026-12-29"
-   },
-   {
     "id": "5105337",
     "name": "Maliq Brown",
     "pos": "F",
@@ -1014,19 +933,10 @@
     "id": "3102530",
     "name": "Jusuf Nurkic",
     "pos": "C",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Foot",
-    "date": "2026-12-28",
-    "returns": "2026-12-30"
-   },
-   {
-    "id": "4065663",
-    "name": "Josh Okogie",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Back",
-    "date": "2026-12-28",
-    "returns": "2026-12-30"
+    "date": "2026-12-30",
+    "returns": "2027-01-01"
    },
    {
     "id": "4432811",
@@ -1048,6 +958,15 @@
    }
   ],
   "WAS": [
+   {
+    "id": "5174563",
+    "name": "Kyshawn George",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Groin Soreness",
+    "date": "2026-12-29",
+    "returns": "2026-12-30"
+   },
    {
     "id": "5144126",
     "name": "Will Riley",
@@ -1082,15 +1001,6 @@
     "status": "Day-To-Day",
     "detail": "Not Injury Related",
     "date": "2026-12-29",
-    "returns": "2026-12-30"
-   },
-   {
-    "id": "5174563",
-    "name": "Kyshawn George",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Groin Soreness",
-    "date": "2026-12-28",
     "returns": "2026-12-30"
    },
    {

@@ -796,7 +796,7 @@
     "name": "Cooper Flagg",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4278049",
@@ -1087,7 +1087,7 @@
     "name": "Ugonna Onyenso",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "2990962",
@@ -1294,7 +1294,7 @@
     "name": "Julian Phillips",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4871144",
@@ -2339,7 +2339,7 @@
     "name": "Michael Porter Jr.",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4869780",
@@ -2474,7 +2474,7 @@
     "name": "Landry Shamet",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3136195",
@@ -3114,7 +3114,7 @@
     "name": "Chris Youngblood",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    }
   ],
   "SAC": [
@@ -3705,7 +3705,7 @@
     "name": "Felix Okpara",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3102531",

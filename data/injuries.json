@@ -197,6 +197,15 @@
   ],
   "DEN": [
    {
+    "id": "4066648",
+    "name": "Rui Hachimura",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Illness",
+    "date": "2026-12-30",
+    "returns": "2027-01-02"
+   },
+   {
     "id": "3936099",
     "name": "Derrick Jones Jr.",
     "pos": "F",
@@ -204,15 +213,6 @@
     "detail": "Groin Strain",
     "date": "2026-12-30",
     "returns": "2027-01-02"
-   },
-   {
-    "id": "4066648",
-    "name": "Rui Hachimura",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Illness",
-    "date": "2026-12-29",
-    "returns": "2026-12-31"
    },
    {
     "id": "4698719",
@@ -291,6 +291,15 @@
   ],
   "GSW": [
    {
+    "id": "3134903",
+    "name": "Gary Payton II",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Knee",
+    "date": "2026-12-30",
+    "returns": "2026-12-30"
+   },
+   {
     "id": "4897262",
     "name": "Will Richard",
     "pos": "G",
@@ -338,15 +347,6 @@
   ],
   "HOU": [
    {
-    "id": "5105553",
-    "name": "Julian Phillips",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Hamstring Strain",
-    "date": "2026-12-30",
-    "returns": "2027-01-02"
-   },
-   {
     "id": "4433192",
     "name": "Tari Eason",
     "pos": "F",
@@ -354,6 +354,42 @@
     "detail": "Thigh",
     "date": "2026-12-30",
     "returns": "2026-12-30"
+   },
+   {
+    "id": "2991230",
+    "name": "Fred VanVleet",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Knee",
+    "date": "2026-12-30",
+    "returns": "2027-01-01"
+   },
+   {
+    "id": "4871144",
+    "name": "Alperen Sengun",
+    "pos": "C",
+    "status": "Day-To-Day",
+    "detail": "Hand",
+    "date": "2026-12-30",
+    "returns": "2026-12-30"
+   },
+   {
+    "id": "3202",
+    "name": "Kevin Durant",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Rest",
+    "date": "2026-12-30",
+    "returns": "2027-01-01"
+   },
+   {
+    "id": "5105553",
+    "name": "Julian Phillips",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Hamstring Strain",
+    "date": "2026-12-30",
+    "returns": "2027-01-02"
    }
   ],
   "IND": [
@@ -495,19 +531,19 @@
     "id": "4591725",
     "name": "Ryan Rollins",
     "pos": "G",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Back",
     "date": "2026-12-30",
-    "returns": "2026-12-31"
+    "returns": "2027-01-01"
    },
    {
     "id": "3134907",
     "name": "Kyle Kuzma",
     "pos": "F",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Abdomen Soreness",
     "date": "2026-12-30",
-    "returns": "2026-12-31"
+    "returns": "2027-01-01"
    },
    {
     "id": "4432848",
@@ -601,7 +637,7 @@
     "status": "Day-To-Day",
     "detail": "Illness",
     "date": "2026-12-30",
-    "returns": "2026-12-30"
+    "returns": "2026-12-31"
    }
   ],
   "NYK": [
@@ -724,7 +760,7 @@
     "status": "Out",
     "detail": "Ankle Sprain",
     "date": "2026-12-23",
-    "returns": "2027-01-01"
+    "returns": "2027-01-03"
    },
    {
     "id": "4348700",
@@ -747,13 +783,22 @@
   ],
   "PHI": [
    {
-    "id": "3917376",
-    "name": "Jaylen Brown",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Brown (left hamstring) is out for Tuesday's game against Sacramento  per Kris Rhim of ESPN.com.",
+    "id": "3059318",
+    "name": "Joel Embiid",
+    "pos": "C",
+    "status": "Out",
+    "detail": "Ankle",
     "date": "2026-12-30",
-    "returns": ""
+    "returns": "2027-01-01"
+   },
+   {
+    "id": "1966",
+    "name": "LeBron James",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Back",
+    "date": "2026-12-30",
+    "returns": "2027-01-01"
    },
    {
     "id": "4871141",

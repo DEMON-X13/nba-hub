@@ -512,7 +512,7 @@
     "name": "Tobe Awaka",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4711294",
@@ -1692,7 +1692,7 @@
     "name": "Chris Manon",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5114350",
@@ -1934,7 +1934,7 @@
     "name": "Tim Hardaway Jr.",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4431786",
@@ -3186,7 +3186,7 @@
     "name": "Keegan Murray",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4709131",
@@ -3549,14 +3549,14 @@
     "name": "Chucky Hepburn",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4433618",
     "name": "Harrison Ingram",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4277961",
@@ -3705,7 +3705,7 @@
     "name": "Felix Okpara",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3102531",

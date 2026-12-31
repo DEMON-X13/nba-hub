@@ -101,6 +101,15 @@
   ],
   "CHI": [
    {
+    "id": "5105555",
+    "name": "Tobe Awaka",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Shoulder Sprain",
+    "date": "2026-12-31",
+    "returns": "2027-01-01"
+   },
+   {
     "id": "4397189",
     "name": "Jalen Smith",
     "pos": "F",
@@ -132,21 +141,30 @@
   ],
   "DAL": [
    {
-    "id": "4683688",
-    "name": "Dereck Lively II",
-    "pos": "C",
+    "id": "6442",
+    "name": "Kyrie Irving",
+    "pos": "G",
     "status": "Out",
-    "detail": "Foot Surgery",
-    "date": "2026-12-30",
-    "returns": "2027-01-01"
+    "detail": "Knee Not Specified",
+    "date": "2026-12-31",
+    "returns": "2027-01-02"
    },
    {
     "id": "5041939",
     "name": "Cooper Flagg",
     "pos": "F",
     "status": "Day-To-Day",
-    "detail": "Arm Not Specified",
-    "date": "2026-12-30",
+    "detail": "Arm Strain",
+    "date": "2026-12-31",
+    "returns": "2027-01-01"
+   },
+   {
+    "id": "4683688",
+    "name": "Dereck Lively II",
+    "pos": "C",
+    "status": "Out",
+    "detail": "Foot Surgery",
+    "date": "2026-12-31",
     "returns": "2027-01-01"
    },
    {
@@ -166,15 +184,6 @@
     "detail": "Finger Sprain",
     "date": "2026-12-28",
     "returns": "2027-01-04"
-   },
-   {
-    "id": "6442",
-    "name": "Kyrie Irving",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Knee Not Specified",
-    "date": "2026-12-28",
-    "returns": "2027-01-01"
    },
    {
     "id": "5105806",
@@ -358,6 +367,24 @@
   ],
   "IND": [
    {
+    "id": "4592829",
+    "name": "Quenton Jackson",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Foot Fracture",
+    "date": "2026-12-31",
+    "returns": "2027-03-22"
+   },
+   {
+    "id": "2530530",
+    "name": "T.J. McConnell",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Hamstring",
+    "date": "2026-12-31",
+    "returns": "2026-12-31"
+   },
+   {
     "id": "4396993",
     "name": "Tyrese Haliburton",
     "pos": "G",
@@ -365,15 +392,6 @@
     "detail": "Hamstring Strain",
     "date": "2026-12-19",
     "returns": "2027-01-09"
-   },
-   {
-    "id": "4592829",
-    "name": "Quenton Jackson",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Foot Fracture",
-    "date": "2026-12-04",
-    "returns": "2027-03-02"
    },
    {
     "id": "4433076",
@@ -390,10 +408,10 @@
     "id": "5075626",
     "name": "Baba Miller",
     "pos": "F",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Foot",
-    "date": "2026-12-30",
-    "returns": "2026-12-31"
+    "date": "2026-12-31",
+    "returns": "2027-01-01"
    },
    {
     "id": "5254165",
@@ -433,6 +451,15 @@
    }
   ],
   "LAL": [
+   {
+    "id": "4702972",
+    "name": "Chris Manon",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Knee",
+    "date": "2026-12-31",
+    "returns": "2027-01-03"
+   },
    {
     "id": "5113969",
     "name": "Cameron Carr",
@@ -506,6 +533,17 @@
     "detail": "Knee Surgery",
     "date": "2026-11-07",
     "returns": "2027-01-18"
+   }
+  ],
+  "MIA": [
+   {
+    "id": "2528210",
+    "name": "Tim Hardaway Jr.",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Illness",
+    "date": "2026-12-31",
+    "returns": "2026-12-31"
    }
   ],
   "MIL": [
@@ -852,6 +890,15 @@
   ],
   "SAC": [
    {
+    "id": "4065732",
+    "name": "De'Andre Hunter",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Hip Soreness",
+    "date": "2026-12-31",
+    "returns": "2027-01-02"
+   },
+   {
     "id": "4395650",
     "name": "Leaky Black",
     "pos": "F",
@@ -868,24 +915,6 @@
     "detail": "Knee",
     "date": "2026-12-31",
     "returns": "2027-01-15"
-   },
-   {
-    "id": "4065732",
-    "name": "De'Andre Hunter",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Hip Soreness",
-    "date": "2026-12-31",
-    "returns": "2026-12-31"
-   },
-   {
-    "id": "4594327",
-    "name": "Keegan Murray",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Ankle",
-    "date": "2026-12-31",
-    "returns": "2026-12-31"
    },
    {
     "id": "3907387",
@@ -975,6 +1004,24 @@
   ],
   "UTA": [
    {
+    "id": "4590360",
+    "name": "Chucky Hepburn",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Undisclosed",
+    "date": "2026-12-31",
+    "returns": "2027-01-02"
+   },
+   {
+    "id": "4433618",
+    "name": "Harrison Ingram",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Undisclosed",
+    "date": "2026-12-31",
+    "returns": "2027-01-02"
+   },
+   {
     "id": "4397077",
     "name": "Jaxson Hayes",
     "pos": "C",
@@ -1038,15 +1085,6 @@
     "detail": "Groin Soreness",
     "date": "2026-12-30",
     "returns": "2027-01-01"
-   },
-   {
-    "id": "5105841",
-    "name": "Felix Okpara",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Foot",
-    "date": "2026-12-30",
-    "returns": "2026-12-30"
    },
    {
     "id": "3102531",

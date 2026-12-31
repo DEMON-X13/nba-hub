@@ -3,6 +3,15 @@
  "teams": {
   "ATL": [
    {
+    "id": "3146557",
+    "name": "Jock Landale",
+    "pos": "C",
+    "status": "Out",
+    "detail": "Knee Inflammation",
+    "date": "2026-12-31",
+    "returns": "2027-01-02"
+   },
+   {
     "id": "4712863",
     "name": "Mouhamed Gueye",
     "pos": "F",
@@ -165,7 +174,7 @@
     "status": "Out",
     "detail": "Foot Surgery",
     "date": "2026-12-31",
-    "returns": "2027-01-01"
+    "returns": "2027-01-02"
    },
    {
     "id": "5106040",
@@ -376,15 +385,6 @@
     "returns": "2027-03-22"
    },
    {
-    "id": "2530530",
-    "name": "T.J. McConnell",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Hamstring",
-    "date": "2026-12-31",
-    "returns": "2026-12-31"
-   },
-   {
     "id": "4396993",
     "name": "Tyrese Haliburton",
     "pos": "G",
@@ -414,24 +414,6 @@
     "returns": "2027-01-01"
    },
    {
-    "id": "5254165",
-    "name": "Keaton Wagler",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Shoulder",
-    "date": "2026-12-30",
-    "returns": "2026-12-31"
-   },
-   {
-    "id": "4396907",
-    "name": "Darius Garland",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Ankle Sprain",
-    "date": "2026-12-30",
-    "returns": "2026-12-31"
-   },
-   {
     "id": "6580",
     "name": "Bradley Beal",
     "pos": "G",
@@ -452,6 +434,15 @@
   ],
   "LAL": [
    {
+    "id": "4433136",
+    "name": "Walker Kessler",
+    "pos": "C",
+    "status": "Day-To-Day",
+    "detail": "Illness",
+    "date": "2026-12-31",
+    "returns": "2026-12-31"
+   },
+   {
     "id": "4702972",
     "name": "Chris Manon",
     "pos": "G",
@@ -459,15 +450,6 @@
     "detail": "Knee",
     "date": "2026-12-31",
     "returns": "2027-01-03"
-   },
-   {
-    "id": "5113969",
-    "name": "Cameron Carr",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Hip Bruise",
-    "date": "2026-12-30",
-    "returns": "2026-12-31"
    }
   ],
   "MEM": [
@@ -642,13 +624,22 @@
   ],
   "NOP": [
    {
-    "id": "4278104",
-    "name": "Michael Porter Jr.",
+    "id": "4277813",
+    "name": "Herbert Jones",
     "pos": "F",
     "status": "Day-To-Day",
-    "detail": "Illness",
+    "detail": "Ankle Soreness",
     "date": "2026-12-31",
     "returns": "2026-12-31"
+   },
+   {
+    "id": "4395628",
+    "name": "Zion Williamson",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Back",
+    "date": "2026-12-31",
+    "returns": "2027-01-02"
    },
    {
     "id": "4397136",
@@ -658,9 +649,45 @@
     "detail": "Illness",
     "date": "2026-12-31",
     "returns": "2026-12-31"
+   },
+   {
+    "id": "4278104",
+    "name": "Michael Porter Jr.",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Illness",
+    "date": "2026-12-31",
+    "returns": "2026-12-31"
    }
   ],
   "NYK": [
+   {
+    "id": "3914044",
+    "name": "Landry Shamet",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Calf",
+    "date": "2026-12-31",
+    "returns": "2027-01-02"
+   },
+   {
+    "id": "3934672",
+    "name": "Jalen Brunson",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Neck",
+    "date": "2026-12-31",
+    "returns": "2026-12-31"
+   },
+   {
+    "id": "3934719",
+    "name": "OG Anunoby",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Toe",
+    "date": "2026-12-31",
+    "returns": "2027-01-02"
+   },
    {
     "id": "4431823",
     "name": "Miles McBride",

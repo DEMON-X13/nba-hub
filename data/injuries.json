@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "teams": {
   "ATL": [
    {
@@ -53,9 +53,9 @@
     "id": "4433188",
     "name": "Devin Carter",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Wrist Sprain",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "returns": "2027-01-01"
    }
   ],
@@ -71,6 +71,15 @@
    }
   ],
   "CHA": [
+   {
+    "id": "4066218",
+    "name": "Grant Williams",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Personal",
+    "date": "2026-12-31",
+    "returns": "2027-01-02"
+   },
    {
     "id": "5061575",
     "name": "Kon Knueppel",
@@ -258,19 +267,37 @@
     "id": "3134903",
     "name": "Gary Payton II",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Knee",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "returns": "2027-01-02"
    },
    {
-    "id": "4897262",
-    "name": "Will Richard",
+    "id": "6583",
+    "name": "Anthony Davis",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Not Injury Related",
+    "date": "2026-12-31",
+    "returns": "2027-01-02"
+   },
+   {
+    "id": "3975",
+    "name": "Stephen Curry",
     "pos": "G",
     "status": "Day-To-Day",
-    "detail": "Back",
-    "date": "2026-12-30",
-    "returns": "2026-12-30"
+    "detail": "Knee Bruise",
+    "date": "2026-12-31",
+    "returns": "2027-01-02"
+   },
+   {
+    "id": "4709138",
+    "name": "Brandin Podziemski",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Hip",
+    "date": "2026-12-31",
+    "returns": "2027-01-02"
    },
    {
     "id": "4066436",
@@ -279,24 +306,6 @@
     "status": "Out",
     "detail": "Knee Soreness",
     "date": "2026-12-30",
-    "returns": "2027-01-02"
-   },
-   {
-    "id": "3975",
-    "name": "Stephen Curry",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Knee Bruise",
-    "date": "2026-12-30",
-    "returns": "2027-01-02"
-   },
-   {
-    "id": "6583",
-    "name": "Anthony Davis",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Not Injury Related",
-    "date": "2026-12-29",
     "returns": "2027-01-02"
    },
    {
@@ -311,39 +320,30 @@
   ],
   "HOU": [
    {
+    "id": "2991230",
+    "name": "Fred VanVleet",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Knee",
+    "date": "2026-12-31",
+    "returns": "2027-01-01"
+   },
+   {
     "id": "4433192",
     "name": "Tari Eason",
     "pos": "F",
     "status": "Day-To-Day",
     "detail": "Thigh",
-    "date": "2026-12-30",
-    "returns": "2026-12-30"
-   },
-   {
-    "id": "2991230",
-    "name": "Fred VanVleet",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Knee",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "returns": "2027-01-01"
-   },
-   {
-    "id": "4871144",
-    "name": "Alperen Sengun",
-    "pos": "C",
-    "status": "Day-To-Day",
-    "detail": "Hand",
-    "date": "2026-12-30",
-    "returns": "2026-12-30"
    },
    {
     "id": "3202",
     "name": "Kevin Durant",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Rest",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "returns": "2027-01-01"
    },
    {
@@ -478,7 +478,7 @@
     "status": "Day-To-Day",
     "detail": "Toe Sprain",
     "date": "2026-12-15",
-    "returns": "2026-12-30"
+    "returns": "2027-01-02"
    },
    {
     "id": "4065733",
@@ -607,22 +607,31 @@
     "id": "4278104",
     "name": "Michael Porter Jr.",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Illness",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "returns": "2026-12-31"
    },
    {
     "id": "4397136",
     "name": "Saddiq Bey",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Illness",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "returns": "2026-12-31"
    }
   ],
   "NYK": [
+   {
+    "id": "4431823",
+    "name": "Miles McBride",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Groin",
+    "date": "2026-12-31",
+    "returns": "2027-01-09"
+   },
    {
     "id": "5289900",
     "name": "Mohamed Diawara",
@@ -630,15 +639,6 @@
     "status": "Out",
     "detail": "Calf Strain",
     "date": "2026-12-30",
-    "returns": "2027-01-06"
-   },
-   {
-    "id": "4431823",
-    "name": "Miles McBride",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Groin",
-    "date": "2026-12-29",
     "returns": "2027-01-06"
    },
    {
@@ -756,21 +756,30 @@
   ],
   "PHI": [
    {
-    "id": "3059318",
-    "name": "Joel Embiid",
-    "pos": "C",
-    "status": "Out",
-    "detail": "Ankle",
-    "date": "2026-12-30",
+    "id": "5124612",
+    "name": "VJ Edgecombe",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Back",
+    "date": "2026-12-31",
     "returns": "2027-01-01"
    },
    {
     "id": "1966",
     "name": "LeBron James",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Back",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
+    "returns": "2027-01-01"
+   },
+   {
+    "id": "3059318",
+    "name": "Joel Embiid",
+    "pos": "C",
+    "status": "Day-To-Day",
+    "detail": "Ankle",
+    "date": "2026-12-31",
     "returns": "2027-01-01"
    },
    {
@@ -843,21 +852,30 @@
   ],
   "SAC": [
    {
-    "id": "3137259",
-    "name": "Gabe Vincent",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Knee",
-    "date": "2026-12-30",
-    "returns": "2026-12-31"
-   },
-   {
     "id": "4395650",
     "name": "Leaky Black",
     "pos": "F",
     "status": "Out",
     "detail": "Foot Soreness",
-    "date": "2026-12-29",
+    "date": "2026-12-31",
+    "returns": "2027-01-08"
+   },
+   {
+    "id": "3137259",
+    "name": "Gabe Vincent",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Knee",
+    "date": "2026-12-31",
+    "returns": "2027-01-15"
+   },
+   {
+    "id": "4065732",
+    "name": "De'Andre Hunter",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Hip Soreness",
+    "date": "2026-12-31",
     "returns": "2026-12-31"
    },
    {
@@ -866,7 +884,7 @@
     "pos": "F",
     "status": "Out",
     "detail": "Ankle",
-    "date": "2026-12-24",
+    "date": "2026-12-31",
     "returns": "2026-12-31"
    },
    {
@@ -922,9 +940,9 @@
     "id": "4395724",
     "name": "Immanuel Quickley",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Finger",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "returns": "2027-01-01"
    },
    {
@@ -961,9 +979,9 @@
     "name": "Jaxson Hayes",
     "pos": "C",
     "status": "Day-To-Day",
-    "detail": "Knee",
-    "date": "2026-12-30",
-    "returns": "2026-12-30"
+    "detail": "Knee Tendinitis",
+    "date": "2026-12-31",
+    "returns": "2027-01-01"
    },
    {
     "id": "3102530",
@@ -995,6 +1013,15 @@
   ],
   "WAS": [
    {
+    "id": "5144126",
+    "name": "Will Riley",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Head",
+    "date": "2026-12-31",
+    "returns": "2027-01-01"
+   },
+   {
     "id": "6589",
     "name": "Draymond Green",
     "pos": "PF",
@@ -1002,15 +1029,6 @@
     "detail": "Not Injury Related",
     "date": "2026-12-30",
     "returns": "2027-01-05"
-   },
-   {
-    "id": "5144126",
-    "name": "Will Riley",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Head",
-    "date": "2026-12-30",
-    "returns": "2027-01-01"
    },
    {
     "id": "5174563",

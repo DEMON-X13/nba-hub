@@ -9625,8 +9625,6 @@ date,team,player_id,name,status
 2026-12-30,BKN,5279130,Nolan Traore,Out
 2026-12-30,CHA,5061575,Kon Knueppel,Out
 2026-12-30,CHA,4395651,Coby White,Out
-2026-12-30,CHI,4066650,Zach Collins,Day-To-Day
-2026-12-30,CHI,4278067,Nic Claxton,Day-To-Day
 2026-12-30,CHI,4397189,Jalen Smith,Out
 2026-12-30,CLE,4683747,Jaylon Tyson,Out
 2026-12-30,CLE,5106268,Nae'Qwan Tomlin,Out
@@ -9641,12 +9639,10 @@ date,team,player_id,name,status
 2026-12-30,DEN,4698719,Trevon Brazile,Out
 2026-12-30,DEN,4592427,Spencer Jones,Out
 2026-12-30,DET,5037878,Ugonna Onyenso,Day-To-Day
-2026-12-30,DET,4397882,Tolu Smith,Day-To-Day
-2026-12-30,DET,4433621,Jalen Duren,Out
 2026-12-30,DET,3908845,John Collins,Out
 2026-12-30,DET,2990962,Taurean Prince,Out
 2026-12-30,DET,4432166,Cade Cunningham,Out
-2026-12-30,GSW,3134903,Gary Payton II,Day-To-Day
+2026-12-30,GSW,3134903,Gary Payton II,Out
 2026-12-30,GSW,4897262,Will Richard,Day-To-Day
 2026-12-30,GSW,4066436,De'Anthony Melton,Out
 2026-12-30,GSW,3975,Stephen Curry,Out
@@ -9660,6 +9656,8 @@ date,team,player_id,name,status
 2026-12-30,IND,4396993,Tyrese Haliburton,Out
 2026-12-30,IND,4592829,Quenton Jackson,Out
 2026-12-30,IND,4433076,Ben Sheppard,Out
+2026-12-30,LAC,5075626,Baba Miller,Day-To-Day
+2026-12-30,LAC,5254165,Keaton Wagler,Day-To-Day
 2026-12-30,LAC,4396907,Darius Garland,Out
 2026-12-30,LAC,6580,Bradley Beal,Out
 2026-12-30,LAC,4396818,Jordan Miller,Out
@@ -9675,34 +9673,33 @@ date,team,player_id,name,status
 2026-12-30,MIL,3134907,Kyle Kuzma,Out
 2026-12-30,MIL,4432848,Jaime Jaquez Jr.,Out
 2026-12-30,MIL,3133628,Myles Turner,Out
-2026-12-30,MIN,4432247,Jaylen Clark,Day-To-Day
+2026-12-30,MIN,4432247,Jaylen Clark,Out
+2026-12-30,MIN,4592492,Bones Hyland,Out
 2026-12-30,MIN,4433247,Jonathan Kuminga,Out
 2026-12-30,MIN,5279133,Joan Beringer,Out
 2026-12-30,MIN,4432847,Terrence Shannon Jr.,Out
-2026-12-30,MIN,4592492,Bones Hyland,Out
 2026-12-30,MIN,4594268,Anthony Edwards,Out
+2026-12-30,NOP,4278104,Michael Porter Jr.,Out
 2026-12-30,NOP,4397136,Saddiq Bey,Out
-2026-12-30,NOP,4278104,Michael Porter Jr.,Day-To-Day
+2026-12-30,NYK,5289900,Mohamed Diawara,Out
 2026-12-30,NYK,4431823,Miles McBride,Out
 2026-12-30,NYK,4838721,Tyler Nickel,Day-To-Day
-2026-12-30,NYK,5289900,Mohamed Diawara,Out
-2026-12-30,OKC,4432823,Jaylin Williams,Out
+2026-12-30,OKC,4433255,Chet Holmgren,Out
 2026-12-30,OKC,4900671,Ajay Mitchell,Out
 2026-12-30,OKC,4593803,Jalen Williams,Out
 2026-12-30,OKC,5061603,Thomas Sorber,Out
 2026-12-30,OKC,4683692,Cason Wallace,Out
-2026-12-30,OKC,4433255,Chet Holmgren,Out
+2026-12-30,ORL,4566434,Franz Wagner,Out
 2026-12-30,ORL,5214637,Noah Penda,Out
 2026-12-30,ORL,4065654,Jonathan Isaac,Out
 2026-12-30,ORL,4432573,Paolo Banchero,Out
-2026-12-30,ORL,4566434,Franz Wagner,Out
 2026-12-30,ORL,4348700,Goga Bitadze,Out
 2026-12-30,ORL,5107251,Izaiyah Nelson,Out
 2026-12-30,PHI,3059318,Joel Embiid,Out
 2026-12-30,PHI,1966,LeBron James,Out
 2026-12-30,PHI,4871141,Ariel Hukporti,Out
-2026-12-30,PHX,3155526,Dillon Brooks,Out
 2026-12-30,PHX,5041953,Koa Peat,Out
+2026-12-30,PHX,3155526,Dillon Brooks,Out
 2026-12-30,PHX,4701232,Mark Williams,Out
 2026-12-30,POR,4706557,Chris Youngblood,Day-To-Day
 2026-12-30,POR,4578893,Vit Krejci,Out
@@ -9711,12 +9708,11 @@ date,team,player_id,name,status
 2026-12-30,SAC,4395650,Leaky Black,Out
 2026-12-30,SAC,4594327,Keegan Murray,Out
 2026-12-30,SAC,3907387,Ben Simmons,Out
-2026-12-30,SAS,5105337,Maliq Brown,Day-To-Day
 2026-12-30,SAS,5101845,Jayden Quaintance,Out
-2026-12-30,SAS,4066259,De'Aaron Fox,Out
 2026-12-30,SAS,4395723,Keldon Johnson,Out
-2026-12-30,TOR,4432586,Nate Bittle,Day-To-Day
-2026-12-30,TOR,4395724,Immanuel Quickley,Day-To-Day
+2026-12-30,SAS,5105337,Maliq Brown,Day-To-Day
+2026-12-30,SAS,4066259,De'Aaron Fox,Out
+2026-12-30,TOR,4395724,Immanuel Quickley,Out
 2026-12-30,TOR,4433134,Scottie Barnes,Out
 2026-12-30,TOR,4431684,Trayce Jackson-Davis,Out
 2026-12-30,TOR,6450,Kawhi Leonard,Out

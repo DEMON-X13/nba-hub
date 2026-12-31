@@ -526,14 +526,14 @@
     "name": "Nic Claxton",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4066650",
     "name": "Zach Collins",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5242496",
@@ -1017,7 +1017,7 @@
     "name": "Jalen Duren",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "2596112",
@@ -1115,7 +1115,7 @@
     "name": "Tolu Smith",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4684742",
@@ -2609,7 +2609,7 @@
     "name": "Jaylin Williams",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3133626",
@@ -3393,7 +3393,7 @@
     "name": "Nate Bittle",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4432737",

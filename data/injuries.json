@@ -282,6 +282,15 @@
   ],
   "GSW": [
    {
+    "id": "4709138",
+    "name": "Brandin Podziemski",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Oblique Strain",
+    "date": "2026-12-31",
+    "returns": "2027-01-15"
+   },
+   {
     "id": "3134903",
     "name": "Gary Payton II",
     "pos": "G",
@@ -305,15 +314,6 @@
     "pos": "G",
     "status": "Day-To-Day",
     "detail": "Knee Bruise",
-    "date": "2026-12-31",
-    "returns": "2027-01-02"
-   },
-   {
-    "id": "4709138",
-    "name": "Brandin Podziemski",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Hip",
     "date": "2026-12-31",
     "returns": "2027-01-02"
    },
@@ -992,6 +992,15 @@
    }
   ],
   "TOR": [
+   {
+    "id": "3134908",
+    "name": "Jakob Poeltl",
+    "pos": "C",
+    "status": "Day-To-Day",
+    "detail": "Ribs Bruise",
+    "date": "2026-12-31",
+    "returns": "2027-01-01"
+   },
    {
     "id": "4395724",
     "name": "Immanuel Quickley",

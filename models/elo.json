@@ -3045,8 +3045,8 @@
  },
  "upcoming": {
   "2027_20270101_BOS_UTA": {
-   "pHome": 0.2315,
-   "spread": 9.3
+   "pHome": 0.3095,
+   "spread": 6.2
   },
   "2027_20270101_DAL_HOU": {
    "pHome": 0.747,
@@ -3992,5 +3992,5 @@
  "status": {
   "ok": true
  },
- "generated": "2027-01-01T18:53Z"
+ "generated": "2027-01-01T20:52Z"
 }

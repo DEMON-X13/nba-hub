@@ -509,7 +509,7 @@
    "2027_20261231_NYK_PHX": {"pick":"PHX","pHome":0.5779,"at":"2026-12-31T20:32Z","src":"published"},
    "2027_20261231_ORL_IND": {"pick":"IND","pHome":0.5828,"at":"2026-12-30T18:30Z","src":"published"},
    "2027_20261231_SAS_CHA": {"pick":"SAS","pHome":0.2415,"at":"2026-12-31T15:20Z","src":"published"},
-   "2027_20270101_BOS_UTA": {"pick":"BOS","pHome":0.1513,"at":"2027-01-01T00:39Z","src":"published"},
+   "2027_20270101_BOS_UTA": {"pick":"BOS","pHome":0.1823,"at":"2027-01-01T20:52Z","src":"published"},
    "2027_20270101_DAL_HOU": {"pick":"HOU","pHome":0.7624,"at":"2027-01-01T15:52Z","src":"published"},
    "2027_20270101_LAC_TOR": {"pick":"TOR","pHome":0.7401,"at":"2027-01-01T18:54Z","src":"published"},
    "2027_20270101_ORL_DET": {"pick":"DET","pHome":0.7619,"at":"2027-01-01T00:39Z","src":"published"},
@@ -1257,7 +1257,7 @@
    "2027_20270101_DAL_HOU": {"pick":"HOU","pHome":0.7828,"at":"2027-01-01T15:52Z","src":"published"},
    "2027_20270101_LAC_TOR": {"pick":"TOR","pHome":0.759,"at":"2027-01-01T18:54Z","src":"published"},
    "2027_20270101_ORL_DET": {"pick":"DET","pHome":0.6615,"at":"2027-01-01T18:54Z","src":"published"},
-   "2027_20270101_PHI_MIL": {"pick":"PHI","pHome":0.1753,"at":"2027-01-01T15:52Z","src":"published"},
+   "2027_20270101_PHI_MIL": {"pick":"PHI","pHome":0.2183,"at":"2027-01-01T20:52Z","src":"published"},
    "2027_20270101_SAS_WAS": {"pick":"SAS","pHome":0.1912,"at":"2027-01-01T18:54Z","src":"published"}
   },
   "elo": {
@@ -1767,7 +1767,7 @@
    "2027_20261231_NYK_PHX": {"pick":"NYK","pHome":0.4712,"at":"2026-12-31T20:32Z","src":"published"},
    "2027_20261231_ORL_IND": {"pick":"IND","pHome":0.6037,"at":"2026-12-30T18:30Z","src":"published"},
    "2027_20261231_SAS_CHA": {"pick":"SAS","pHome":0.2325,"at":"2026-12-31T15:20Z","src":"published"},
-   "2027_20270101_BOS_UTA": {"pick":"BOS","pHome":0.2315,"at":"2027-01-01T00:39Z","src":"published"},
+   "2027_20270101_BOS_UTA": {"pick":"BOS","pHome":0.3095,"at":"2027-01-01T20:52Z","src":"published"},
    "2027_20270101_DAL_HOU": {"pick":"HOU","pHome":0.747,"at":"2026-12-31T20:32Z","src":"published"},
    "2027_20270101_LAC_TOR": {"pick":"TOR","pHome":0.7485,"at":"2027-01-01T18:54Z","src":"published"},
    "2027_20270101_ORL_DET": {"pick":"DET","pHome":0.7237,"at":"2027-01-01T00:39Z","src":"published"},

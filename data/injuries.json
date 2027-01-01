@@ -59,31 +59,31 @@
   ],
   "BOS": [
    {
-    "id": "4351852",
-    "name": "Mitchell Robinson",
-    "pos": "C",
-    "status": "Day-To-Day",
-    "detail": "Rest",
-    "date": "2027-01-01",
-    "returns": "2027-01-01"
-   },
-   {
     "id": "4433188",
     "name": "Devin Carter",
     "pos": "G",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Wrist Sprain",
     "date": "2027-01-01",
-    "returns": "2027-01-01"
+    "returns": "2027-01-02"
+   },
+   {
+    "id": "4351852",
+    "name": "Mitchell Robinson",
+    "pos": "C",
+    "status": "Out",
+    "detail": "Rest",
+    "date": "2027-01-01",
+    "returns": "2027-01-02"
    },
    {
     "id": "4065648",
     "name": "Jayson Tatum",
     "pos": "F",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Rest",
     "date": "2027-01-01",
-    "returns": "2027-01-01"
+    "returns": "2027-01-02"
    }
   ],
   "BKN": [
@@ -550,7 +550,7 @@
     "status": "Out",
     "detail": "Knee Surgery",
     "date": "2026-11-07",
-    "returns": "2027-01-18"
+    "returns": "2027-01-02"
    }
   ],
   "MIA": [
@@ -571,7 +571,7 @@
     "pos": "G",
     "status": "Day-To-Day",
     "detail": "Back",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "returns": "2027-01-01"
    },
    {
@@ -580,8 +580,8 @@
     "pos": "F",
     "status": "Out",
     "detail": "Abdomen Soreness",
-    "date": "2026-12-30",
-    "returns": "2027-01-01"
+    "date": "2027-01-01",
+    "returns": "2027-01-03"
    },
    {
     "id": "4432848",

@@ -9,7 +9,7 @@
     "status": "Day-To-Day",
     "detail": "Knee Inflammation",
     "date": "2026-12-31",
-    "returns": "2027-01-02"
+    "returns": "2027-01-04"
    },
    {
     "id": "4712863",
@@ -128,6 +128,15 @@
   ],
   "CHI": [
    {
+    "id": "4871145",
+    "name": "Josh Giddey",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Back",
+    "date": "2027-01-01",
+    "returns": "2027-01-02"
+   },
+   {
     "id": "5105555",
     "name": "Tobe Awaka",
     "pos": "F",
@@ -148,6 +157,24 @@
   ],
   "CLE": [
    {
+    "id": "4683747",
+    "name": "Jaylon Tyson",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Ankle",
+    "date": "2027-01-01",
+    "returns": "2027-01-02"
+   },
+   {
+    "id": "4066328",
+    "name": "Jarrett Allen",
+    "pos": "C",
+    "status": "Day-To-Day",
+    "detail": "Knee",
+    "date": "2027-01-01",
+    "returns": "2027-01-02"
+   },
+   {
     "id": "5106261",
     "name": "Ernest Udeh Jr.",
     "pos": "C",
@@ -155,15 +182,6 @@
     "detail": "Personal",
     "date": "2027-01-01",
     "returns": "2027-01-02"
-   },
-   {
-    "id": "4683747",
-    "name": "Jaylon Tyson",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Ankle",
-    "date": "2026-12-30",
-    "returns": "2027-01-07"
    },
    {
     "id": "5106268",
@@ -490,6 +508,15 @@
   ],
   "MEM": [
    {
+    "id": "5231919",
+    "name": "Karim Lopez",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Hamstring Strain",
+    "date": "2027-01-01",
+    "returns": "2027-07-01"
+   },
+   {
     "id": "4594326",
     "name": "Kris Murray",
     "pos": "F",
@@ -505,15 +532,6 @@
     "status": "Out",
     "detail": "Ankle Sprain",
     "date": "2026-12-28",
-    "returns": "2027-01-05"
-   },
-   {
-    "id": "5231919",
-    "name": "Karim Lopez",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Hamstring Strain",
-    "date": "2026-12-21",
     "returns": "2027-01-05"
    },
    {
@@ -619,7 +637,7 @@
     "status": "Out",
     "detail": "Ankle Sprain",
     "date": "2026-12-30",
-    "returns": "2027-01-02"
+    "returns": "2027-01-05"
    },
    {
     "id": "4433247",
@@ -646,7 +664,7 @@
     "status": "Out",
     "detail": "Wrist Bruise",
     "date": "2026-12-28",
-    "returns": "2027-01-05"
+    "returns": "2027-01-02"
    },
    {
     "id": "4594268",
@@ -1150,6 +1168,15 @@
   ],
   "WAS": [
    {
+    "id": "5144126",
+    "name": "Will Riley",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Head",
+    "date": "2027-01-01",
+    "returns": "2027-01-03"
+   },
+   {
     "id": "6589",
     "name": "Draymond Green",
     "pos": "PF",
@@ -1175,24 +1202,6 @@
     "detail": "Illness",
     "date": "2026-12-31",
     "returns": "2027-01-15"
-   },
-   {
-    "id": "5144126",
-    "name": "Will Riley",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Head",
-    "date": "2026-12-31",
-    "returns": "2027-01-01"
-   },
-   {
-    "id": "5160992",
-    "name": "Alex Sarr",
-    "pos": "C",
-    "status": "Day-To-Day",
-    "detail": "Thumb Sprain",
-    "date": "2026-12-31",
-    "returns": "2027-01-01"
    },
    {
     "id": "5174563",

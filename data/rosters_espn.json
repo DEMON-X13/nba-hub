@@ -1159,7 +1159,7 @@
     "name": "Anthony Davis",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3213",
@@ -1315,7 +1315,7 @@
     "name": "Marcus Smart",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4432639",
@@ -1515,7 +1515,7 @@
     "name": "Darius Garland",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3064290",
@@ -3265,14 +3265,14 @@
     "name": "Stephon Castle",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4592479",
     "name": "Julian Champagnie",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4066259",

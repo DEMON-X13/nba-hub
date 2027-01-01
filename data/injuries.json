@@ -148,6 +148,15 @@
   ],
   "CLE": [
    {
+    "id": "5106261",
+    "name": "Ernest Udeh Jr.",
+    "pos": "C",
+    "status": "Day-To-Day",
+    "detail": "Personal",
+    "date": "2027-01-01",
+    "returns": "2027-01-02"
+   },
+   {
     "id": "4683747",
     "name": "Jaylon Tyson",
     "pos": "G",
@@ -336,15 +345,6 @@
     "returns": "2027-01-02"
    },
    {
-    "id": "6583",
-    "name": "Anthony Davis",
-    "pos": "F",
-    "status": "Day-To-Day",
-    "detail": "Not Injury Related",
-    "date": "2026-12-31",
-    "returns": "2027-01-02"
-   },
-   {
     "id": "3975",
     "name": "Stephen Curry",
     "pos": "G",
@@ -373,6 +373,15 @@
    }
   ],
   "HOU": [
+   {
+    "id": "2990992",
+    "name": "Marcus Smart",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Illness",
+    "date": "2027-01-01",
+    "returns": "2027-01-01"
+   },
    {
     "id": "4433192",
     "name": "Tari Eason",
@@ -426,10 +435,19 @@
     "id": "5075626",
     "name": "Baba Miller",
     "pos": "F",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Foot",
-    "date": "2026-12-31",
-    "returns": "2027-01-01"
+    "date": "2027-01-01",
+    "returns": "2027-01-03"
+   },
+   {
+    "id": "4396907",
+    "name": "Darius Garland",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Ankle",
+    "date": "2027-01-01",
+    "returns": "2027-01-03"
    },
    {
     "id": "6580",
@@ -964,13 +982,13 @@
   ],
   "SAS": [
    {
-    "id": "5101845",
-    "name": "Jayden Quaintance",
+    "id": "4592479",
+    "name": "Julian Champagnie",
     "pos": "F",
     "status": "Out",
-    "detail": "Knee Surgery",
-    "date": "2026-12-30",
-    "returns": "2027-01-07"
+    "detail": "Rest",
+    "date": "2027-01-01",
+    "returns": "2027-01-03"
    },
    {
     "id": "4395723",
@@ -978,8 +996,26 @@
     "pos": "F",
     "status": "Out",
     "detail": "Hamstring Strain",
-    "date": "2026-12-30",
+    "date": "2027-01-01",
     "returns": "2027-01-06"
+   },
+   {
+    "id": "4845367",
+    "name": "Stephon Castle",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Rest",
+    "date": "2027-01-01",
+    "returns": "2027-01-03"
+   },
+   {
+    "id": "5101845",
+    "name": "Jayden Quaintance",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Knee Surgery",
+    "date": "2026-12-30",
+    "returns": "2027-01-07"
    },
    {
     "id": "5105337",

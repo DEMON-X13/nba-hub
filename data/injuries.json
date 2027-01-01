@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "teams": {
   "ATL": [
    {
@@ -242,20 +242,20 @@
   ],
   "DEN": [
    {
+    "id": "3936099",
+    "name": "Derrick Jones Jr.",
+    "pos": "F",
+    "status": "Day-To-Day",
+    "detail": "Groin Strain",
+    "date": "2027-01-01",
+    "returns": "2027-01-02"
+   },
+   {
     "id": "4066648",
     "name": "Rui Hachimura",
     "pos": "F",
     "status": "Out",
     "detail": "Illness",
-    "date": "2026-12-30",
-    "returns": "2027-01-02"
-   },
-   {
-    "id": "3936099",
-    "name": "Derrick Jones Jr.",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Groin Strain",
     "date": "2026-12-30",
     "returns": "2027-01-02"
    },
@@ -286,7 +286,7 @@
     "status": "Day-To-Day",
     "detail": "Knee",
     "date": "2026-12-30",
-    "returns": "2026-12-31"
+    "returns": "2027-01-02"
    },
    {
     "id": "3908845",
@@ -540,9 +540,9 @@
     "id": "2528210",
     "name": "Tim Hardaway Jr.",
     "pos": "G",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Illness",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "returns": "2027-01-02"
    }
   ],
@@ -642,11 +642,11 @@
   ],
   "NOP": [
    {
-    "id": "4277813",
-    "name": "Herbert Jones",
+    "id": "4395628",
+    "name": "Zion Williamson",
     "pos": "F",
-    "status": "Out",
-    "detail": "Ankle Soreness",
+    "status": "Day-To-Day",
+    "detail": "Back",
     "date": "2027-01-01",
     "returns": "2027-01-02"
    },
@@ -654,47 +654,47 @@
     "id": "4278104",
     "name": "Michael Porter Jr.",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Illness",
     "date": "2027-01-01",
     "returns": "2027-01-02"
    },
    {
-    "id": "4395628",
-    "name": "Zion Williamson",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Back",
-    "date": "2026-12-31",
-    "returns": "2027-01-02"
-   },
-   {
-    "id": "4397136",
-    "name": "Saddiq Bey",
+    "id": "4277813",
+    "name": "Herbert Jones",
     "pos": "F",
     "status": "Day-To-Day",
-    "detail": "Illness",
-    "date": "2026-12-31",
-    "returns": "2026-12-31"
+    "detail": "Ankle Soreness",
+    "date": "2027-01-01",
+    "returns": "2027-01-02"
    }
   ],
   "NYK": [
    {
-    "id": "3914044",
-    "name": "Landry Shamet",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Calf",
-    "date": "2026-12-31",
-    "returns": "2027-01-02"
-   },
-   {
     "id": "3934719",
     "name": "OG Anunoby",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Toe",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
+    "returns": "2027-01-02"
+   },
+   {
+    "id": "3914044",
+    "name": "Landry Shamet",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Calf",
+    "date": "2027-01-01",
+    "returns": "2027-01-02"
+   },
+   {
+    "id": "2528426",
+    "name": "Jordan Clarkson",
+    "pos": "G",
+    "status": "Day-To-Day",
+    "detail": "Foot",
+    "date": "2027-01-01",
     "returns": "2027-01-02"
    },
    {
@@ -865,7 +865,7 @@
     "status": "Day-To-Day",
     "detail": "Illness",
     "date": "2027-01-01",
-    "returns": "2026-12-31"
+    "returns": "2027-01-02"
    },
    {
     "id": "5041953",
@@ -903,7 +903,7 @@
     "status": "Day-To-Day",
     "detail": "Ankle",
     "date": "2026-12-30",
-    "returns": "2026-12-31"
+    "returns": "2027-01-06"
    },
    {
     "id": "4578893",
@@ -929,9 +929,9 @@
     "id": "4065732",
     "name": "De'Andre Hunter",
     "pos": "F",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Hip Soreness",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "returns": "2027-01-02"
    },
    {
@@ -988,7 +988,7 @@
     "status": "Day-To-Day",
     "detail": "Lower Leg",
     "date": "2026-12-22",
-    "returns": "2026-12-31"
+    "returns": "2027-01-03"
    },
    {
     "id": "4066259",

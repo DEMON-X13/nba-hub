@@ -587,9 +587,13 @@
  "2027_20261230_NYK_UTA": {"at":"2026-12-31T15:20Z","status":"ok","lines":100,"tries":1},
  "2027_20261230_PHI_PHX": {"at":"2026-12-31T15:20Z","status":"ok","lines":105,"tries":1},
  "2027_20261230_WAS_TOR": {"at":"2026-12-31T15:20Z","status":"ok","lines":166,"tries":1},
+ "2027_20261231_BKN_SAC": {"at":"2027-01-01T15:52Z","status":"ok","lines":108,"tries":1},
  "2027_20261231_DEN_MIN": {"at":"2027-01-01T00:39Z","status":"ok","lines":110,"tries":1},
  "2027_20261231_LAC_CLE": {"at":"2027-01-01T00:39Z","status":"ok","lines":107,"tries":1},
+ "2027_20261231_LAL_NOP": {"at":"2027-01-01T15:52Z","status":"ok","lines":100,"tries":1},
+ "2027_20261231_MIA_OKC": {"at":"2027-01-01T15:52Z","status":"ok","lines":95,"tries":1},
  "2027_20261231_MIL_ATL": {"at":"2027-01-01T00:39Z","status":"ok","lines":115,"tries":1},
+ "2027_20261231_NYK_PHX": {"at":"2027-01-01T15:52Z","status":"ok","lines":112,"tries":1},
  "2027_20261231_ORL_IND": {"at":"2027-01-01T00:39Z","status":"ok","lines":98,"tries":1},
  "2027_20261231_SAS_CHA": {"at":"2026-12-31T20:32Z","status":"ok","lines":105,"tries":1}
 }

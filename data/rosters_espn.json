@@ -212,7 +212,7 @@
     "name": "Mitchell Robinson",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4593841",
@@ -226,7 +226,7 @@
     "name": "Jayson Tatum",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4683689",
@@ -803,7 +803,7 @@
     "name": "Daniel Gafford",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5105806",
@@ -852,7 +852,7 @@
     "name": "Caleb Martin",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5211175",
@@ -1280,7 +1280,7 @@
     "name": "Kevin Durant",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4433192",
@@ -1357,7 +1357,7 @@
     "name": "Fred VanVleet",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    }
   ],
   "IND": [
@@ -2404,7 +2404,7 @@
     "name": "Jalen Brunson",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "2528426",
@@ -2774,7 +2774,7 @@
     "name": "Kentavious Caldwell-Pope",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5124612",
@@ -2795,7 +2795,7 @@
     "name": "Joel Embiid",
     "pos": "C",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3904625",
@@ -2816,7 +2816,7 @@
     "name": "LeBron James",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4433144",
@@ -2951,7 +2951,7 @@
     "name": "Dejounte Murray",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5041953",
@@ -3500,7 +3500,7 @@
     "name": "Ace Bailey",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4277919",

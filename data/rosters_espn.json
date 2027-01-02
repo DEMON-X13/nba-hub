@@ -896,7 +896,7 @@
     "name": "Trevon Brazile",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4065813",
@@ -1287,7 +1287,7 @@
     "name": "Tari Eason",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5105553",
@@ -1955,7 +1955,7 @@
     "name": "Pelle Larsson",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4278053",
@@ -2248,7 +2248,7 @@
     "name": "Saddiq Bey",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4712862",
@@ -2951,7 +2951,7 @@
     "name": "Dejounte Murray",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5041953",
@@ -3463,7 +3463,7 @@
     "name": "Immanuel Quickley",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4432241",

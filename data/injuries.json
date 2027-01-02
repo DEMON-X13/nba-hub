@@ -150,9 +150,18 @@
     "name": "Josh Giddey",
     "pos": "G",
     "status": "Day-To-Day",
-    "detail": "Back",
-    "date": "2027-01-01",
+    "detail": "Back Spasms",
+    "date": "2027-01-02",
     "returns": "2027-01-02"
+   },
+   {
+    "id": "4848625",
+    "name": "Dailyn Swain",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Ankle Sprain",
+    "date": "2027-01-02",
+    "returns": "2027-01-04"
    },
    {
     "id": "5105555",
@@ -175,31 +184,22 @@
   ],
   "CLE": [
    {
-    "id": "4701233",
-    "name": "Craig Porter Jr.",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Illness",
-    "date": "2027-01-02",
-    "returns": "2027-01-03"
-   },
-   {
-    "id": "4683747",
-    "name": "Jaylon Tyson",
-    "pos": "G",
-    "status": "Out",
-    "detail": "Ankle",
-    "date": "2027-01-01",
-    "returns": "2027-01-02"
-   },
-   {
     "id": "4066328",
     "name": "Jarrett Allen",
     "pos": "C",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Knee",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "returns": "2027-01-02"
+   },
+   {
+    "id": "4701233",
+    "name": "Craig Porter Jr.",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Illness",
+    "date": "2027-01-02",
+    "returns": "2027-01-03"
    },
    {
     "id": "5106261",
@@ -222,11 +222,20 @@
   ],
   "DAL": [
    {
-    "id": "4278049",
-    "name": "Daniel Gafford",
+    "id": "5106040",
+    "name": "Tobi Lawal",
+    "pos": "F",
+    "status": "Out",
+    "detail": "Ankle Pinched Nerve",
+    "date": "2027-01-02",
+    "returns": "2027-01-04"
+   },
+   {
+    "id": "5041939",
+    "name": "Cooper Flagg",
     "pos": "F",
     "status": "Day-To-Day",
-    "detail": "Knee",
+    "detail": "Arm Strain",
     "date": "2027-01-02",
     "returns": "2027-01-02"
    },
@@ -240,21 +249,12 @@
     "returns": "2027-01-02"
    },
    {
-    "id": "5041939",
-    "name": "Cooper Flagg",
+    "id": "4278049",
+    "name": "Daniel Gafford",
     "pos": "F",
     "status": "Day-To-Day",
-    "detail": "Arm Strain",
+    "detail": "Knee Sprain",
     "date": "2027-01-02",
-    "returns": "2027-01-02"
-   },
-   {
-    "id": "5106040",
-    "name": "Tobi Lawal",
-    "pos": "F",
-    "status": "Out",
-    "detail": "Ankle Pinched Nerve",
-    "date": "2026-12-31",
     "returns": "2027-01-02"
    },
    {
@@ -263,7 +263,7 @@
     "pos": "G",
     "status": "Out",
     "detail": "Knee Not Specified",
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "returns": "2027-01-02"
    },
    {
@@ -609,21 +609,12 @@
   ],
   "MIA": [
    {
-    "id": "4601025",
-    "name": "Pelle Larsson",
-    "pos": "G",
+    "id": "3899664",
+    "name": "Simone Fontecchio",
+    "pos": "F",
     "status": "Day-To-Day",
-    "detail": "Ankle Soreness",
-    "date": "2027-01-01",
-    "returns": "2027-01-02"
-   },
-   {
-    "id": "2528210",
-    "name": "Tim Hardaway Jr.",
-    "pos": "G",
-    "status": "Day-To-Day",
-    "detail": "Illness",
-    "date": "2027-01-01",
+    "detail": "Toe Soreness",
+    "date": "2027-01-02",
     "returns": "2027-01-02"
    }
   ],

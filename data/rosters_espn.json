@@ -610,7 +610,7 @@
     "name": "Dailyn Swain",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4431687",
@@ -1913,7 +1913,7 @@
     "name": "Simone Fontecchio",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "4431772",
@@ -1934,7 +1934,7 @@
     "name": "Tim Hardaway Jr.",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4431786",
@@ -1955,7 +1955,7 @@
     "name": "Pelle Larsson",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4278053",

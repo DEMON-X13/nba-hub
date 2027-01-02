@@ -77,7 +77,7 @@
     "name": "Corey Kispert",
     "pos": "F",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "3146557",
@@ -433,7 +433,7 @@
     "name": "Ryan Kalkbrenner",
     "pos": "C",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5061575",
@@ -703,7 +703,7 @@
     "name": "Craig Porter Jr.",
     "pos": "G",
     "status": "active",
-    "injured": false
+    "injured": true
    },
    {
     "id": "5023693",
@@ -731,7 +731,7 @@
     "name": "Jaylon Tyson",
     "pos": "G",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "5106261",
@@ -2248,7 +2248,7 @@
     "name": "Saddiq Bey",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4712862",
@@ -2283,7 +2283,7 @@
     "name": "Herbert Jones",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "3442",
@@ -2339,7 +2339,7 @@
     "name": "Michael Porter Jr.",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    },
    {
     "id": "4869780",
@@ -2367,7 +2367,7 @@
     "name": "Zion Williamson",
     "pos": "F",
     "status": "active",
-    "injured": true
+    "injured": false
    }
   ],
   "NYK": [
